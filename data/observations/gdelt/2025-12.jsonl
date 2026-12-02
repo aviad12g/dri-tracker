@@ -18,6 +18,7 @@
 {"date":"2025-12-01","source":"gdelt","entity":"jared_taylor","account":"jared_taylor","metric":"news_articles","value":0}
 {"date":"2025-12-01","source":"gdelt","entity":"lucas_gage","account":"lucas_gage","metric":"news_articles","value":0}
 {"date":"2025-12-01","source":"gdelt","entity":"michael_flynn","account":"michael_flynn","metric":"news_articles","value":15}
+{"date":"2025-12-01","source":"gdelt","entity":"mike_cernovich","account":"mike_cernovich","metric":"news_articles","value":1}
 {"date":"2025-12-01","source":"gdelt","entity":"nick_fuentes","account":"nick_fuentes","metric":"news_articles","value":16}
 {"date":"2025-12-01","source":"gdelt","entity":"oath_keepers","account":"oath_keepers","metric":"news_articles","value":2}
 {"date":"2025-12-01","source":"gdelt","entity":"patriot_front","account":"patriot_front","metric":"news_articles","value":0}
@@ -28,6 +29,7 @@
 {"date":"2025-12-01","source":"gdelt","entity":"stew_peters","account":"stew_peters","metric":"news_articles","value":12}
 {"date":"2025-12-01","source":"gdelt","entity":"stewart_rhodes","account":"stewart_rhodes","metric":"news_articles","value":1}
 {"date":"2025-12-01","source":"gdelt","entity":"three_percenters","account":"three_percenters","metric":"news_articles","value":0}
+{"date":"2025-12-01","source":"gdelt","entity":"tucker_carlson","account":"tucker_carlson","metric":"news_articles","value":27}
 {"date":"2025-12-01","source":"gdelt","entity":"white_nationalism","account":"white_nationalism","metric":"news_articles","value":9}
 {"date":"2025-12-02","source":"gdelt","entity":"_total","account":"us","metric":"news_total","value":193417}
 {"date":"2025-12-02","source":"gdelt","entity":"active_clubs","account":"active_clubs","metric":"news_articles","value":0}
@@ -49,6 +51,7 @@
 {"date":"2025-12-02","source":"gdelt","entity":"jared_taylor","account":"jared_taylor","metric":"news_articles","value":2}
 {"date":"2025-12-02","source":"gdelt","entity":"lucas_gage","account":"lucas_gage","metric":"news_articles","value":0}
 {"date":"2025-12-02","source":"gdelt","entity":"michael_flynn","account":"michael_flynn","metric":"news_articles","value":5}
+{"date":"2025-12-02","source":"gdelt","entity":"mike_cernovich","account":"mike_cernovich","metric":"news_articles","value":1}
 {"date":"2025-12-02","source":"gdelt","entity":"nick_fuentes","account":"nick_fuentes","metric":"news_articles","value":10}
 {"date":"2025-12-02","source":"gdelt","entity":"oath_keepers","account":"oath_keepers","metric":"news_articles","value":0}
 {"date":"2025-12-02","source":"gdelt","entity":"patriot_front","account":"patriot_front","metric":"news_articles","value":0}
@@ -59,6 +62,7 @@
 {"date":"2025-12-02","source":"gdelt","entity":"stew_peters","account":"stew_peters","metric":"news_articles","value":35}
 {"date":"2025-12-02","source":"gdelt","entity":"stewart_rhodes","account":"stewart_rhodes","metric":"news_articles","value":0}
 {"date":"2025-12-02","source":"gdelt","entity":"three_percenters","account":"three_percenters","metric":"news_articles","value":0}
+{"date":"2025-12-02","source":"gdelt","entity":"tucker_carlson","account":"tucker_carlson","metric":"news_articles","value":52}
 {"date":"2025-12-02","source":"gdelt","entity":"white_nationalism","account":"white_nationalism","metric":"news_articles","value":24}
 {"date":"2025-12-03","source":"gdelt","entity":"_total","account":"us","metric":"news_total","value":214441}
 {"date":"2025-12-03","source":"gdelt","entity":"active_clubs","account":"active_clubs","metric":"news_articles","value":0}
@@ -80,6 +84,7 @@
 {"date":"2025-12-03","source":"gdelt","entity":"jared_taylor","account":"jared_taylor","metric":"news_articles","value":0}
 {"date":"2025-12-03","source":"gdelt","entity":"lucas_gage","account":"lucas_gage","metric":"news_articles","value":0}
 {"date":"2025-12-03","source":"gdelt","entity":"michael_flynn","account":"michael_flynn","metric":"news_articles","value":1}
+{"date":"2025-12-03","source":"gdelt","entity":"mike_cernovich","account":"mike_cernovich","metric":"news_articles","value":0}
 {"date":"2025-12-03","source":"gdelt","entity":"nick_fuentes","account":"nick_fuentes","metric":"news_articles","value":11}
 {"date":"2025-12-03","source":"gdelt","entity":"oath_keepers","account":"oath_keepers","metric":"news_articles","value":0}
 {"date":"2025-12-03","source":"gdelt","entity":"patriot_front","account":"patriot_front","metric":"news_articles","value":0}
@@ -90,6 +95,7 @@
 {"date":"2025-12-03","source":"gdelt","entity":"stew_peters","account":"stew_peters","metric":"news_articles","value":0}
 {"date":"2025-12-03","source":"gdelt","entity":"stewart_rhodes","account":"stewart_rhodes","metric":"news_articles","value":0}
 {"date":"2025-12-03","source":"gdelt","entity":"three_percenters","account":"three_percenters","metric":"news_articles","value":0}
+{"date":"2025-12-03","source":"gdelt","entity":"tucker_carlson","account":"tucker_carlson","metric":"news_articles","value":38}
 {"date":"2025-12-03","source":"gdelt","entity":"white_nationalism","account":"white_nationalism","metric":"news_articles","value":56}
 {"date":"2025-12-04","source":"gdelt","entity":"_total","account":"us","metric":"news_total","value":155292}
 {"date":"2025-12-04","source":"gdelt","entity":"active_clubs","account":"active_clubs","metric":"news_articles","value":0}
@@ -111,6 +117,7 @@
 {"date":"2025-12-04","source":"gdelt","entity":"jared_taylor","account":"jared_taylor","metric":"news_articles","value":0}
 {"date":"2025-12-04","source":"gdelt","entity":"lucas_gage","account":"lucas_gage","metric":"news_articles","value":0}
 {"date":"2025-12-04","source":"gdelt","entity":"michael_flynn","account":"michael_flynn","metric":"news_articles","value":1}
+{"date":"2025-12-04","source":"gdelt","entity":"mike_cernovich","account":"mike_cernovich","metric":"news_articles","value":0}
 {"date":"2025-12-04","source":"gdelt","entity":"nick_fuentes","account":"nick_fuentes","metric":"news_articles","value":6}
 {"date":"2025-12-04","source":"gdelt","entity":"oath_keepers","account":"oath_keepers","metric":"news_articles","value":3}
 {"date":"2025-12-04","source":"gdelt","entity":"patriot_front","account":"patriot_front","metric":"news_articles","value":0}
@@ -121,6 +128,7 @@
 {"date":"2025-12-04","source":"gdelt","entity":"stew_peters","account":"stew_peters","metric":"news_articles","value":0}
 {"date":"2025-12-04","source":"gdelt","entity":"stewart_rhodes","account":"stewart_rhodes","metric":"news_articles","value":1}
 {"date":"2025-12-04","source":"gdelt","entity":"three_percenters","account":"three_percenters","metric":"news_articles","value":1}
+{"date":"2025-12-04","source":"gdelt","entity":"tucker_carlson","account":"tucker_carlson","metric":"news_articles","value":14}
 {"date":"2025-12-04","source":"gdelt","entity":"white_nationalism","account":"white_nationalism","metric":"news_articles","value":13}
 {"date":"2025-12-05","source":"gdelt","entity":"_total","account":"us","metric":"news_total","value":125203}
 {"date":"2025-12-05","source":"gdelt","entity":"active_clubs","account":"active_clubs","metric":"news_articles","value":0}
@@ -142,6 +150,7 @@
 {"date":"2025-12-05","source":"gdelt","entity":"jared_taylor","account":"jared_taylor","metric":"news_articles","value":0}
 {"date":"2025-12-05","source":"gdelt","entity":"lucas_gage","account":"lucas_gage","metric":"news_articles","value":0}
 {"date":"2025-12-05","source":"gdelt","entity":"michael_flynn","account":"michael_flynn","metric":"news_articles","value":0}
+{"date":"2025-12-05","source":"gdelt","entity":"mike_cernovich","account":"mike_cernovich","metric":"news_articles","value":1}
 {"date":"2025-12-05","source":"gdelt","entity":"nick_fuentes","account":"nick_fuentes","metric":"news_articles","value":7}
 {"date":"2025-12-05","source":"gdelt","entity":"oath_keepers","account":"oath_keepers","metric":"news_articles","value":0}
 {"date":"2025-12-05","source":"gdelt","entity":"patriot_front","account":"patriot_front","metric":"news_articles","value":0}
@@ -152,6 +161,7 @@
 {"date":"2025-12-05","source":"gdelt","entity":"stew_peters","account":"stew_peters","metric":"news_articles","value":0}
 {"date":"2025-12-05","source":"gdelt","entity":"stewart_rhodes","account":"stewart_rhodes","metric":"news_articles","value":0}
 {"date":"2025-12-05","source":"gdelt","entity":"three_percenters","account":"three_percenters","metric":"news_articles","value":0}
+{"date":"2025-12-05","source":"gdelt","entity":"tucker_carlson","account":"tucker_carlson","metric":"news_articles","value":8}
 {"date":"2025-12-05","source":"gdelt","entity":"white_nationalism","account":"white_nationalism","metric":"news_articles","value":13}
 {"date":"2025-12-06","source":"gdelt","entity":"_total","account":"us","metric":"news_total","value":494}
 {"date":"2025-12-06","source":"gdelt","entity":"active_clubs","account":"active_clubs","metric":"news_articles","value":0}
@@ -173,6 +183,7 @@
 {"date":"2025-12-06","source":"gdelt","entity":"jared_taylor","account":"jared_taylor","metric":"news_articles","value":0}
 {"date":"2025-12-06","source":"gdelt","entity":"lucas_gage","account":"lucas_gage","metric":"news_articles","value":0}
 {"date":"2025-12-06","source":"gdelt","entity":"michael_flynn","account":"michael_flynn","metric":"news_articles","value":0}
+{"date":"2025-12-06","source":"gdelt","entity":"mike_cernovich","account":"mike_cernovich","metric":"news_articles","value":0}
 {"date":"2025-12-06","source":"gdelt","entity":"nick_fuentes","account":"nick_fuentes","metric":"news_articles","value":0}
 {"date":"2025-12-06","source":"gdelt","entity":"oath_keepers","account":"oath_keepers","metric":"news_articles","value":0}
 {"date":"2025-12-06","source":"gdelt","entity":"patriot_front","account":"patriot_front","metric":"news_articles","value":0}
@@ -183,6 +194,7 @@
 {"date":"2025-12-06","source":"gdelt","entity":"stew_peters","account":"stew_peters","metric":"news_articles","value":0}
 {"date":"2025-12-06","source":"gdelt","entity":"stewart_rhodes","account":"stewart_rhodes","metric":"news_articles","value":0}
 {"date":"2025-12-06","source":"gdelt","entity":"three_percenters","account":"three_percenters","metric":"news_articles","value":0}
+{"date":"2025-12-06","source":"gdelt","entity":"tucker_carlson","account":"tucker_carlson","metric":"news_articles","value":0}
 {"date":"2025-12-06","source":"gdelt","entity":"white_nationalism","account":"white_nationalism","metric":"news_articles","value":0}
 {"date":"2025-12-07","source":"gdelt","entity":"_total","account":"us","metric":"news_total","value":140932}
 {"date":"2025-12-07","source":"gdelt","entity":"active_clubs","account":"active_clubs","metric":"news_articles","value":0}
@@ -204,6 +216,7 @@
 {"date":"2025-12-07","source":"gdelt","entity":"jared_taylor","account":"jared_taylor","metric":"news_articles","value":0}
 {"date":"2025-12-07","source":"gdelt","entity":"lucas_gage","account":"lucas_gage","metric":"news_articles","value":0}
 {"date":"2025-12-07","source":"gdelt","entity":"michael_flynn","account":"michael_flynn","metric":"news_articles","value":3}
+{"date":"2025-12-07","source":"gdelt","entity":"mike_cernovich","account":"mike_cernovich","metric":"news_articles","value":0}
 {"date":"2025-12-07","source":"gdelt","entity":"nick_fuentes","account":"nick_fuentes","metric":"news_articles","value":6}
 {"date":"2025-12-07","source":"gdelt","entity":"oath_keepers","account":"oath_keepers","metric":"news_articles","value":1}
 {"date":"2025-12-07","source":"gdelt","entity":"patriot_front","account":"patriot_front","metric":"news_articles","value":0}
@@ -214,6 +227,7 @@
 {"date":"2025-12-07","source":"gdelt","entity":"stew_peters","account":"stew_peters","metric":"news_articles","value":0}
 {"date":"2025-12-07","source":"gdelt","entity":"stewart_rhodes","account":"stewart_rhodes","metric":"news_articles","value":1}
 {"date":"2025-12-07","source":"gdelt","entity":"three_percenters","account":"three_percenters","metric":"news_articles","value":0}
+{"date":"2025-12-07","source":"gdelt","entity":"tucker_carlson","account":"tucker_carlson","metric":"news_articles","value":20}
 {"date":"2025-12-07","source":"gdelt","entity":"white_nationalism","account":"white_nationalism","metric":"news_articles","value":17}
 {"date":"2025-12-08","source":"gdelt","entity":"_total","account":"us","metric":"news_total","value":181068}
 {"date":"2025-12-08","source":"gdelt","entity":"active_clubs","account":"active_clubs","metric":"news_articles","value":0}
@@ -235,6 +249,7 @@
 {"date":"2025-12-08","source":"gdelt","entity":"jared_taylor","account":"jared_taylor","metric":"news_articles","value":0}
 {"date":"2025-12-08","source":"gdelt","entity":"lucas_gage","account":"lucas_gage","metric":"news_articles","value":0}
 {"date":"2025-12-08","source":"gdelt","entity":"michael_flynn","account":"michael_flynn","metric":"news_articles","value":8}
+{"date":"2025-12-08","source":"gdelt","entity":"mike_cernovich","account":"mike_cernovich","metric":"news_articles","value":1}
 {"date":"2025-12-08","source":"gdelt","entity":"nick_fuentes","account":"nick_fuentes","metric":"news_articles","value":34}
 {"date":"2025-12-08","source":"gdelt","entity":"oath_keepers","account":"oath_keepers","metric":"news_articles","value":0}
 {"date":"2025-12-08","source":"gdelt","entity":"patriot_front","account":"patriot_front","metric":"news_articles","value":0}
@@ -245,6 +260,7 @@
 {"date":"2025-12-08","source":"gdelt","entity":"stew_peters","account":"stew_peters","metric":"news_articles","value":0}
 {"date":"2025-12-08","source":"gdelt","entity":"stewart_rhodes","account":"stewart_rhodes","metric":"news_articles","value":0}
 {"date":"2025-12-08","source":"gdelt","entity":"three_percenters","account":"three_percenters","metric":"news_articles","value":1}
+{"date":"2025-12-08","source":"gdelt","entity":"tucker_carlson","account":"tucker_carlson","metric":"news_articles","value":87}
 {"date":"2025-12-08","source":"gdelt","entity":"white_nationalism","account":"white_nationalism","metric":"news_articles","value":58}
 {"date":"2025-12-09","source":"gdelt","entity":"_total","account":"us","metric":"news_total","value":159244}
 {"date":"2025-12-09","source":"gdelt","entity":"active_clubs","account":"active_clubs","metric":"news_articles","value":0}
@@ -266,6 +282,7 @@
 {"date":"2025-12-09","source":"gdelt","entity":"jared_taylor","account":"jared_taylor","metric":"news_articles","value":0}
 {"date":"2025-12-09","source":"gdelt","entity":"lucas_gage","account":"lucas_gage","metric":"news_articles","value":0}
 {"date":"2025-12-09","source":"gdelt","entity":"michael_flynn","account":"michael_flynn","metric":"news_articles","value":45}
+{"date":"2025-12-09","source":"gdelt","entity":"mike_cernovich","account":"mike_cernovich","metric":"news_articles","value":0}
 {"date":"2025-12-09","source":"gdelt","entity":"nick_fuentes","account":"nick_fuentes","metric":"news_articles","value":20}
 {"date":"2025-12-09","source":"gdelt","entity":"oath_keepers","account":"oath_keepers","metric":"news_articles","value":0}
 {"date":"2025-12-09","source":"gdelt","entity":"patriot_front","account":"patriot_front","metric":"news_articles","value":0}
@@ -276,6 +293,7 @@
 {"date":"2025-12-09","source":"gdelt","entity":"stew_peters","account":"stew_peters","metric":"news_articles","value":0}
 {"date":"2025-12-09","source":"gdelt","entity":"stewart_rhodes","account":"stewart_rhodes","metric":"news_articles","value":0}
 {"date":"2025-12-09","source":"gdelt","entity":"three_percenters","account":"three_percenters","metric":"news_articles","value":0}
+{"date":"2025-12-09","source":"gdelt","entity":"tucker_carlson","account":"tucker_carlson","metric":"news_articles","value":54}
 {"date":"2025-12-09","source":"gdelt","entity":"white_nationalism","account":"white_nationalism","metric":"news_articles","value":22}
 {"date":"2025-12-10","source":"gdelt","entity":"_total","account":"us","metric":"news_total","value":200873}
 {"date":"2025-12-10","source":"gdelt","entity":"active_clubs","account":"active_clubs","metric":"news_articles","value":0}
@@ -297,6 +315,7 @@
 {"date":"2025-12-10","source":"gdelt","entity":"jared_taylor","account":"jared_taylor","metric":"news_articles","value":0}
 {"date":"2025-12-10","source":"gdelt","entity":"lucas_gage","account":"lucas_gage","metric":"news_articles","value":0}
 {"date":"2025-12-10","source":"gdelt","entity":"michael_flynn","account":"michael_flynn","metric":"news_articles","value":3}
+{"date":"2025-12-10","source":"gdelt","entity":"mike_cernovich","account":"mike_cernovich","metric":"news_articles","value":0}
 {"date":"2025-12-10","source":"gdelt","entity":"nick_fuentes","account":"nick_fuentes","metric":"news_articles","value":31}
 {"date":"2025-12-10","source":"gdelt","entity":"oath_keepers","account":"oath_keepers","metric":"news_articles","value":0}
 {"date":"2025-12-10","source":"gdelt","entity":"patriot_front","account":"patriot_front","metric":"news_articles","value":0}
@@ -307,6 +326,7 @@
 {"date":"2025-12-10","source":"gdelt","entity":"stew_peters","account":"stew_peters","metric":"news_articles","value":0}
 {"date":"2025-12-10","source":"gdelt","entity":"stewart_rhodes","account":"stewart_rhodes","metric":"news_articles","value":0}
 {"date":"2025-12-10","source":"gdelt","entity":"three_percenters","account":"three_percenters","metric":"news_articles","value":0}
+{"date":"2025-12-10","source":"gdelt","entity":"tucker_carlson","account":"tucker_carlson","metric":"news_articles","value":24}
 {"date":"2025-12-10","source":"gdelt","entity":"white_nationalism","account":"white_nationalism","metric":"news_articles","value":29}
 {"date":"2025-12-11","source":"gdelt","entity":"_total","account":"us","metric":"news_total","value":155709}
 {"date":"2025-12-11","source":"gdelt","entity":"active_clubs","account":"active_clubs","metric":"news_articles","value":0}
@@ -328,6 +348,7 @@
 {"date":"2025-12-11","source":"gdelt","entity":"jared_taylor","account":"jared_taylor","metric":"news_articles","value":1}
 {"date":"2025-12-11","source":"gdelt","entity":"lucas_gage","account":"lucas_gage","metric":"news_articles","value":0}
 {"date":"2025-12-11","source":"gdelt","entity":"michael_flynn","account":"michael_flynn","metric":"news_articles","value":2}
+{"date":"2025-12-11","source":"gdelt","entity":"mike_cernovich","account":"mike_cernovich","metric":"news_articles","value":0}
 {"date":"2025-12-11","source":"gdelt","entity":"nick_fuentes","account":"nick_fuentes","metric":"news_articles","value":14}
 {"date":"2025-12-11","source":"gdelt","entity":"oath_keepers","account":"oath_keepers","metric":"news_articles","value":0}
 {"date":"2025-12-11","source":"gdelt","entity":"patriot_front","account":"patriot_front","metric":"news_articles","value":0}
@@ -338,6 +359,7 @@
 {"date":"2025-12-11","source":"gdelt","entity":"stew_peters","account":"stew_peters","metric":"news_articles","value":0}
 {"date":"2025-12-11","source":"gdelt","entity":"stewart_rhodes","account":"stewart_rhodes","metric":"news_articles","value":0}
 {"date":"2025-12-11","source":"gdelt","entity":"three_percenters","account":"three_percenters","metric":"news_articles","value":0}
+{"date":"2025-12-11","source":"gdelt","entity":"tucker_carlson","account":"tucker_carlson","metric":"news_articles","value":19}
 {"date":"2025-12-11","source":"gdelt","entity":"white_nationalism","account":"white_nationalism","metric":"news_articles","value":23}
 {"date":"2025-12-12","source":"gdelt","entity":"_total","account":"us","metric":"news_total","value":187120}
 {"date":"2025-12-12","source":"gdelt","entity":"active_clubs","account":"active_clubs","metric":"news_articles","value":0}
@@ -359,6 +381,7 @@
 {"date":"2025-12-12","source":"gdelt","entity":"jared_taylor","account":"jared_taylor","metric":"news_articles","value":0}
 {"date":"2025-12-12","source":"gdelt","entity":"lucas_gage","account":"lucas_gage","metric":"news_articles","value":0}
 {"date":"2025-12-12","source":"gdelt","entity":"michael_flynn","account":"michael_flynn","metric":"news_articles","value":14}
+{"date":"2025-12-12","source":"gdelt","entity":"mike_cernovich","account":"mike_cernovich","metric":"news_articles","value":0}
 {"date":"2025-12-12","source":"gdelt","entity":"nick_fuentes","account":"nick_fuentes","metric":"news_articles","value":13}
 {"date":"2025-12-12","source":"gdelt","entity":"oath_keepers","account":"oath_keepers","metric":"news_articles","value":0}
 {"date":"2025-12-12","source":"gdelt","entity":"patriot_front","account":"patriot_front","metric":"news_articles","value":2}
@@ -369,6 +392,7 @@
 {"date":"2025-12-12","source":"gdelt","entity":"stew_peters","account":"stew_peters","metric":"news_articles","value":0}
 {"date":"2025-12-12","source":"gdelt","entity":"stewart_rhodes","account":"stewart_rhodes","metric":"news_articles","value":0}
 {"date":"2025-12-12","source":"gdelt","entity":"three_percenters","account":"three_percenters","metric":"news_articles","value":0}
+{"date":"2025-12-12","source":"gdelt","entity":"tucker_carlson","account":"tucker_carlson","metric":"news_articles","value":19}
 {"date":"2025-12-12","source":"gdelt","entity":"white_nationalism","account":"white_nationalism","metric":"news_articles","value":39}
 {"date":"2025-12-13","source":"gdelt","entity":"_total","account":"us","metric":"news_total","value":135001}
 {"date":"2025-12-13","source":"gdelt","entity":"active_clubs","account":"active_clubs","metric":"news_articles","value":0}
@@ -390,6 +414,7 @@
 {"date":"2025-12-13","source":"gdelt","entity":"jared_taylor","account":"jared_taylor","metric":"news_articles","value":0}
 {"date":"2025-12-13","source":"gdelt","entity":"lucas_gage","account":"lucas_gage","metric":"news_articles","value":0}
 {"date":"2025-12-13","source":"gdelt","entity":"michael_flynn","account":"michael_flynn","metric":"news_articles","value":1}
+{"date":"2025-12-13","source":"gdelt","entity":"mike_cernovich","account":"mike_cernovich","metric":"news_articles","value":0}
 {"date":"2025-12-13","source":"gdelt","entity":"nick_fuentes","account":"nick_fuentes","metric":"news_articles","value":1}
 {"date":"2025-12-13","source":"gdelt","entity":"oath_keepers","account":"oath_keepers","metric":"news_articles","value":0}
 {"date":"2025-12-13","source":"gdelt","entity":"patriot_front","account":"patriot_front","metric":"news_articles","value":0}
@@ -400,6 +425,7 @@
 {"date":"2025-12-13","source":"gdelt","entity":"stew_peters","account":"stew_peters","metric":"news_articles","value":0}
 {"date":"2025-12-13","source":"gdelt","entity":"stewart_rhodes","account":"stewart_rhodes","metric":"news_articles","value":0}
 {"date":"2025-12-13","source":"gdelt","entity":"three_percenters","account":"three_percenters","metric":"news_articles","value":0}
+{"date":"2025-12-13","source":"gdelt","entity":"tucker_carlson","account":"tucker_carlson","metric":"news_articles","value":8}
 {"date":"2025-12-13","source":"gdelt","entity":"white_nationalism","account":"white_nationalism","metric":"news_articles","value":11}
 {"date":"2025-12-14","source":"gdelt","entity":"_total","account":"us","metric":"news_total","value":123899}
 {"date":"2025-12-14","source":"gdelt","entity":"active_clubs","account":"active_clubs","metric":"news_articles","value":0}
@@ -421,6 +447,7 @@
 {"date":"2025-12-14","source":"gdelt","entity":"jared_taylor","account":"jared_taylor","metric":"news_articles","value":0}
 {"date":"2025-12-14","source":"gdelt","entity":"lucas_gage","account":"lucas_gage","metric":"news_articles","value":0}
 {"date":"2025-12-14","source":"gdelt","entity":"michael_flynn","account":"michael_flynn","metric":"news_articles","value":0}
+{"date":"2025-12-14","source":"gdelt","entity":"mike_cernovich","account":"mike_cernovich","metric":"news_articles","value":0}
 {"date":"2025-12-14","source":"gdelt","entity":"nick_fuentes","account":"nick_fuentes","metric":"news_articles","value":3}
 {"date":"2025-12-14","source":"gdelt","entity":"oath_keepers","account":"oath_keepers","metric":"news_articles","value":1}
 {"date":"2025-12-14","source":"gdelt","entity":"patriot_front","account":"patriot_front","metric":"news_articles","value":0}
@@ -431,6 +458,7 @@
 {"date":"2025-12-14","source":"gdelt","entity":"stew_peters","account":"stew_peters","metric":"news_articles","value":0}
 {"date":"2025-12-14","source":"gdelt","entity":"stewart_rhodes","account":"stewart_rhodes","metric":"news_articles","value":0}
 {"date":"2025-12-14","source":"gdelt","entity":"three_percenters","account":"three_percenters","metric":"news_articles","value":0}
+{"date":"2025-12-14","source":"gdelt","entity":"tucker_carlson","account":"tucker_carlson","metric":"news_articles","value":8}
 {"date":"2025-12-14","source":"gdelt","entity":"white_nationalism","account":"white_nationalism","metric":"news_articles","value":16}
 {"date":"2025-12-15","source":"gdelt","entity":"_total","account":"us","metric":"news_total","value":182367}
 {"date":"2025-12-15","source":"gdelt","entity":"active_clubs","account":"active_clubs","metric":"news_articles","value":3}
@@ -452,6 +480,7 @@
 {"date":"2025-12-15","source":"gdelt","entity":"jared_taylor","account":"jared_taylor","metric":"news_articles","value":1}
 {"date":"2025-12-15","source":"gdelt","entity":"lucas_gage","account":"lucas_gage","metric":"news_articles","value":0}
 {"date":"2025-12-15","source":"gdelt","entity":"michael_flynn","account":"michael_flynn","metric":"news_articles","value":5}
+{"date":"2025-12-15","source":"gdelt","entity":"mike_cernovich","account":"mike_cernovich","metric":"news_articles","value":0}
 {"date":"2025-12-15","source":"gdelt","entity":"nick_fuentes","account":"nick_fuentes","metric":"news_articles","value":8}
 {"date":"2025-12-15","source":"gdelt","entity":"oath_keepers","account":"oath_keepers","metric":"news_articles","value":0}
 {"date":"2025-12-15","source":"gdelt","entity":"patriot_front","account":"patriot_front","metric":"news_articles","value":3}
@@ -462,6 +491,7 @@
 {"date":"2025-12-15","source":"gdelt","entity":"stew_peters","account":"stew_peters","metric":"news_articles","value":0}
 {"date":"2025-12-15","source":"gdelt","entity":"stewart_rhodes","account":"stewart_rhodes","metric":"news_articles","value":0}
 {"date":"2025-12-15","source":"gdelt","entity":"three_percenters","account":"three_percenters","metric":"news_articles","value":0}
+{"date":"2025-12-15","source":"gdelt","entity":"tucker_carlson","account":"tucker_carlson","metric":"news_articles","value":77}
 {"date":"2025-12-15","source":"gdelt","entity":"white_nationalism","account":"white_nationalism","metric":"news_articles","value":19}
 {"date":"2025-12-16","source":"gdelt","entity":"_total","account":"us","metric":"news_total","value":198144}
 {"date":"2025-12-16","source":"gdelt","entity":"active_clubs","account":"active_clubs","metric":"news_articles","value":0}
@@ -483,6 +513,7 @@
 {"date":"2025-12-16","source":"gdelt","entity":"jared_taylor","account":"jared_taylor","metric":"news_articles","value":1}
 {"date":"2025-12-16","source":"gdelt","entity":"lucas_gage","account":"lucas_gage","metric":"news_articles","value":0}
 {"date":"2025-12-16","source":"gdelt","entity":"michael_flynn","account":"michael_flynn","metric":"news_articles","value":0}
+{"date":"2025-12-16","source":"gdelt","entity":"mike_cernovich","account":"mike_cernovich","metric":"news_articles","value":1}
 {"date":"2025-12-16","source":"gdelt","entity":"nick_fuentes","account":"nick_fuentes","metric":"news_articles","value":13}
 {"date":"2025-12-16","source":"gdelt","entity":"oath_keepers","account":"oath_keepers","metric":"news_articles","value":0}
 {"date":"2025-12-16","source":"gdelt","entity":"patriot_front","account":"patriot_front","metric":"news_articles","value":0}
@@ -493,6 +524,7 @@
 {"date":"2025-12-16","source":"gdelt","entity":"stew_peters","account":"stew_peters","metric":"news_articles","value":0}
 {"date":"2025-12-16","source":"gdelt","entity":"stewart_rhodes","account":"stewart_rhodes","metric":"news_articles","value":0}
 {"date":"2025-12-16","source":"gdelt","entity":"three_percenters","account":"three_percenters","metric":"news_articles","value":0}
+{"date":"2025-12-16","source":"gdelt","entity":"tucker_carlson","account":"tucker_carlson","metric":"news_articles","value":80}
 {"date":"2025-12-16","source":"gdelt","entity":"white_nationalism","account":"white_nationalism","metric":"news_articles","value":40}
 {"date":"2025-12-17","source":"gdelt","entity":"_total","account":"us","metric":"news_total","value":228585}
 {"date":"2025-12-17","source":"gdelt","entity":"active_clubs","account":"active_clubs","metric":"news_articles","value":1}
@@ -514,6 +546,7 @@
 {"date":"2025-12-17","source":"gdelt","entity":"jared_taylor","account":"jared_taylor","metric":"news_articles","value":0}
 {"date":"2025-12-17","source":"gdelt","entity":"lucas_gage","account":"lucas_gage","metric":"news_articles","value":0}
 {"date":"2025-12-17","source":"gdelt","entity":"michael_flynn","account":"michael_flynn","metric":"news_articles","value":3}
+{"date":"2025-12-17","source":"gdelt","entity":"mike_cernovich","account":"mike_cernovich","metric":"news_articles","value":1}
 {"date":"2025-12-17","source":"gdelt","entity":"nick_fuentes","account":"nick_fuentes","metric":"news_articles","value":22}
 {"date":"2025-12-17","source":"gdelt","entity":"oath_keepers","account":"oath_keepers","metric":"news_articles","value":0}
 {"date":"2025-12-17","source":"gdelt","entity":"patriot_front","account":"patriot_front","metric":"news_articles","value":1}
@@ -524,6 +557,7 @@
 {"date":"2025-12-17","source":"gdelt","entity":"stew_peters","account":"stew_peters","metric":"news_articles","value":0}
 {"date":"2025-12-17","source":"gdelt","entity":"stewart_rhodes","account":"stewart_rhodes","metric":"news_articles","value":0}
 {"date":"2025-12-17","source":"gdelt","entity":"three_percenters","account":"three_percenters","metric":"news_articles","value":0}
+{"date":"2025-12-17","source":"gdelt","entity":"tucker_carlson","account":"tucker_carlson","metric":"news_articles","value":29}
 {"date":"2025-12-17","source":"gdelt","entity":"white_nationalism","account":"white_nationalism","metric":"news_articles","value":36}
 {"date":"2025-12-18","source":"gdelt","entity":"_total","account":"us","metric":"news_total","value":215046}
 {"date":"2025-12-18","source":"gdelt","entity":"active_clubs","account":"active_clubs","metric":"news_articles","value":0}
@@ -545,6 +579,7 @@
 {"date":"2025-12-18","source":"gdelt","entity":"jared_taylor","account":"jared_taylor","metric":"news_articles","value":0}
 {"date":"2025-12-18","source":"gdelt","entity":"lucas_gage","account":"lucas_gage","metric":"news_articles","value":0}
 {"date":"2025-12-18","source":"gdelt","entity":"michael_flynn","account":"michael_flynn","metric":"news_articles","value":0}
+{"date":"2025-12-18","source":"gdelt","entity":"mike_cernovich","account":"mike_cernovich","metric":"news_articles","value":0}
 {"date":"2025-12-18","source":"gdelt","entity":"nick_fuentes","account":"nick_fuentes","metric":"news_articles","value":61}
 {"date":"2025-12-18","source":"gdelt","entity":"oath_keepers","account":"oath_keepers","metric":"news_articles","value":1}
 {"date":"2025-12-18","source":"gdelt","entity":"patriot_front","account":"patriot_front","metric":"news_articles","value":0}
@@ -555,6 +590,7 @@
 {"date":"2025-12-18","source":"gdelt","entity":"stew_peters","account":"stew_peters","metric":"news_articles","value":0}
 {"date":"2025-12-18","source":"gdelt","entity":"stewart_rhodes","account":"stewart_rhodes","metric":"news_articles","value":1}
 {"date":"2025-12-18","source":"gdelt","entity":"three_percenters","account":"three_percenters","metric":"news_articles","value":0}
+{"date":"2025-12-18","source":"gdelt","entity":"tucker_carlson","account":"tucker_carlson","metric":"news_articles","value":66}
 {"date":"2025-12-18","source":"gdelt","entity":"white_nationalism","account":"white_nationalism","metric":"news_articles","value":35}
 {"date":"2025-12-19","source":"gdelt","entity":"_total","account":"us","metric":"news_total","value":200195}
 {"date":"2025-12-19","source":"gdelt","entity":"active_clubs","account":"active_clubs","metric":"news_articles","value":0}
@@ -576,6 +612,7 @@
 {"date":"2025-12-19","source":"gdelt","entity":"jared_taylor","account":"jared_taylor","metric":"news_articles","value":0}
 {"date":"2025-12-19","source":"gdelt","entity":"lucas_gage","account":"lucas_gage","metric":"news_articles","value":0}
 {"date":"2025-12-19","source":"gdelt","entity":"michael_flynn","account":"michael_flynn","metric":"news_articles","value":0}
+{"date":"2025-12-19","source":"gdelt","entity":"mike_cernovich","account":"mike_cernovich","metric":"news_articles","value":1}
 {"date":"2025-12-19","source":"gdelt","entity":"nick_fuentes","account":"nick_fuentes","metric":"news_articles","value":60}
 {"date":"2025-12-19","source":"gdelt","entity":"oath_keepers","account":"oath_keepers","metric":"news_articles","value":17}
 {"date":"2025-12-19","source":"gdelt","entity":"patriot_front","account":"patriot_front","metric":"news_articles","value":0}
@@ -586,6 +623,7 @@
 {"date":"2025-12-19","source":"gdelt","entity":"stew_peters","account":"stew_peters","metric":"news_articles","value":1}
 {"date":"2025-12-19","source":"gdelt","entity":"stewart_rhodes","account":"stewart_rhodes","metric":"news_articles","value":1}
 {"date":"2025-12-19","source":"gdelt","entity":"three_percenters","account":"three_percenters","metric":"news_articles","value":0}
+{"date":"2025-12-19","source":"gdelt","entity":"tucker_carlson","account":"tucker_carlson","metric":"news_articles","value":72}
 {"date":"2025-12-19","source":"gdelt","entity":"white_nationalism","account":"white_nationalism","metric":"news_articles","value":42}
 {"date":"2025-12-20","source":"gdelt","entity":"_total","account":"us","metric":"news_total","value":134563}
 {"date":"2025-12-20","source":"gdelt","entity":"active_clubs","account":"active_clubs","metric":"news_articles","value":0}
@@ -607,6 +645,7 @@
 {"date":"2025-12-20","source":"gdelt","entity":"jared_taylor","account":"jared_taylor","metric":"news_articles","value":0}
 {"date":"2025-12-20","source":"gdelt","entity":"lucas_gage","account":"lucas_gage","metric":"news_articles","value":0}
 {"date":"2025-12-20","source":"gdelt","entity":"michael_flynn","account":"michael_flynn","metric":"news_articles","value":2}
+{"date":"2025-12-20","source":"gdelt","entity":"mike_cernovich","account":"mike_cernovich","metric":"news_articles","value":0}
 {"date":"2025-12-20","source":"gdelt","entity":"nick_fuentes","account":"nick_fuentes","metric":"news_articles","value":23}
 {"date":"2025-12-20","source":"gdelt","entity":"oath_keepers","account":"oath_keepers","metric":"news_articles","value":4}
 {"date":"2025-12-20","source":"gdelt","entity":"patriot_front","account":"patriot_front","metric":"news_articles","value":0}
@@ -617,6 +656,7 @@
 {"date":"2025-12-20","source":"gdelt","entity":"stew_peters","account":"stew_peters","metric":"news_articles","value":0}
 {"date":"2025-12-20","source":"gdelt","entity":"stewart_rhodes","account":"stewart_rhodes","metric":"news_articles","value":0}
 {"date":"2025-12-20","source":"gdelt","entity":"three_percenters","account":"three_percenters","metric":"news_articles","value":0}
+{"date":"2025-12-20","source":"gdelt","entity":"tucker_carlson","account":"tucker_carlson","metric":"news_articles","value":35}
 {"date":"2025-12-20","source":"gdelt","entity":"white_nationalism","account":"white_nationalism","metric":"news_articles","value":27}
 {"date":"2025-12-21","source":"gdelt","entity":"_total","account":"us","metric":"news_total","value":148779}
 {"date":"2025-12-21","source":"gdelt","entity":"active_clubs","account":"active_clubs","metric":"news_articles","value":0}
@@ -638,6 +678,7 @@
 {"date":"2025-12-21","source":"gdelt","entity":"jared_taylor","account":"jared_taylor","metric":"news_articles","value":1}
 {"date":"2025-12-21","source":"gdelt","entity":"lucas_gage","account":"lucas_gage","metric":"news_articles","value":0}
 {"date":"2025-12-21","source":"gdelt","entity":"michael_flynn","account":"michael_flynn","metric":"news_articles","value":4}
+{"date":"2025-12-21","source":"gdelt","entity":"mike_cernovich","account":"mike_cernovich","metric":"news_articles","value":0}
 {"date":"2025-12-21","source":"gdelt","entity":"nick_fuentes","account":"nick_fuentes","metric":"news_articles","value":33}
 {"date":"2025-12-21","source":"gdelt","entity":"oath_keepers","account":"oath_keepers","metric":"news_articles","value":0}
 {"date":"2025-12-21","source":"gdelt","entity":"patriot_front","account":"patriot_front","metric":"news_articles","value":0}
@@ -648,6 +689,7 @@
 {"date":"2025-12-21","source":"gdelt","entity":"stew_peters","account":"stew_peters","metric":"news_articles","value":0}
 {"date":"2025-12-21","source":"gdelt","entity":"stewart_rhodes","account":"stewart_rhodes","metric":"news_articles","value":0}
 {"date":"2025-12-21","source":"gdelt","entity":"three_percenters","account":"three_percenters","metric":"news_articles","value":0}
+{"date":"2025-12-21","source":"gdelt","entity":"tucker_carlson","account":"tucker_carlson","metric":"news_articles","value":88}
 {"date":"2025-12-21","source":"gdelt","entity":"white_nationalism","account":"white_nationalism","metric":"news_articles","value":15}
 {"date":"2025-12-22","source":"gdelt","entity":"_total","account":"us","metric":"news_total","value":160488}
 {"date":"2025-12-22","source":"gdelt","entity":"active_clubs","account":"active_clubs","metric":"news_articles","value":0}
@@ -669,6 +711,7 @@
 {"date":"2025-12-22","source":"gdelt","entity":"jared_taylor","account":"jared_taylor","metric":"news_articles","value":1}
 {"date":"2025-12-22","source":"gdelt","entity":"lucas_gage","account":"lucas_gage","metric":"news_articles","value":0}
 {"date":"2025-12-22","source":"gdelt","entity":"michael_flynn","account":"michael_flynn","metric":"news_articles","value":5}
+{"date":"2025-12-22","source":"gdelt","entity":"mike_cernovich","account":"mike_cernovich","metric":"news_articles","value":0}
 {"date":"2025-12-22","source":"gdelt","entity":"nick_fuentes","account":"nick_fuentes","metric":"news_articles","value":240}
 {"date":"2025-12-22","source":"gdelt","entity":"oath_keepers","account":"oath_keepers","metric":"news_articles","value":0}
 {"date":"2025-12-22","source":"gdelt","entity":"patriot_front","account":"patriot_front","metric":"news_articles","value":1}
@@ -679,6 +722,7 @@
 {"date":"2025-12-22","source":"gdelt","entity":"stew_peters","account":"stew_peters","metric":"news_articles","value":0}
 {"date":"2025-12-22","source":"gdelt","entity":"stewart_rhodes","account":"stewart_rhodes","metric":"news_articles","value":0}
 {"date":"2025-12-22","source":"gdelt","entity":"three_percenters","account":"three_percenters","metric":"news_articles","value":0}
+{"date":"2025-12-22","source":"gdelt","entity":"tucker_carlson","account":"tucker_carlson","metric":"news_articles","value":178}
 {"date":"2025-12-22","source":"gdelt","entity":"white_nationalism","account":"white_nationalism","metric":"news_articles","value":163}
 {"date":"2025-12-23","source":"gdelt","entity":"_total","account":"us","metric":"news_total","value":219233}
 {"date":"2025-12-23","source":"gdelt","entity":"active_clubs","account":"active_clubs","metric":"news_articles","value":1}
@@ -700,6 +744,7 @@
 {"date":"2025-12-23","source":"gdelt","entity":"jared_taylor","account":"jared_taylor","metric":"news_articles","value":0}
 {"date":"2025-12-23","source":"gdelt","entity":"lucas_gage","account":"lucas_gage","metric":"news_articles","value":0}
 {"date":"2025-12-23","source":"gdelt","entity":"michael_flynn","account":"michael_flynn","metric":"news_articles","value":1}
+{"date":"2025-12-23","source":"gdelt","entity":"mike_cernovich","account":"mike_cernovich","metric":"news_articles","value":1}
 {"date":"2025-12-23","source":"gdelt","entity":"nick_fuentes","account":"nick_fuentes","metric":"news_articles","value":90}
 {"date":"2025-12-23","source":"gdelt","entity":"oath_keepers","account":"oath_keepers","metric":"news_articles","value":2}
 {"date":"2025-12-23","source":"gdelt","entity":"patriot_front","account":"patriot_front","metric":"news_articles","value":0}
@@ -710,6 +755,7 @@
 {"date":"2025-12-23","source":"gdelt","entity":"stew_peters","account":"stew_peters","metric":"news_articles","value":0}
 {"date":"2025-12-23","source":"gdelt","entity":"stewart_rhodes","account":"stewart_rhodes","metric":"news_articles","value":1}
 {"date":"2025-12-23","source":"gdelt","entity":"three_percenters","account":"three_percenters","metric":"news_articles","value":0}
+{"date":"2025-12-23","source":"gdelt","entity":"tucker_carlson","account":"tucker_carlson","metric":"news_articles","value":100}
 {"date":"2025-12-23","source":"gdelt","entity":"white_nationalism","account":"white_nationalism","metric":"news_articles","value":126}
 {"date":"2025-12-24","source":"gdelt","entity":"_total","account":"us","metric":"news_total","value":187761}
 {"date":"2025-12-24","source":"gdelt","entity":"active_clubs","account":"active_clubs","metric":"news_articles","value":1}
@@ -731,6 +777,7 @@
 {"date":"2025-12-24","source":"gdelt","entity":"jared_taylor","account":"jared_taylor","metric":"news_articles","value":1}
 {"date":"2025-12-24","source":"gdelt","entity":"lucas_gage","account":"lucas_gage","metric":"news_articles","value":0}
 {"date":"2025-12-24","source":"gdelt","entity":"michael_flynn","account":"michael_flynn","metric":"news_articles","value":1}
+{"date":"2025-12-24","source":"gdelt","entity":"mike_cernovich","account":"mike_cernovich","metric":"news_articles","value":0}
 {"date":"2025-12-24","source":"gdelt","entity":"nick_fuentes","account":"nick_fuentes","metric":"news_articles","value":20}
 {"date":"2025-12-24","source":"gdelt","entity":"oath_keepers","account":"oath_keepers","metric":"news_articles","value":1}
 {"date":"2025-12-24","source":"gdelt","entity":"patriot_front","account":"patriot_front","metric":"news_articles","value":0}
@@ -741,6 +788,7 @@
 {"date":"2025-12-24","source":"gdelt","entity":"stew_peters","account":"stew_peters","metric":"news_articles","value":0}
 {"date":"2025-12-24","source":"gdelt","entity":"stewart_rhodes","account":"stewart_rhodes","metric":"news_articles","value":0}
 {"date":"2025-12-24","source":"gdelt","entity":"three_percenters","account":"three_percenters","metric":"news_articles","value":0}
+{"date":"2025-12-24","source":"gdelt","entity":"tucker_carlson","account":"tucker_carlson","metric":"news_articles","value":23}
 {"date":"2025-12-24","source":"gdelt","entity":"white_nationalism","account":"white_nationalism","metric":"news_articles","value":16}
 {"date":"2025-12-25","source":"gdelt","entity":"_total","account":"us","metric":"news_total","value":140380}
 {"date":"2025-12-25","source":"gdelt","entity":"active_clubs","account":"active_clubs","metric":"news_articles","value":0}
@@ -762,6 +810,7 @@
 {"date":"2025-12-25","source":"gdelt","entity":"jared_taylor","account":"jared_taylor","metric":"news_articles","value":0}
 {"date":"2025-12-25","source":"gdelt","entity":"lucas_gage","account":"lucas_gage","metric":"news_articles","value":0}
 {"date":"2025-12-25","source":"gdelt","entity":"michael_flynn","account":"michael_flynn","metric":"news_articles","value":0}
+{"date":"2025-12-25","source":"gdelt","entity":"mike_cernovich","account":"mike_cernovich","metric":"news_articles","value":0}
 {"date":"2025-12-25","source":"gdelt","entity":"nick_fuentes","account":"nick_fuentes","metric":"news_articles","value":13}
 {"date":"2025-12-25","source":"gdelt","entity":"oath_keepers","account":"oath_keepers","metric":"news_articles","value":0}
 {"date":"2025-12-25","source":"gdelt","entity":"patriot_front","account":"patriot_front","metric":"news_articles","value":0}
@@ -772,6 +821,7 @@
 {"date":"2025-12-25","source":"gdelt","entity":"stew_peters","account":"stew_peters","metric":"news_articles","value":1}
 {"date":"2025-12-25","source":"gdelt","entity":"stewart_rhodes","account":"stewart_rhodes","metric":"news_articles","value":0}
 {"date":"2025-12-25","source":"gdelt","entity":"three_percenters","account":"three_percenters","metric":"news_articles","value":0}
+{"date":"2025-12-25","source":"gdelt","entity":"tucker_carlson","account":"tucker_carlson","metric":"news_articles","value":13}
 {"date":"2025-12-25","source":"gdelt","entity":"white_nationalism","account":"white_nationalism","metric":"news_articles","value":9}
 {"date":"2025-12-26","source":"gdelt","entity":"_total","account":"us","metric":"news_total","value":159916}
 {"date":"2025-12-26","source":"gdelt","entity":"active_clubs","account":"active_clubs","metric":"news_articles","value":0}
@@ -793,6 +843,7 @@
 {"date":"2025-12-26","source":"gdelt","entity":"jared_taylor","account":"jared_taylor","metric":"news_articles","value":0}
 {"date":"2025-12-26","source":"gdelt","entity":"lucas_gage","account":"lucas_gage","metric":"news_articles","value":0}
 {"date":"2025-12-26","source":"gdelt","entity":"michael_flynn","account":"michael_flynn","metric":"news_articles","value":1}
+{"date":"2025-12-26","source":"gdelt","entity":"mike_cernovich","account":"mike_cernovich","metric":"news_articles","value":0}
 {"date":"2025-12-26","source":"gdelt","entity":"nick_fuentes","account":"nick_fuentes","metric":"news_articles","value":18}
 {"date":"2025-12-26","source":"gdelt","entity":"oath_keepers","account":"oath_keepers","metric":"news_articles","value":3}
 {"date":"2025-12-26","source":"gdelt","entity":"patriot_front","account":"patriot_front","metric":"news_articles","value":0}
@@ -803,6 +854,7 @@
 {"date":"2025-12-26","source":"gdelt","entity":"stew_peters","account":"stew_peters","metric":"news_articles","value":0}
 {"date":"2025-12-26","source":"gdelt","entity":"stewart_rhodes","account":"stewart_rhodes","metric":"news_articles","value":0}
 {"date":"2025-12-26","source":"gdelt","entity":"three_percenters","account":"three_percenters","metric":"news_articles","value":0}
+{"date":"2025-12-26","source":"gdelt","entity":"tucker_carlson","account":"tucker_carlson","metric":"news_articles","value":30}
 {"date":"2025-12-26","source":"gdelt","entity":"white_nationalism","account":"white_nationalism","metric":"news_articles","value":22}
 {"date":"2025-12-27","source":"gdelt","entity":"_total","account":"us","metric":"news_total","value":137431}
 {"date":"2025-12-27","source":"gdelt","entity":"active_clubs","account":"active_clubs","metric":"news_articles","value":0}
@@ -824,6 +876,7 @@
 {"date":"2025-12-27","source":"gdelt","entity":"jared_taylor","account":"jared_taylor","metric":"news_articles","value":0}
 {"date":"2025-12-27","source":"gdelt","entity":"lucas_gage","account":"lucas_gage","metric":"news_articles","value":0}
 {"date":"2025-12-27","source":"gdelt","entity":"michael_flynn","account":"michael_flynn","metric":"news_articles","value":0}
+{"date":"2025-12-27","source":"gdelt","entity":"mike_cernovich","account":"mike_cernovich","metric":"news_articles","value":0}
 {"date":"2025-12-27","source":"gdelt","entity":"nick_fuentes","account":"nick_fuentes","metric":"news_articles","value":11}
 {"date":"2025-12-27","source":"gdelt","entity":"oath_keepers","account":"oath_keepers","metric":"news_articles","value":0}
 {"date":"2025-12-27","source":"gdelt","entity":"patriot_front","account":"patriot_front","metric":"news_articles","value":0}
@@ -834,6 +887,7 @@
 {"date":"2025-12-27","source":"gdelt","entity":"stew_peters","account":"stew_peters","metric":"news_articles","value":0}
 {"date":"2025-12-27","source":"gdelt","entity":"stewart_rhodes","account":"stewart_rhodes","metric":"news_articles","value":0}
 {"date":"2025-12-27","source":"gdelt","entity":"three_percenters","account":"three_percenters","metric":"news_articles","value":0}
+{"date":"2025-12-27","source":"gdelt","entity":"tucker_carlson","account":"tucker_carlson","metric":"news_articles","value":19}
 {"date":"2025-12-27","source":"gdelt","entity":"white_nationalism","account":"white_nationalism","metric":"news_articles","value":17}
 {"date":"2025-12-28","source":"gdelt","entity":"_total","account":"us","metric":"news_total","value":131303}
 {"date":"2025-12-28","source":"gdelt","entity":"active_clubs","account":"active_clubs","metric":"news_articles","value":0}
@@ -855,6 +909,7 @@
 {"date":"2025-12-28","source":"gdelt","entity":"jared_taylor","account":"jared_taylor","metric":"news_articles","value":0}
 {"date":"2025-12-28","source":"gdelt","entity":"lucas_gage","account":"lucas_gage","metric":"news_articles","value":0}
 {"date":"2025-12-28","source":"gdelt","entity":"michael_flynn","account":"michael_flynn","metric":"news_articles","value":3}
+{"date":"2025-12-28","source":"gdelt","entity":"mike_cernovich","account":"mike_cernovich","metric":"news_articles","value":0}
 {"date":"2025-12-28","source":"gdelt","entity":"nick_fuentes","account":"nick_fuentes","metric":"news_articles","value":7}
 {"date":"2025-12-28","source":"gdelt","entity":"oath_keepers","account":"oath_keepers","metric":"news_articles","value":0}
 {"date":"2025-12-28","source":"gdelt","entity":"patriot_front","account":"patriot_front","metric":"news_articles","value":1}
@@ -865,6 +920,7 @@
 {"date":"2025-12-28","source":"gdelt","entity":"stew_peters","account":"stew_peters","metric":"news_articles","value":0}
 {"date":"2025-12-28","source":"gdelt","entity":"stewart_rhodes","account":"stewart_rhodes","metric":"news_articles","value":0}
 {"date":"2025-12-28","source":"gdelt","entity":"three_percenters","account":"three_percenters","metric":"news_articles","value":0}
+{"date":"2025-12-28","source":"gdelt","entity":"tucker_carlson","account":"tucker_carlson","metric":"news_articles","value":18}
 {"date":"2025-12-28","source":"gdelt","entity":"white_nationalism","account":"white_nationalism","metric":"news_articles","value":13}
 {"date":"2025-12-29","source":"gdelt","entity":"_total","account":"us","metric":"news_total","value":176613}
 {"date":"2025-12-29","source":"gdelt","entity":"active_clubs","account":"active_clubs","metric":"news_articles","value":0}
@@ -886,6 +942,7 @@
 {"date":"2025-12-29","source":"gdelt","entity":"jared_taylor","account":"jared_taylor","metric":"news_articles","value":0}
 {"date":"2025-12-29","source":"gdelt","entity":"lucas_gage","account":"lucas_gage","metric":"news_articles","value":0}
 {"date":"2025-12-29","source":"gdelt","entity":"michael_flynn","account":"michael_flynn","metric":"news_articles","value":0}
+{"date":"2025-12-29","source":"gdelt","entity":"mike_cernovich","account":"mike_cernovich","metric":"news_articles","value":1}
 {"date":"2025-12-29","source":"gdelt","entity":"nick_fuentes","account":"nick_fuentes","metric":"news_articles","value":16}
 {"date":"2025-12-29","source":"gdelt","entity":"oath_keepers","account":"oath_keepers","metric":"news_articles","value":2}
 {"date":"2025-12-29","source":"gdelt","entity":"patriot_front","account":"patriot_front","metric":"news_articles","value":0}
@@ -896,6 +953,7 @@
 {"date":"2025-12-29","source":"gdelt","entity":"stew_peters","account":"stew_peters","metric":"news_articles","value":0}
 {"date":"2025-12-29","source":"gdelt","entity":"stewart_rhodes","account":"stewart_rhodes","metric":"news_articles","value":1}
 {"date":"2025-12-29","source":"gdelt","entity":"three_percenters","account":"three_percenters","metric":"news_articles","value":0}
+{"date":"2025-12-29","source":"gdelt","entity":"tucker_carlson","account":"tucker_carlson","metric":"news_articles","value":24}
 {"date":"2025-12-29","source":"gdelt","entity":"white_nationalism","account":"white_nationalism","metric":"news_articles","value":15}
 {"date":"2025-12-30","source":"gdelt","entity":"_total","account":"us","metric":"news_total","value":154614}
 {"date":"2025-12-30","source":"gdelt","entity":"active_clubs","account":"active_clubs","metric":"news_articles","value":0}
@@ -917,6 +975,7 @@
 {"date":"2025-12-30","source":"gdelt","entity":"jared_taylor","account":"jared_taylor","metric":"news_articles","value":0}
 {"date":"2025-12-30","source":"gdelt","entity":"lucas_gage","account":"lucas_gage","metric":"news_articles","value":0}
 {"date":"2025-12-30","source":"gdelt","entity":"michael_flynn","account":"michael_flynn","metric":"news_articles","value":1}
+{"date":"2025-12-30","source":"gdelt","entity":"mike_cernovich","account":"mike_cernovich","metric":"news_articles","value":1}
 {"date":"2025-12-30","source":"gdelt","entity":"nick_fuentes","account":"nick_fuentes","metric":"news_articles","value":10}
 {"date":"2025-12-30","source":"gdelt","entity":"oath_keepers","account":"oath_keepers","metric":"news_articles","value":0}
 {"date":"2025-12-30","source":"gdelt","entity":"patriot_front","account":"patriot_front","metric":"news_articles","value":0}
@@ -927,6 +986,7 @@
 {"date":"2025-12-30","source":"gdelt","entity":"stew_peters","account":"stew_peters","metric":"news_articles","value":0}
 {"date":"2025-12-30","source":"gdelt","entity":"stewart_rhodes","account":"stewart_rhodes","metric":"news_articles","value":0}
 {"date":"2025-12-30","source":"gdelt","entity":"three_percenters","account":"three_percenters","metric":"news_articles","value":0}
+{"date":"2025-12-30","source":"gdelt","entity":"tucker_carlson","account":"tucker_carlson","metric":"news_articles","value":18}
 {"date":"2025-12-30","source":"gdelt","entity":"white_nationalism","account":"white_nationalism","metric":"news_articles","value":22}
 {"date":"2025-12-31","source":"gdelt","entity":"_total","account":"us","metric":"news_total","value":177972}
 {"date":"2025-12-31","source":"gdelt","entity":"active_clubs","account":"active_clubs","metric":"news_articles","value":0}
@@ -948,6 +1008,7 @@
 {"date":"2025-12-31","source":"gdelt","entity":"jared_taylor","account":"jared_taylor","metric":"news_articles","value":1}
 {"date":"2025-12-31","source":"gdelt","entity":"lucas_gage","account":"lucas_gage","metric":"news_articles","value":0}
 {"date":"2025-12-31","source":"gdelt","entity":"michael_flynn","account":"michael_flynn","metric":"news_articles","value":1}
+{"date":"2025-12-31","source":"gdelt","entity":"mike_cernovich","account":"mike_cernovich","metric":"news_articles","value":0}
 {"date":"2025-12-31","source":"gdelt","entity":"nick_fuentes","account":"nick_fuentes","metric":"news_articles","value":17}
 {"date":"2025-12-31","source":"gdelt","entity":"oath_keepers","account":"oath_keepers","metric":"news_articles","value":1}
 {"date":"2025-12-31","source":"gdelt","entity":"patriot_front","account":"patriot_front","metric":"news_articles","value":0}
@@ -958,4 +1019,5 @@
 {"date":"2025-12-31","source":"gdelt","entity":"stew_peters","account":"stew_peters","metric":"news_articles","value":0}
 {"date":"2025-12-31","source":"gdelt","entity":"stewart_rhodes","account":"stewart_rhodes","metric":"news_articles","value":2}
 {"date":"2025-12-31","source":"gdelt","entity":"three_percenters","account":"three_percenters","metric":"news_articles","value":0}
+{"date":"2025-12-31","source":"gdelt","entity":"tucker_carlson","account":"tucker_carlson","metric":"news_articles","value":26}
 {"date":"2025-12-31","source":"gdelt","entity":"white_nationalism","account":"white_nationalism","metric":"news_articles","value":19}
