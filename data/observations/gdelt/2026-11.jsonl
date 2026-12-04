@@ -672,6 +672,7 @@
 {"date":"2026-11-29","source":"gdelt","entity":"jake_shields","account":"jake_shields","metric":"news_articles","value":0}
 {"date":"2026-11-29","source":"gdelt","entity":"jared_taylor","account":"jared_taylor","metric":"news_articles","value":0}
 {"date":"2026-11-29","source":"gdelt","entity":"mike_cernovich","account":"mike_cernovich","metric":"news_articles","value":0}
+{"date":"2026-11-29","source":"gdelt","entity":"nick_fuentes","account":"nick_fuentes","metric":"news_articles","value":3}
 {"date":"2026-11-29","source":"gdelt","entity":"peter_brimelow","account":"peter_brimelow","metric":"news_articles","value":0}
 {"date":"2026-11-29","source":"gdelt","entity":"stefan_molyneux","account":"stefan_molyneux","metric":"news_articles","value":0}
 {"date":"2026-11-29","source":"gdelt","entity":"stewart_rhodes","account":"stewart_rhodes","metric":"news_articles","value":16}
@@ -688,6 +689,7 @@
 {"date":"2026-11-30","source":"gdelt","entity":"jake_shields","account":"jake_shields","metric":"news_articles","value":0}
 {"date":"2026-11-30","source":"gdelt","entity":"jared_taylor","account":"jared_taylor","metric":"news_articles","value":0}
 {"date":"2026-11-30","source":"gdelt","entity":"mike_cernovich","account":"mike_cernovich","metric":"news_articles","value":0}
+{"date":"2026-11-30","source":"gdelt","entity":"nick_fuentes","account":"nick_fuentes","metric":"news_articles","value":1}
 {"date":"2026-11-30","source":"gdelt","entity":"peter_brimelow","account":"peter_brimelow","metric":"news_articles","value":0}
 {"date":"2026-11-30","source":"gdelt","entity":"stefan_molyneux","account":"stefan_molyneux","metric":"news_articles","value":0}
 {"date":"2026-11-30","source":"gdelt","entity":"stewart_rhodes","account":"stewart_rhodes","metric":"news_articles","value":0}
