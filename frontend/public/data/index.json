@@ -3,10 +3,10 @@
   {
    "accounts": [
     {
-     "annual_growth": 0.044645,
-     "as_of": "2026-12-05",
-     "followers": 1322246,
-     "growth_days": 18,
+     "annual_growth": 0.041505,
+     "as_of": "2026-12-06",
+     "followers": 1322197,
+     "growth_days": 19,
      "handle": "NickJFuentes",
      "platform": "x",
      "unverified": false,
@@ -24,26 +24,26 @@
     },
     {
      "annual_growth": 0.0,
-     "as_of": "2026-12-05",
+     "as_of": "2026-12-06",
      "followers": 6433,
-     "growth_days": 18,
+     "growth_days": 19,
      "handle": "americafirst",
      "platform": "bitchute",
      "unverified": false,
-     "views_7d": 614.0
+     "views_7d": 617.0
     },
     {
-     "annual_growth": -0.08866,
-     "as_of": "2026-12-05",
-     "followers": 111792,
-     "growth_days": 18,
+     "annual_growth": -0.087495,
+     "as_of": "2026-12-06",
+     "followers": 111771,
+     "growth_days": 19,
      "handle": "nickjfuentes",
      "platform": "telegram",
      "unverified": false,
-     "views_7d": 373400
+     "views_7d": 316700
     }
    ],
-   "audience": 1326979.019905,
+   "audience": 1326928.425628,
    "basis": [
     {
      "org": "SPLC",
@@ -55,7 +55,7 @@
     }
    ],
    "basket": "extremism",
-   "basket_share": 0.037837,
+   "basket_share": 0.037835,
    "charts": [],
    "cohort": "white_nationalist",
    "id": "nick_fuentes",
@@ -64,7 +64,7 @@
    "news_7d": 6.0,
    "tier": "core",
    "weight": 1.0,
-   "wiki_daily": 8478.714286,
+   "wiki_daily": 9339.142857,
    "wikipedia": [
     "Nick_Fuentes"
    ]
@@ -72,10 +72,10 @@
   {
    "accounts": [
     {
-     "annual_growth": -0.031476,
-     "as_of": "2026-12-05",
-     "followers": 938899,
-     "growth_days": 18,
+     "annual_growth": -0.021453,
+     "as_of": "2026-12-06",
+     "followers": 939320,
+     "growth_days": 19,
      "handle": "realstewpeters",
      "platform": "x",
      "unverified": false,
@@ -92,27 +92,27 @@
      "views_7d": null
     },
     {
-     "annual_growth": 0.028534,
-     "as_of": "2026-12-05",
-     "followers": 15146,
-     "growth_days": 18,
+     "annual_growth": 0.025711,
+     "as_of": "2026-12-06",
+     "followers": 15145,
+     "growth_days": 19,
      "handle": "stewpeters",
      "platform": "bitchute",
      "unverified": false,
-     "views_7d": 6310.0
+     "views_7d": 6233.0
     },
     {
-     "annual_growth": -0.197679,
-     "as_of": "2026-12-05",
-     "followers": 130303,
-     "growth_days": 18,
+     "annual_growth": -0.194287,
+     "as_of": "2026-12-06",
+     "followers": 130253,
+     "growth_days": 19,
      "handle": "StewPeters",
      "platform": "telegram",
      "unverified": false,
-     "views_7d": 47490
+     "views_7d": 49970
     }
    ],
-   "audience": 948018.778994,
+   "audience": 948428.846796,
    "basis": [
     {
      "org": "SPLC",
@@ -124,7 +124,7 @@
     }
    ],
    "basket": "extremism",
-   "basket_share": 0.027032,
+   "basket_share": 0.027043,
    "charts": [],
    "cohort": "antisemitic_conspiracy",
    "id": "stew_peters",
@@ -133,7 +133,7 @@
    "news_7d": null,
    "tier": "core",
    "weight": 1.0,
-   "wiki_daily": 99.714286,
+   "wiki_daily": 98.142857,
    "wikipedia": [
     "Stew_Peters"
    ]
@@ -142,19 +142,19 @@
    "accounts": [
     {
      "annual_growth": 0.0,
-     "as_of": "2026-12-05",
+     "as_of": "2026-12-06",
      "followers": 6070000,
-     "growth_days": 18,
+     "growth_days": 19,
      "handle": "RealCandaceO",
      "platform": "youtube",
      "unverified": false,
-     "views_7d": 2996312.0
+     "views_7d": 2980214.0
     },
     {
-     "annual_growth": -0.084615,
-     "as_of": "2026-12-05",
-     "followers": 7721751,
-     "growth_days": 18,
+     "annual_growth": -0.081617,
+     "as_of": "2026-12-06",
+     "followers": 7721195,
+     "growth_days": 19,
      "handle": "RealCandaceO",
      "platform": "x",
      "unverified": false,
@@ -171,7 +171,7 @@
      "views_7d": null
     }
    ],
-   "audience": 9821931.50587,
+   "audience": 9821494.39892,
    "basis": [
     {
      "org": "ADL",
@@ -179,11 +179,11 @@
     }
    ],
    "basket": "extremism",
-   "basket_share": 0.28006,
+   "basket_share": 0.280045,
    "charts": [
     {
      "chart": "news",
-     "rank": 42,
+     "rank": 53,
      "show": "Candace"
     }
    ],
@@ -191,10 +191,10 @@
    "id": "candace_owens",
    "kind": "person",
    "name": "Candace Owens",
-   "news_7d": 3.0,
+   "news_7d": 2.0,
    "tier": "core",
    "weight": 1.0,
-   "wiki_daily": 1816.857143,
+   "wiki_daily": 1800.428571,
    "wikipedia": [
     "Candace_Owens"
    ]
@@ -212,17 +212,17 @@
      "views_7d": null
     },
     {
-     "annual_growth": -0.139395,
-     "as_of": "2026-12-05",
-     "followers": 32837,
-     "growth_days": 18,
+     "annual_growth": -0.140149,
+     "as_of": "2026-12-06",
+     "followers": 32822,
+     "growth_days": 19,
      "handle": "jacksonhinkle",
      "platform": "telegram",
      "unverified": false,
-     "views_7d": 4040
+     "views_7d": 8520
     }
    ],
-   "audience": 32837.0,
+   "audience": 32822.0,
    "basis": [
     {
      "org": "ADL",
@@ -239,7 +239,7 @@
    "news_7d": 0.0,
    "tier": "core",
    "weight": 1.0,
-   "wiki_daily": 735.0,
+   "wiki_daily": 737.571429,
    "wikipedia": [
     "Jackson_Hinkle"
    ]
@@ -247,17 +247,17 @@
   {
    "accounts": [
     {
-     "annual_growth": 0.13794,
-     "as_of": "2026-12-05",
-     "followers": 918734,
-     "growth_days": 18,
+     "annual_growth": 0.144492,
+     "as_of": "2026-12-06",
+     "followers": 919334,
+     "growth_days": 19,
      "handle": "jakeshieldsajj",
      "platform": "x",
      "unverified": false,
      "views_7d": null
     }
    ],
-   "audience": 918734.0,
+   "audience": 919334.0,
    "basis": [
     {
      "org": "ADL",
@@ -265,7 +265,7 @@
     }
    ],
    "basket": "extremism",
-   "basket_share": 0.026197,
+   "basket_share": 0.026213,
    "charts": [],
    "cohort": "antisemitic_conspiracy",
    "id": "jake_shields",
@@ -274,7 +274,7 @@
    "news_7d": 0.0,
    "tier": "core",
    "weight": 1.0,
-   "wiki_daily": 250.428571,
+   "wiki_daily": 257.714286,
    "wikipedia": [
     "Jake_Shields"
    ]
@@ -295,10 +295,10 @@
    "id": "lucas_gage",
    "kind": "person",
    "name": "Lucas Gage",
-   "news_7d": null,
+   "news_7d": 0.0,
    "tier": "core",
    "weight": 1.0,
-   "wiki_daily": 90.0,
+   "wiki_daily": 109.857143,
    "wikipedia": [
     "Lucas_Gage"
    ]
@@ -306,17 +306,17 @@
   {
    "accounts": [
     {
-     "annual_growth": -0.025338,
-     "as_of": "2026-12-05",
-     "followers": 113702,
-     "growth_days": 18,
+     "annual_growth": -0.02468,
+     "as_of": "2026-12-06",
+     "followers": 113698,
+     "growth_days": 19,
      "handle": "RichardBSpencer",
      "platform": "x",
      "unverified": false,
      "views_7d": null
     }
    ],
-   "audience": 113702.0,
+   "audience": 113698.0,
    "basis": [
     {
      "org": "SPLC",
@@ -333,7 +333,7 @@
    "news_7d": null,
    "tier": "core",
    "weight": 1.0,
-   "wiki_daily": 692.571429,
+   "wiki_daily": 670.571429,
    "wikipedia": [
     "Richard_B._Spencer"
    ]
@@ -361,7 +361,7 @@
    "news_7d": 0.0,
    "tier": "core",
    "weight": 1.0,
-   "wiki_daily": 430.428571,
+   "wiki_daily": 359.285714,
    "wikipedia": [
     "Jared_Taylor",
     "American_Renaissance_(magazine)"
@@ -371,13 +371,13 @@
    "accounts": [
     {
      "annual_growth": 0.0,
-     "as_of": "2026-12-05",
+     "as_of": "2026-12-06",
      "followers": 4055,
-     "growth_days": 18,
+     "growth_days": 19,
      "handle": "davidduke",
      "platform": "bitchute",
      "unverified": false,
-     "views_7d": 145.0
+     "views_7d": 155.0
     }
    ],
    "audience": 4055.0,
@@ -397,7 +397,7 @@
    "news_7d": null,
    "tier": "core",
    "weight": 1.0,
-   "wiki_daily": 1599.714286,
+   "wiki_daily": 1667.857143,
    "wikipedia": [
     "David_Duke"
    ]
@@ -434,27 +434,27 @@
   {
    "accounts": [
     {
-     "annual_growth": 0.010915,
-     "as_of": "2026-12-05",
-     "followers": 431592,
-     "growth_days": 18,
+     "annual_growth": 0.01611,
+     "as_of": "2026-12-06",
+     "followers": 431720,
+     "growth_days": 19,
      "handle": "StefanMolyneux",
      "platform": "x",
      "unverified": false,
      "views_7d": null
     },
     {
-     "annual_growth": 0.000249,
-     "as_of": "2026-12-05",
-     "followers": 81567,
-     "growth_days": 18,
+     "annual_growth": 0.0,
+     "as_of": "2026-12-06",
+     "followers": 81566,
+     "growth_days": 19,
      "handle": "freedomainradio",
      "platform": "bitchute",
      "unverified": false,
-     "views_7d": 16704.0
+     "views_7d": 17040.0
     }
    ],
-   "audience": 439232.091215,
+   "audience": 439357.679751,
    "basis": [
     {
      "org": "SPLC",
@@ -462,7 +462,7 @@
     }
    ],
    "basket": "extremism",
-   "basket_share": 0.012524,
+   "basket_share": 0.012528,
    "charts": [],
    "cohort": "white_nationalist",
    "id": "stefan_molyneux",
@@ -471,7 +471,7 @@
    "news_7d": 0.0,
    "tier": "core",
    "weight": 1.0,
-   "wiki_daily": 192.285714,
+   "wiki_daily": 193.571429,
    "wikipedia": [
     "Stefan_Molyneux"
    ]
@@ -495,7 +495,7 @@
    "news_7d": 0.0,
    "tier": "core",
    "weight": 1.0,
-   "wiki_daily": 230.571429,
+   "wiki_daily": 223.0,
    "wikipedia": [
     "Andrew_Anglin"
    ]
@@ -519,7 +519,7 @@
    "news_7d": null,
    "tier": "core",
    "weight": 1.0,
-   "wiki_daily": 51.428571,
+   "wiki_daily": 47.428571,
    "wikipedia": [
     "Mike_Enoch"
    ]
@@ -527,14 +527,14 @@
   {
    "accounts": [
     {
-     "annual_growth": 0.005876,
-     "as_of": "2026-12-05",
+     "annual_growth": 0.005566,
+     "as_of": "2026-12-06",
      "followers": 20768,
-     "growth_days": 18,
+     "growth_days": 19,
      "handle": "emichaeljones",
      "platform": "bitchute",
      "unverified": false,
-     "views_7d": 8484.0
+     "views_7d": 8601.0
     }
    ],
    "audience": 20768.0,
@@ -554,7 +554,7 @@
    "news_7d": 0.0,
    "tier": "core",
    "weight": 1.0,
-   "wiki_daily": 117.428571,
+   "wiki_daily": 118.714286,
    "wikipedia": [
     "E._Michael_Jones"
    ]
@@ -578,7 +578,7 @@
    "news_7d": 16.0,
    "tier": "core",
    "weight": 1.0,
-   "wiki_daily": 376.0,
+   "wiki_daily": 287.571429,
    "wikipedia": [
     "Stewart_Rhodes"
    ]
@@ -602,7 +602,7 @@
    "news_7d": 0.0,
    "tier": "core",
    "weight": 1.0,
-   "wiki_daily": 361.285714,
+   "wiki_daily": 360.571429,
    "wikipedia": [
     "Enrique_Tarrio"
    ]
@@ -611,19 +611,19 @@
    "accounts": [
     {
      "annual_growth": 0.0,
-     "as_of": "2026-12-05",
+     "as_of": "2026-12-06",
      "followers": 5800000,
-     "growth_days": 18,
+     "growth_days": 19,
      "handle": "TuckerCarlson",
      "platform": "youtube",
      "unverified": false,
-     "views_7d": 8749273.0
+     "views_7d": 8563863.0
     },
     {
-     "annual_growth": -0.077942,
-     "as_of": "2026-12-05",
-     "followers": 17906737,
-     "growth_days": 18,
+     "annual_growth": -0.074574,
+     "as_of": "2026-12-06",
+     "followers": 17906154,
+     "growth_days": 19,
      "handle": "TuckerCarlson",
      "platform": "x",
      "unverified": false,
@@ -640,7 +640,7 @@
      "views_7d": null
     }
    ],
-   "audience": 18822625.480713,
+   "audience": 18822070.849716,
    "basis": [
     {
      "org": "SPLC",
@@ -652,16 +652,16 @@
     }
    ],
    "basket": "extremism",
-   "basket_share": 0.268352,
+   "basket_share": 0.268341,
    "charts": [
     {
      "chart": "news",
-     "rank": 11,
+     "rank": 13,
      "show": "The Tucker Carlson Show"
     },
     {
      "chart": "top",
-     "rank": 46,
+     "rank": 61,
      "show": "The Tucker Carlson Show"
     }
    ],
@@ -669,10 +669,10 @@
    "id": "tucker_carlson",
    "kind": "person",
    "name": "Tucker Carlson",
-   "news_7d": 32.0,
+   "news_7d": 27.0,
    "tier": "adjacent",
    "weight": 0.5,
-   "wiki_daily": 2527.571429,
+   "wiki_daily": 2469.571429,
    "wikipedia": [
     "Tucker_Carlson"
    ]
@@ -680,27 +680,27 @@
   {
    "accounts": [
     {
-     "annual_growth": 0.016964,
-     "as_of": "2026-12-05",
-     "followers": 4448798,
-     "growth_days": 18,
+     "annual_growth": 0.016485,
+     "as_of": "2026-12-06",
+     "followers": 4448894,
+     "growth_days": 19,
      "handle": "RealAlexJones",
      "platform": "x",
      "unverified": false,
      "views_7d": null
     },
     {
-     "annual_growth": -0.000374,
-     "as_of": "2026-12-05",
+     "annual_growth": -0.000355,
+     "as_of": "2026-12-06",
      "followers": 162435,
-     "growth_days": 18,
+     "growth_days": 19,
      "handle": "banned-dot-video",
      "platform": "bitchute",
      "unverified": false,
-     "views_7d": 67370.0
+     "views_7d": 68873.0
     }
    ],
-   "audience": 4451762.43459,
+   "audience": 4451858.370665,
    "basis": [
     {
      "org": "SPLC",
@@ -712,16 +712,16 @@
     }
    ],
    "basket": "extremism",
-   "basket_share": 0.063468,
+   "basket_share": 0.063469,
    "charts": [],
    "cohort": "conspiracy",
    "id": "alex_jones",
    "kind": "person",
    "name": "Alex Jones / Infowars",
-   "news_7d": 5.0,
+   "news_7d": 3.0,
    "tier": "adjacent",
    "weight": 0.5,
-   "wiki_daily": 2176.714286,
+   "wiki_daily": 2272.571429,
    "wikipedia": [
     "Alex_Jones",
     "Infowars"
@@ -730,27 +730,27 @@
   {
    "accounts": [
     {
-     "annual_growth": -0.066538,
-     "as_of": "2026-12-05",
+     "annual_growth": -0.063149,
+     "as_of": "2026-12-06",
      "followers": 5880,
-     "growth_days": 18,
+     "growth_days": 19,
      "handle": "JackPosobiec",
      "platform": "youtube",
      "unverified": false,
      "views_7d": 2.0
     },
     {
-     "annual_growth": -0.141211,
-     "as_of": "2026-12-05",
-     "followers": 3246468,
-     "growth_days": 18,
+     "annual_growth": -0.13462,
+     "as_of": "2026-12-06",
+     "followers": 3246406,
+     "growth_days": 19,
      "handle": "JackPosobiec",
      "platform": "x",
      "unverified": false,
      "views_7d": null
     }
    ],
-   "audience": 3246473.324921,
+   "audience": 3246411.325023,
    "basis": [
     {
      "org": "SPLC",
@@ -758,7 +758,7 @@
     }
    ],
    "basket": "extremism",
-   "basket_share": 0.046285,
+   "basket_share": 0.046283,
    "charts": [],
    "cohort": "conspiracy",
    "id": "jack_posobiec",
@@ -767,7 +767,7 @@
    "news_7d": 0.0,
    "tier": "adjacent",
    "weight": 0.5,
-   "wiki_daily": 287.285714,
+   "wiki_daily": 277.857143,
    "wikipedia": [
     "Jack_Posobiec"
    ]
@@ -775,27 +775,27 @@
   {
    "accounts": [
     {
-     "annual_growth": -0.06838,
-     "as_of": "2026-12-05",
-     "followers": 1448085,
-     "growth_days": 18,
+     "annual_growth": -0.064975,
+     "as_of": "2026-12-06",
+     "followers": 1448079,
+     "growth_days": 19,
      "handle": "Cernovich",
      "platform": "x",
      "unverified": false,
      "views_7d": null
     },
     {
-     "annual_growth": -0.207217,
-     "as_of": "2026-12-05",
-     "followers": 2518,
-     "growth_days": 18,
+     "annual_growth": -0.209626,
+     "as_of": "2026-12-06",
+     "followers": 2516,
+     "growth_days": 19,
      "handle": "Cernovich",
      "platform": "telegram",
      "unverified": false,
      "views_7d": 0
     }
    ],
-   "audience": 1448087.189208,
+   "audience": 1448081.185741,
    "basis": [
     {
      "org": "SPLC",
@@ -812,7 +812,7 @@
    "news_7d": 0.0,
    "tier": "adjacent",
    "weight": 0.5,
-   "wiki_daily": 110.0,
+   "wiki_daily": 110.714286,
    "wikipedia": [
     "Mike_Cernovich"
    ]
@@ -820,10 +820,10 @@
   {
    "accounts": [
     {
-     "annual_growth": -0.138956,
-     "as_of": "2026-12-05",
-     "followers": 10607255,
-     "growth_days": 18,
+     "annual_growth": -0.131728,
+     "as_of": "2026-12-06",
+     "followers": 10607523,
+     "growth_days": 19,
      "handle": "Cobratate",
      "platform": "x",
      "unverified": false,
@@ -840,17 +840,17 @@
      "views_7d": null
     },
     {
-     "annual_growth": -0.22487,
-     "as_of": "2026-12-05",
-     "followers": 288585,
-     "growth_days": 18,
+     "annual_growth": -0.225627,
+     "as_of": "2026-12-06",
+     "followers": 288369,
+     "growth_days": 19,
      "handle": "TateSpeech",
      "platform": "telegram",
      "unverified": false,
-     "views_7d": 244250
+     "views_7d": 291000
     }
    ],
-   "audience": 10611179.950281,
+   "audience": 10611441.979095,
    "basis": [
     {
      "org": "SPLC",
@@ -858,16 +858,16 @@
     }
    ],
    "basket": "extremism",
-   "basket_share": 0.151282,
+   "basket_share": 0.151284,
    "charts": [],
    "cohort": "male_supremacy",
    "id": "andrew_tate",
    "kind": "person",
    "name": "Andrew Tate",
-   "news_7d": 9.0,
+   "news_7d": 7.0,
    "tier": "adjacent",
    "weight": 0.5,
-   "wiki_daily": 9664.571429,
+   "wiki_daily": 9456.285714,
    "wikipedia": [
     "Andrew_Tate"
    ]
@@ -875,27 +875,27 @@
   {
    "accounts": [
     {
-     "annual_growth": -0.074612,
-     "as_of": "2026-12-05",
-     "followers": 2273119,
-     "growth_days": 18,
+     "annual_growth": -0.071267,
+     "as_of": "2026-12-06",
+     "followers": 2273063,
+     "growth_days": 19,
      "handle": "GenFlynn",
      "platform": "x",
      "unverified": false,
      "views_7d": null
     },
     {
-     "annual_growth": -0.180775,
-     "as_of": "2026-12-05",
-     "followers": 143092,
-     "growth_days": 18,
+     "annual_growth": -0.177451,
+     "as_of": "2026-12-06",
+     "followers": 143044,
+     "growth_days": 19,
      "handle": "RealGenFlynn",
      "platform": "telegram",
      "unverified": false,
-     "views_7d": 577030
+     "views_7d": 114400
     }
    ],
-   "audience": 2277618.3413,
+   "audience": 2277559.436745,
    "basis": [
     {
      "org": "SPLC",
@@ -903,16 +903,16 @@
     }
    ],
    "basket": "extremism",
-   "basket_share": 0.032472,
+   "basket_share": 0.032471,
    "charts": [],
    "cohort": "conspiracy",
    "id": "michael_flynn",
    "kind": "person",
    "name": "Michael Flynn",
-   "news_7d": null,
+   "news_7d": 0.0,
    "tier": "adjacent",
    "weight": 0.5,
-   "wiki_daily": 477.285714,
+   "wiki_daily": 559.714286,
    "wikipedia": [
     "Michael_Flynn"
    ]
@@ -930,17 +930,17 @@
      "views_7d": null
     },
     {
-     "annual_growth": -0.199495,
-     "as_of": "2026-12-05",
-     "followers": 49757,
-     "growth_days": 18,
+     "annual_growth": -0.195985,
+     "as_of": "2026-12-06",
+     "followers": 49738,
+     "growth_days": 19,
      "handle": "bannonwarroom",
      "platform": "telegram",
      "unverified": false,
-     "views_7d": 319825
+     "views_7d": 342228
     }
    ],
-   "audience": 49757.0,
+   "audience": 49738.0,
    "basis": [
     {
      "org": "ADL (as reported by The Forward)",
@@ -952,7 +952,7 @@
    "charts": [
     {
      "chart": "news",
-     "rank": 60,
+     "rank": 47,
      "show": "Bannon's War Room"
     }
    ],
@@ -960,10 +960,10 @@
    "id": "steve_bannon",
    "kind": "person",
    "name": "Steve Bannon / War Room",
-   "news_7d": null,
+   "news_7d": 17.0,
    "tier": "adjacent",
    "weight": 0.5,
-   "wiki_daily": 1160.285714,
+   "wiki_daily": 1167.857143,
    "wikipedia": [
     "Steve_Bannon"
    ]
@@ -971,27 +971,27 @@
   {
    "accounts": [
     {
-     "annual_growth": 0.078599,
-     "as_of": "2026-12-05",
+     "annual_growth": 0.074313,
+     "as_of": "2026-12-06",
      "followers": 53700,
-     "growth_days": 18,
+     "growth_days": 19,
      "handle": "MartyrMade",
      "platform": "youtube",
      "unverified": false,
-     "views_7d": 7850.0
+     "views_7d": 8041.0
     },
     {
-     "annual_growth": -0.042648,
-     "as_of": "2026-12-05",
-     "followers": 360190,
-     "growth_days": 18,
+     "annual_growth": -0.043464,
+     "as_of": "2026-12-06",
+     "followers": 360131,
+     "growth_days": 19,
      "handle": "martyrmade",
      "platform": "x",
      "unverified": false,
      "views_7d": null
     }
    ],
-   "audience": 364171.012163,
+   "audience": 364112.657238,
    "basis": [
     {
      "org": "ADL",
@@ -999,7 +999,7 @@
     }
    ],
    "basket": "extremism",
-   "basket_share": 0.005192,
+   "basket_share": 0.005191,
    "charts": [],
    "cohort": "antisemitic_conspiracy",
    "id": "darryl_cooper",
@@ -1008,7 +1008,7 @@
    "news_7d": 0.0,
    "tier": "adjacent",
    "weight": 0.5,
-   "wiki_daily": 156.428571,
+   "wiki_daily": 146.714286,
    "wikipedia": [
     "Darryl_Cooper"
    ]
@@ -1016,27 +1016,27 @@
   {
    "accounts": [
     {
-     "annual_growth": 0.077846,
-     "as_of": "2026-12-05",
+     "annual_growth": 0.073601,
+     "as_of": "2026-12-06",
      "followers": 813000,
-     "growth_days": 18,
+     "growth_days": 19,
      "handle": "IanCarrollShow",
      "platform": "youtube",
      "unverified": false,
-     "views_7d": 923834.0
+     "views_7d": 893342.0
     },
     {
-     "annual_growth": -0.025144,
-     "as_of": "2026-12-05",
-     "followers": 1398219,
-     "growth_days": 18,
+     "annual_growth": -0.026087,
+     "as_of": "2026-12-06",
+     "followers": 1398051,
+     "growth_days": 19,
      "handle": "IanCarrollShow",
      "platform": "x",
      "unverified": false,
      "views_7d": null
     }
    ],
-   "audience": 1617400.807457,
+   "audience": 1617255.576154,
    "basis": [
     {
      "org": "ADL",
@@ -1044,13 +1044,13 @@
     }
    ],
    "basket": "extremism",
-   "basket_share": 0.023059,
+   "basket_share": 0.023057,
    "charts": [],
    "cohort": "antisemitic_conspiracy",
    "id": "ian_carroll",
    "kind": "person",
    "name": "Ian Carroll",
-   "news_7d": null,
+   "news_7d": 0.0,
    "tier": "adjacent",
    "weight": 0.5,
    "wiki_daily": null,
@@ -1075,7 +1075,7 @@
    "news_7d": null,
    "tier": "core",
    "weight": 1.0,
-   "wiki_daily": 1820.142857,
+   "wiki_daily": 1843.285714,
    "wikipedia": [
     "Groypers"
    ]
@@ -1103,7 +1103,7 @@
    "news_7d": null,
    "tier": "core",
    "weight": 1.0,
-   "wiki_daily": 708.571429,
+   "wiki_daily": 718.571429,
    "wikipedia": [
     "Proud_Boys"
    ]
@@ -1131,7 +1131,7 @@
    "news_7d": null,
    "tier": "core",
    "weight": 1.0,
-   "wiki_daily": 569.142857,
+   "wiki_daily": 598.571429,
    "wikipedia": [
     "Patriot_Front"
    ]
@@ -1159,7 +1159,7 @@
    "news_7d": null,
    "tier": "core",
    "weight": 1.0,
-   "wiki_daily": 320.142857,
+   "wiki_daily": 312.571429,
    "wikipedia": [
     "Oath_Keepers"
    ]
@@ -1183,7 +1183,7 @@
    "news_7d": null,
    "tier": "core",
    "weight": 1.0,
-   "wiki_daily": 550.714286,
+   "wiki_daily": 493.0,
    "wikipedia": [
     "Three_Percenters"
    ]
@@ -1235,7 +1235,7 @@
    "news_7d": null,
    "tier": "core",
    "weight": 1.0,
-   "wiki_daily": 53.142857,
+   "wiki_daily": 52.714286,
    "wikipedia": [
     "Active_Club_Network"
    ]
@@ -1259,7 +1259,7 @@
    "news_7d": null,
    "tier": "core",
    "weight": 1.0,
-   "wiki_daily": 1551.285714,
+   "wiki_daily": 1530.714286,
    "wikipedia": [
     "Great_Replacement_conspiracy_theory",
     "White_genocide_conspiracy_theory"
@@ -1288,7 +1288,7 @@
    "news_7d": null,
    "tier": "core",
    "weight": 1.0,
-   "wiki_daily": 858.0,
+   "wiki_daily": 874.571429,
    "wikipedia": [
     "White_nationalism",
     "Alt-right"
@@ -1298,33 +1298,33 @@
    "accounts": [
     {
      "annual_growth": 0.0,
-     "as_of": "2026-12-05",
+     "as_of": "2026-12-06",
      "followers": 15600000,
-     "growth_days": 18,
+     "growth_days": 19,
      "handle": "FoxNews",
      "platform": "youtube",
      "unverified": false,
-     "views_7d": 60237909.0
+     "views_7d": 72864089.0
     },
     {
-     "annual_growth": -0.025987,
-     "as_of": "2026-12-05",
-     "followers": 29426956,
-     "growth_days": 18,
+     "annual_growth": -0.024163,
+     "as_of": "2026-12-06",
+     "followers": 29427699,
+     "growth_days": 19,
      "handle": "FoxNews",
      "platform": "x",
      "unverified": false,
      "views_7d": null
     }
    ],
-   "audience": 33306241.748746,
+   "audience": 33306898.21095,
    "basis": [],
    "basket": "reference",
-   "basket_share": 0.133378,
+   "basket_share": 0.13338,
    "charts": [
     {
      "chart": "news",
-     "rank": 59,
+     "rank": 58,
      "show": "Fox News Hourly Update"
     }
    ],
@@ -1335,7 +1335,7 @@
    "news_7d": null,
    "tier": "reference",
    "weight": 1.0,
-   "wiki_daily": 1102.714286,
+   "wiki_daily": 1151.857143,
    "wikipedia": [
     "Fox_News"
    ]
@@ -1344,29 +1344,29 @@
    "accounts": [
     {
      "annual_growth": 0.0,
-     "as_of": "2026-12-05",
+     "as_of": "2026-12-06",
      "followers": 20100000,
-     "growth_days": 18,
+     "growth_days": 19,
      "handle": "CNN",
      "platform": "youtube",
      "unverified": false,
-     "views_7d": 76208584.0
+     "views_7d": 75808798.0
     },
     {
-     "annual_growth": -0.030525,
-     "as_of": "2026-12-05",
-     "followers": 61635175,
-     "growth_days": 18,
+     "annual_growth": -0.029051,
+     "as_of": "2026-12-06",
+     "followers": 61634816,
+     "growth_days": 19,
      "handle": "CNN",
      "platform": "x",
      "unverified": false,
      "views_7d": null
     }
    ],
-   "audience": 64829814.108022,
+   "audience": 64829472.798673,
    "basis": [],
    "basket": "reference",
-   "basket_share": 0.259617,
+   "basket_share": 0.259615,
    "charts": [],
    "cohort": "reference",
    "id": "ref_cnn",
@@ -1375,7 +1375,7 @@
    "news_7d": null,
    "tier": "reference",
    "weight": 1.0,
-   "wiki_daily": 1313.142857,
+   "wiki_daily": 1306.285714,
    "wikipedia": [
     "CNN"
    ]
@@ -1384,13 +1384,13 @@
    "accounts": [
     {
      "annual_growth": 0.0,
-     "as_of": "2026-12-05",
+     "as_of": "2026-12-06",
      "followers": 10100000,
-     "growth_days": 18,
+     "growth_days": 19,
      "handle": "MSNOW",
      "platform": "youtube",
      "unverified": false,
-     "views_7d": 74078591.0
+     "views_7d": 84077413.0
     }
    ],
    "audience": 10100000.0,
@@ -1400,12 +1400,12 @@
    "charts": [
     {
      "chart": "news",
-     "rank": 32,
+     "rank": 56,
      "show": "Morning Joe"
     },
     {
      "chart": "news",
-     "rank": 111,
+     "rank": 105,
      "show": "The Rachel Maddow Show"
     }
    ],
@@ -1416,7 +1416,7 @@
    "news_7d": null,
    "tier": "reference",
    "weight": 1.0,
-   "wiki_daily": 835.428571,
+   "wiki_daily": 841.285714,
    "wikipedia": [
     "MS_NOW"
    ]
@@ -1424,34 +1424,34 @@
   {
    "accounts": [
     {
-     "annual_growth": 0.106988,
-     "as_of": "2026-12-05",
+     "annual_growth": 0.101082,
+     "as_of": "2026-12-06",
      "followers": 20000000,
-     "growth_days": 18,
+     "growth_days": 19,
      "handle": "ABCNews",
      "platform": "youtube",
      "unverified": false,
-     "views_7d": 43976515.0
+     "views_7d": 52947670.0
     },
     {
-     "annual_growth": -0.021036,
-     "as_of": "2026-12-05",
-     "followers": 18579411,
-     "growth_days": 18,
+     "annual_growth": -0.019751,
+     "as_of": "2026-12-06",
+     "followers": 18579597,
+     "growth_days": 19,
      "handle": "ABC",
      "platform": "x",
      "unverified": false,
      "views_7d": null
     }
    ],
-   "audience": 27298251.099785,
+   "audience": 27298377.693233,
    "basis": [],
    "basket": "reference",
-   "basket_share": 0.109318,
+   "basket_share": 0.109319,
    "charts": [
     {
      "chart": "news",
-     "rank": 52,
+     "rank": 93,
      "show": "Start Here"
     }
    ],
@@ -1462,7 +1462,7 @@
    "news_7d": null,
    "tier": "reference",
    "weight": 1.0,
-   "wiki_daily": 338.571429,
+   "wiki_daily": 335.857143,
    "wikipedia": [
     "ABC_News_(United_States)"
    ]
@@ -1471,26 +1471,26 @@
    "accounts": [
     {
      "annual_growth": 0.0,
-     "as_of": "2026-12-05",
+     "as_of": "2026-12-06",
      "followers": 12200000,
-     "growth_days": 18,
+     "growth_days": 19,
      "handle": "NBCNews",
      "platform": "youtube",
      "unverified": false,
-     "views_7d": 37059361.0
+     "views_7d": 37743151.0
     },
     {
-     "annual_growth": -0.017866,
-     "as_of": "2026-12-05",
-     "followers": 9274732,
-     "growth_days": 18,
+     "annual_growth": -0.016948,
+     "as_of": "2026-12-06",
+     "followers": 9274725,
+     "growth_days": 19,
      "handle": "NBCNews",
      "platform": "x",
      "unverified": false,
      "views_7d": null
     }
    ],
-   "audience": 15325164.066718,
+   "audience": 15325159.830345,
    "basis": [],
    "basket": "reference",
    "basket_share": 0.061371,
@@ -1502,7 +1502,7 @@
    "news_7d": null,
    "tier": "reference",
    "weight": 1.0,
-   "wiki_daily": 367.714286,
+   "wiki_daily": 350.428571,
    "wikipedia": [
     "NBC_News"
    ]
@@ -1510,30 +1510,30 @@
   {
    "accounts": [
     {
-     "annual_growth": 0.028828,
-     "as_of": "2026-12-05",
+     "annual_growth": 0.02729,
+     "as_of": "2026-12-06",
      "followers": 7140000,
-     "growth_days": 18,
+     "growth_days": 19,
      "handle": "CBSNews",
      "platform": "youtube",
      "unverified": false,
-     "views_7d": 15096072.0
+     "views_7d": 16353921.0
     },
     {
-     "annual_growth": -0.011135,
-     "as_of": "2026-12-05",
-     "followers": 9857693,
-     "growth_days": 18,
+     "annual_growth": -0.009962,
+     "as_of": "2026-12-06",
+     "followers": 9857999,
+     "growth_days": 19,
      "handle": "CBSNews",
      "platform": "x",
      "unverified": false,
      "views_7d": null
     }
    ],
-   "audience": 12171840.915911,
+   "audience": 12172088.739571,
    "basis": [],
    "basket": "reference",
-   "basket_share": 0.048743,
+   "basket_share": 0.048744,
    "charts": [],
    "cohort": "reference",
    "id": "ref_cbs_news",
@@ -1542,7 +1542,7 @@
    "news_7d": null,
    "tier": "reference",
    "weight": 1.0,
-   "wiki_daily": 321.285714,
+   "wiki_daily": 321.142857,
    "wikipedia": [
     "CBS_News"
    ]
@@ -1550,27 +1550,27 @@
   {
    "accounts": [
     {
-     "annual_growth": 0.412219,
-     "as_of": "2026-12-05",
+     "annual_growth": 0.386795,
+     "as_of": "2026-12-06",
      "followers": 948000,
-     "growth_days": 18,
+     "growth_days": 19,
      "handle": "NPR",
      "platform": "youtube",
      "unverified": false,
-     "views_7d": 2240112.0
+     "views_7d": 2271759.0
     },
     {
-     "annual_growth": -0.021122,
-     "as_of": "2026-12-05",
-     "followers": 7695554,
-     "growth_days": 18,
+     "annual_growth": -0.020376,
+     "as_of": "2026-12-06",
+     "followers": 7695409,
+     "growth_days": 19,
      "handle": "NPR",
      "platform": "x",
      "unverified": false,
      "views_7d": null
     }
    ],
-   "audience": 7753725.257379,
+   "audience": 7753581.345242,
    "basis": [],
    "basket": "reference",
    "basket_share": 0.03105,
@@ -1582,7 +1582,7 @@
     },
     {
      "chart": "top",
-     "rank": 9,
+     "rank": 7,
      "show": "Up First from NPR"
     }
    ],
@@ -1593,7 +1593,7 @@
    "news_7d": null,
    "tier": "reference",
    "weight": 1.0,
-   "wiki_daily": 808.857143,
+   "wiki_daily": 819.714286,
    "wikipedia": [
     "NPR"
    ]
@@ -1601,27 +1601,27 @@
   {
    "accounts": [
     {
-     "annual_growth": 0.120068,
-     "as_of": "2026-12-05",
+     "annual_growth": 0.113404,
+     "as_of": "2026-12-06",
      "followers": 5380000,
-     "growth_days": 18,
+     "growth_days": 19,
      "handle": "nytimes",
      "platform": "youtube",
      "unverified": false,
-     "views_7d": 4934616.0
+     "views_7d": 4998736.0
     },
     {
-     "annual_growth": -0.02291,
-     "as_of": "2026-12-05",
-     "followers": 53798565,
-     "growth_days": 18,
+     "annual_growth": -0.021624,
+     "as_of": "2026-12-06",
+     "followers": 53798832,
+     "growth_days": 19,
      "handle": "nytimes",
      "platform": "x",
      "unverified": false,
      "views_7d": null
     }
    ],
-   "audience": 54066902.963451,
+   "audience": 54067168.638317,
    "basis": [],
    "basket": "reference",
    "basket_share": 0.216516,
@@ -1644,7 +1644,7 @@
    "news_7d": null,
    "tier": "reference",
    "weight": 1.0,
-   "wiki_daily": 3814.142857,
+   "wiki_daily": 3951.142857,
    "wikipedia": [
     "The_New_York_Times"
    ]
@@ -1652,30 +1652,30 @@
   {
    "accounts": [
     {
-     "annual_growth": -0.028735,
-     "as_of": "2026-12-05",
+     "annual_growth": -0.027243,
+     "as_of": "2026-12-06",
      "followers": 6950000,
-     "growth_days": 18,
+     "growth_days": 19,
      "handle": "BenShapiro",
      "platform": "youtube",
      "unverified": false,
-     "views_7d": 5180855.0
+     "views_7d": 5308196.0
     },
     {
-     "annual_growth": -0.046832,
-     "as_of": "2026-12-05",
-     "followers": 8832198,
-     "growth_days": 18,
+     "annual_growth": -0.044909,
+     "as_of": "2026-12-06",
+     "followers": 8831964,
+     "growth_days": 19,
      "handle": "benshapiro",
      "platform": "x",
      "unverified": false,
      "views_7d": null
     }
    ],
-   "audience": 11238782.029704,
+   "audience": 11238598.137548,
    "basis": [],
    "basket": "reference",
-   "basket_share": 0.045007,
+   "basket_share": 0.045006,
    "charts": [
     {
      "chart": "news",
@@ -1684,17 +1684,17 @@
     },
     {
      "chart": "news",
-     "rank": 15,
+     "rank": 17,
      "show": "Morning Wire"
     },
     {
      "chart": "top",
-     "rank": 23,
+     "rank": 32,
      "show": "The Ben Shapiro Show"
     },
     {
      "chart": "top",
-     "rank": 58,
+     "rank": 68,
      "show": "Morning Wire"
     }
    ],
@@ -1705,7 +1705,7 @@
    "news_7d": null,
    "tier": "reference",
    "weight": 1.0,
-   "wiki_daily": 2998.142857,
+   "wiki_daily": 2786.142857,
    "wikipedia": [
     "Ben_Shapiro"
    ]
@@ -1713,39 +1713,39 @@
   {
    "accounts": [
     {
-     "annual_growth": 0.049525,
-     "as_of": "2026-12-05",
+     "annual_growth": 0.046859,
+     "as_of": "2026-12-06",
      "followers": 4200000,
-     "growth_days": 18,
+     "growth_days": 19,
      "handle": "MegynKelly",
      "platform": "youtube",
      "unverified": false,
-     "views_7d": 15024609.0
+     "views_7d": 15123601.0
     },
     {
-     "annual_growth": -0.035637,
-     "as_of": "2026-12-05",
-     "followers": 3603877,
-     "growth_days": 18,
+     "annual_growth": -0.034185,
+     "as_of": "2026-12-06",
+     "followers": 3603801,
+     "growth_days": 19,
      "handle": "megynkelly",
      "platform": "x",
      "unverified": false,
      "views_7d": null
     }
    ],
-   "audience": 5534250.575383,
+   "audience": 5534201.084854,
    "basis": [],
    "basket": "reference",
    "basket_share": 0.022162,
    "charts": [
     {
      "chart": "news",
-     "rank": 4,
+     "rank": 5,
      "show": "The Megyn Kelly Show"
     },
     {
      "chart": "top",
-     "rank": 12,
+     "rank": 26,
      "show": "The Megyn Kelly Show"
     }
    ],
@@ -1756,7 +1756,7 @@
    "news_7d": null,
    "tier": "reference",
    "weight": 1.0,
-   "wiki_daily": 2297.142857,
+   "wiki_daily": 2453.857143,
    "wikipedia": [
     "Megyn_Kelly"
    ]
@@ -1765,38 +1765,38 @@
    "accounts": [
     {
      "annual_growth": 0.0,
-     "as_of": "2026-12-05",
+     "as_of": "2026-12-06",
      "followers": 6510000,
-     "growth_days": 18,
+     "growth_days": 19,
      "handle": "MeidasTouch",
      "platform": "youtube",
      "unverified": false,
-     "views_7d": 50906507.0
+     "views_7d": 55970308.0
     },
     {
-     "annual_growth": 0.004241,
-     "as_of": "2026-12-05",
-     "followers": 1356133,
-     "growth_days": 18,
+     "annual_growth": 0.004544,
+     "as_of": "2026-12-06",
+     "followers": 1356170,
+     "growth_days": 19,
      "handle": "MeidasTouch",
      "platform": "x",
      "unverified": false,
      "views_7d": null
     }
    ],
-   "audience": 6649751.62797,
+   "audience": 6649759.173752,
    "basis": [],
    "basket": "reference",
-   "basket_share": 0.02663,
+   "basket_share": 0.026629,
    "charts": [
     {
      "chart": "news",
-     "rank": 14,
+     "rank": 4,
      "show": "The MeidasTouch Podcast"
     },
     {
      "chart": "top",
-     "rank": 51,
+     "rank": 21,
      "show": "The MeidasTouch Podcast"
     }
    ],
@@ -1807,7 +1807,7 @@
    "news_7d": null,
    "tier": "reference",
    "weight": 1.0,
-   "wiki_daily": 430.285714,
+   "wiki_daily": 432.714286,
    "wikipedia": [
     "MeidasTouch"
    ]
@@ -1816,26 +1816,26 @@
    "accounts": [
     {
      "annual_growth": 0.0,
-     "as_of": "2026-12-05",
+     "as_of": "2026-12-06",
      "followers": 1330000,
-     "growth_days": 18,
+     "growth_days": 19,
      "handle": "PodSaveAmerica",
      "platform": "youtube",
      "unverified": false,
-     "views_7d": 2176981.0
+     "views_7d": 2131552.0
     },
     {
-     "annual_growth": 0.011597,
-     "as_of": "2026-12-05",
-     "followers": 548854,
-     "growth_days": 18,
+     "annual_growth": 0.013357,
+     "as_of": "2026-12-06",
+     "followers": 548921,
+     "growth_days": 19,
      "handle": "PodSaveAmerica",
      "platform": "x",
      "unverified": false,
      "views_7d": null
     }
    ],
-   "audience": 1438798.357421,
+   "audience": 1438823.917038,
    "basis": [],
    "basket": "reference",
    "basket_share": 0.005762,
@@ -1858,7 +1858,7 @@
    "news_7d": null,
    "tier": "reference",
    "weight": 1.0,
-   "wiki_daily": 139.428571,
+   "wiki_daily": 140.428571,
    "wikipedia": [
     "Pod_Save_America"
    ]
@@ -1866,13 +1866,13 @@
  ],
  "headline": {
   "band": {
-   "high": 30.46,
-   "low": 20.71
+   "high": 30.27,
+   "low": 20.46
   },
   "change": {
-   "d1": -1.27,
+   "d1": -0.33,
    "d28": null,
-   "d7": -0.08
+   "d7": -0.47
   },
   "confidence": 0.9172,
   "grade": "A",
@@ -1885,23 +1885,11 @@
    "heat",
    "depth"
   ],
-  "score": 24.78,
+  "score": 24.58,
   "weight_coverage": 1.0
  },
  "heat_series": {
   "news": [
-   {
-    "baseline": 0.000418,
-    "date": "2025-12-03",
-    "ratio": 0.702295,
-    "value": 0.000293
-   },
-   {
-    "baseline": 0.000416,
-    "date": "2025-12-04",
-    "ratio": 0.718518,
-    "value": 0.000299
-   },
    {
     "baseline": 0.000414,
     "date": "2025-12-05",
@@ -2001,1823 +1989,1829 @@
    {
     "baseline": 0.000429,
     "date": "2025-12-21",
-    "ratio": 2.243769,
-    "value": 0.000963
+    "ratio": 2.306424,
+    "value": 0.00099
    },
    {
     "baseline": 0.000434,
     "date": "2025-12-22",
-    "ratio": 3.090511,
-    "value": 0.00134
+    "ratio": 3.187389,
+    "value": 0.001382
    },
    {
     "baseline": 0.000438,
     "date": "2025-12-23",
-    "ratio": 3.210197,
-    "value": 0.001407
+    "ratio": 3.356595,
+    "value": 0.001471
    },
    {
     "baseline": 0.000439,
     "date": "2025-12-24",
-    "ratio": 3.165961,
-    "value": 0.001391
+    "ratio": 3.319843,
+    "value": 0.001458
    },
    {
     "baseline": 0.00044,
     "date": "2025-12-25",
-    "ratio": 2.867321,
-    "value": 0.001262
+    "ratio": 3.02897,
+    "value": 0.001333
    },
    {
     "baseline": 0.000442,
     "date": "2025-12-26",
-    "ratio": 2.61678,
-    "value": 0.001158
+    "ratio": 2.782697,
+    "value": 0.001231
    },
    {
     "baseline": 0.000444,
     "date": "2025-12-27",
-    "ratio": 2.262271,
-    "value": 0.001006
+    "ratio": 2.437915,
+    "value": 0.001084
    },
    {
     "baseline": 0.000449,
     "date": "2025-12-28",
-    "ratio": 2.092013,
-    "value": 0.00094
+    "ratio": 2.215658,
+    "value": 0.000995
    },
    {
     "baseline": 0.000454,
     "date": "2025-12-29",
-    "ratio": 1.100945,
-    "value": 0.0005
+    "ratio": 1.200664,
+    "value": 0.000545
    },
    {
     "baseline": 0.000457,
     "date": "2025-12-30",
-    "ratio": 0.823406,
-    "value": 0.000377
+    "ratio": 0.894102,
+    "value": 0.000409
    },
    {
     "baseline": 0.000454,
     "date": "2025-12-31",
-    "ratio": 0.842405,
-    "value": 0.000382
+    "ratio": 0.945917,
+    "value": 0.000429
    },
    {
     "baseline": 0.000449,
     "date": "2026-01-01",
-    "ratio": 1.176426,
-    "value": 0.000528
+    "ratio": 1.337553,
+    "value": 0.000601
    },
    {
     "baseline": 0.000495,
     "date": "2026-01-02",
-    "ratio": 1.224779,
-    "value": 0.000607
+    "ratio": 1.385617,
+    "value": 0.000686
+   },
+   {
+    "baseline": 0.0005,
+    "date": "2026-01-03",
+    "ratio": 1.333711,
+    "value": 0.000667
+   },
+   {
+    "baseline": 0.000495,
+    "date": "2026-01-04",
+    "ratio": 1.293126,
+    "value": 0.000641
    },
    {
     "baseline": 0.000488,
-    "date": "2026-01-03",
-    "ratio": 1.208288,
-    "value": 0.000589
-   },
-   {
-    "baseline": 0.00048,
-    "date": "2026-01-04",
-    "ratio": 1.182487,
-    "value": 0.000568
-   },
-   {
-    "baseline": 0.000477,
     "date": "2026-01-05",
-    "ratio": 1.292887,
-    "value": 0.000616
+    "ratio": 1.402678,
+    "value": 0.000684
    },
    {
-    "baseline": 0.000473,
+    "baseline": 0.000495,
     "date": "2026-01-06",
-    "ratio": 1.687126,
-    "value": 0.000798
+    "ratio": 1.729366,
+    "value": 0.000857
    },
    {
-    "baseline": 0.000472,
+    "baseline": 0.0005,
     "date": "2026-01-07",
-    "ratio": 1.852148,
-    "value": 0.000875
+    "ratio": 1.832285,
+    "value": 0.000916
    },
    {
-    "baseline": 0.000473,
+    "baseline": 0.000504,
     "date": "2026-01-08",
-    "ratio": 1.504896,
-    "value": 0.000712
+    "ratio": 1.434924,
+    "value": 0.000724
    },
    {
-    "baseline": 0.000477,
+    "baseline": 0.000505,
     "date": "2026-01-09",
-    "ratio": 1.48429,
-    "value": 0.000707
+    "ratio": 1.405184,
+    "value": 0.00071
    },
    {
-    "baseline": 0.000473,
+    "baseline": 0.000504,
     "date": "2026-01-10",
-    "ratio": 1.601883,
+    "ratio": 1.50244,
     "value": 0.000758
    },
    {
-    "baseline": 0.000472,
+    "baseline": 0.0005,
     "date": "2026-01-11",
-    "ratio": 1.625012,
+    "ratio": 1.536004,
     "value": 0.000768
    },
    {
-    "baseline": 0.000473,
+    "baseline": 0.000504,
     "date": "2026-01-12",
-    "ratio": 1.538504,
+    "ratio": 1.442995,
     "value": 0.000728
    },
    {
-    "baseline": 0.000477,
+    "baseline": 0.000505,
     "date": "2026-01-13",
-    "ratio": 1.193089,
+    "ratio": 1.125875,
     "value": 0.000569
    },
    {
-    "baseline": 0.00048,
+    "baseline": 0.000506,
     "date": "2026-01-14",
-    "ratio": 1.066894,
+    "ratio": 1.012898,
     "value": 0.000512
    },
    {
-    "baseline": 0.000477,
+    "baseline": 0.000505,
     "date": "2026-01-15",
-    "ratio": 1.114669,
+    "ratio": 1.051873,
     "value": 0.000531
    },
    {
-    "baseline": 0.000473,
+    "baseline": 0.000504,
     "date": "2026-01-16",
-    "ratio": 1.263298,
+    "ratio": 1.184874,
     "value": 0.000597
    },
    {
-    "baseline": 0.000477,
+    "baseline": 0.000505,
     "date": "2026-01-17",
-    "ratio": 1.369047,
+    "ratio": 1.29192,
     "value": 0.000652
    },
    {
-    "baseline": 0.000473,
+    "baseline": 0.000504,
     "date": "2026-01-18",
-    "ratio": 1.405807,
+    "ratio": 1.318536,
     "value": 0.000665
    },
    {
-    "baseline": 0.000472,
+    "baseline": 0.0005,
     "date": "2026-01-19",
-    "ratio": 1.378694,
+    "ratio": 1.303178,
     "value": 0.000651
    },
    {
-    "baseline": 0.000473,
+    "baseline": 0.000504,
     "date": "2026-01-20",
-    "ratio": 1.325309,
+    "ratio": 1.243035,
     "value": 0.000627
    },
    {
-    "baseline": 0.000477,
+    "baseline": 0.000505,
     "date": "2026-01-21",
-    "ratio": 1.378502,
+    "ratio": 1.300842,
     "value": 0.000657
    },
    {
-    "baseline": 0.00048,
+    "baseline": 0.000506,
     "date": "2026-01-22",
-    "ratio": 1.40555,
+    "ratio": 1.334414,
     "value": 0.000675
    },
    {
-    "baseline": 0.000486,
+    "baseline": 0.000512,
     "date": "2026-01-23",
-    "ratio": 1.420202,
+    "ratio": 1.349489,
     "value": 0.00069
    },
    {
-    "baseline": 0.000492,
+    "baseline": 0.000517,
     "date": "2026-01-24",
-    "ratio": 1.220641,
+    "ratio": 1.160841,
     "value": 0.000601
    },
    {
-    "baseline": 0.000486,
+    "baseline": 0.000512,
     "date": "2026-01-25",
-    "ratio": 1.176575,
+    "ratio": 1.117992,
     "value": 0.000572
    },
    {
-    "baseline": 0.00048,
+    "baseline": 0.000506,
     "date": "2026-01-26",
-    "ratio": 1.172382,
+    "ratio": 1.113047,
     "value": 0.000563
    },
    {
-    "baseline": 0.000477,
+    "baseline": 0.000505,
     "date": "2026-01-27",
-    "ratio": 1.274399,
+    "ratio": 1.202604,
     "value": 0.000607
    },
    {
-    "baseline": 0.00048,
+    "baseline": 0.000506,
     "date": "2026-01-28",
-    "ratio": 1.138425,
+    "ratio": 1.080809,
     "value": 0.000547
    },
    {
-    "baseline": 0.000486,
+    "baseline": 0.000512,
     "date": "2026-01-29",
-    "ratio": 1.131196,
+    "ratio": 1.074873,
     "value": 0.00055
    },
    {
-    "baseline": 0.000492,
+    "baseline": 0.000517,
     "date": "2026-01-30",
-    "ratio": 0.943267,
+    "ratio": 0.897056,
     "value": 0.000464
    },
    {
-    "baseline": 0.000486,
+    "baseline": 0.000512,
     "date": "2026-01-31",
-    "ratio": 1.074897,
+    "ratio": 1.021377,
     "value": 0.000522
    },
    {
-    "baseline": 0.00048,
+    "baseline": 0.000506,
     "date": "2026-02-01",
-    "ratio": 1.231884,
+    "ratio": 1.169538,
     "value": 0.000591
    },
    {
-    "baseline": 0.000477,
+    "baseline": 0.000505,
     "date": "2026-02-02",
-    "ratio": 1.309043,
+    "ratio": 1.235296,
     "value": 0.000624
    },
    {
-    "baseline": 0.00048,
+    "baseline": 0.000506,
     "date": "2026-02-03",
-    "ratio": 1.239374,
+    "ratio": 1.176649,
     "value": 0.000595
    },
    {
-    "baseline": 0.000477,
+    "baseline": 0.000505,
     "date": "2026-02-04",
-    "ratio": 1.241311,
+    "ratio": 1.17138,
     "value": 0.000592
    },
    {
-    "baseline": 0.00048,
+    "baseline": 0.000506,
     "date": "2026-02-05",
-    "ratio": 1.180074,
+    "ratio": 1.12035,
     "value": 0.000567
    },
    {
-    "baseline": 0.000477,
+    "baseline": 0.000505,
     "date": "2026-02-06",
-    "ratio": 1.195909,
+    "ratio": 1.128535,
     "value": 0.00057
    },
    {
-    "baseline": 0.00048,
+    "baseline": 0.000506,
     "date": "2026-02-07",
-    "ratio": 1.176768,
+    "ratio": 1.117211,
     "value": 0.000565
    },
    {
-    "baseline": 0.000486,
+    "baseline": 0.000512,
     "date": "2026-02-08",
-    "ratio": 1.038999,
+    "ratio": 0.987266,
     "value": 0.000505
    },
    {
-    "baseline": 0.000492,
+    "baseline": 0.000517,
     "date": "2026-02-09",
-    "ratio": 1.102663,
+    "ratio": 1.048643,
     "value": 0.000543
    },
    {
-    "baseline": 0.000494,
+    "baseline": 0.000519,
     "date": "2026-02-10",
-    "ratio": 1.085634,
+    "ratio": 1.033762,
     "value": 0.000536
    },
    {
-    "baseline": 0.000492,
+    "baseline": 0.000517,
     "date": "2026-02-11",
-    "ratio": 1.087859,
+    "ratio": 1.034564,
     "value": 0.000535
    },
    {
-    "baseline": 0.000494,
+    "baseline": 0.000519,
     "date": "2026-02-12",
-    "ratio": 1.271419,
+    "ratio": 1.21067,
     "value": 0.000628
    },
    {
-    "baseline": 0.000492,
+    "baseline": 0.000517,
     "date": "2026-02-13",
-    "ratio": 1.359469,
+    "ratio": 1.292869,
     "value": 0.000669
    },
    {
-    "baseline": 0.000494,
+    "baseline": 0.000519,
     "date": "2026-02-14",
-    "ratio": 1.225367,
+    "ratio": 1.166818,
     "value": 0.000605
    },
    {
-    "baseline": 0.000492,
+    "baseline": 0.000517,
     "date": "2026-02-15",
-    "ratio": 1.19203,
+    "ratio": 1.133632,
     "value": 0.000587
    },
    {
-    "baseline": 0.000494,
+    "baseline": 0.000519,
     "date": "2026-02-16",
-    "ratio": 1.091239,
+    "ratio": 1.039099,
     "value": 0.000539
    },
    {
-    "baseline": 0.000495,
+    "baseline": 0.000517,
     "date": "2026-02-17",
-    "ratio": 1.088299,
+    "ratio": 1.042067,
     "value": 0.000539
    },
    {
-    "baseline": 0.000494,
+    "baseline": 0.000512,
     "date": "2026-02-18",
-    "ratio": 1.139077,
+    "ratio": 1.099421,
     "value": 0.000562
    },
    {
-    "baseline": 0.000495,
+    "baseline": 0.000517,
     "date": "2026-02-19",
-    "ratio": 0.989774,
+    "ratio": 0.947728,
     "value": 0.00049
    },
    {
-    "baseline": 0.0005,
+    "baseline": 0.000519,
     "date": "2026-02-20",
-    "ratio": 0.9046,
+    "ratio": 0.871437,
     "value": 0.000452
    },
    {
-    "baseline": 0.000495,
+    "baseline": 0.000517,
     "date": "2026-02-21",
-    "ratio": 0.877667,
+    "ratio": 0.840383,
     "value": 0.000435
    },
    {
-    "baseline": 0.000494,
+    "baseline": 0.000512,
     "date": "2026-02-22",
-    "ratio": 0.960952,
+    "ratio": 0.927497,
     "value": 0.000474
    },
    {
-    "baseline": 0.000492,
+    "baseline": 0.000506,
     "date": "2026-02-23",
-    "ratio": 1.017245,
+    "ratio": 0.98981,
     "value": 0.000501
    },
    {
-    "baseline": 0.000494,
+    "baseline": 0.000506,
     "date": "2026-02-24",
-    "ratio": 1.041034,
+    "ratio": 1.015858,
     "value": 0.000514
    },
    {
-    "baseline": 0.000495,
+    "baseline": 0.000506,
     "date": "2026-02-25",
-    "ratio": 1.011174,
+    "ratio": 0.989536,
     "value": 0.000501
    },
    {
-    "baseline": 0.0005,
+    "baseline": 0.000512,
     "date": "2026-02-26",
-    "ratio": 0.980015,
+    "ratio": 0.956417,
     "value": 0.00049
    },
    {
-    "baseline": 0.000495,
+    "baseline": 0.000506,
     "date": "2026-02-27",
-    "ratio": 0.976711,
+    "ratio": 0.95581,
     "value": 0.000484
    },
    {
-    "baseline": 0.000494,
+    "baseline": 0.000506,
     "date": "2026-02-28",
-    "ratio": 0.902835,
+    "ratio": 0.881001,
     "value": 0.000446
    },
    {
-    "baseline": 0.000492,
+    "baseline": 0.000506,
     "date": "2026-03-01",
-    "ratio": 0.880294,
+    "ratio": 0.856552,
     "value": 0.000433
    },
    {
-    "baseline": 0.000494,
+    "baseline": 0.000506,
     "date": "2026-03-02",
-    "ratio": 0.797233,
+    "ratio": 0.777953,
     "value": 0.000394
    },
    {
-    "baseline": 0.000495,
+    "baseline": 0.000506,
     "date": "2026-03-03",
-    "ratio": 0.843348,
+    "ratio": 0.8253,
     "value": 0.000418
    },
    {
-    "baseline": 0.000494,
+    "baseline": 0.000506,
     "date": "2026-03-04",
-    "ratio": 0.911086,
+    "ratio": 0.889053,
     "value": 0.00045
    },
    {
-    "baseline": 0.000495,
+    "baseline": 0.000506,
     "date": "2026-03-05",
-    "ratio": 0.997646,
+    "ratio": 0.976297,
     "value": 0.000494
    },
    {
-    "baseline": 0.000494,
+    "baseline": 0.000506,
     "date": "2026-03-06",
-    "ratio": 0.9995,
+    "ratio": 0.975329,
     "value": 0.000494
    },
    {
-    "baseline": 0.000492,
+    "baseline": 0.000506,
     "date": "2026-03-07",
-    "ratio": 1.151626,
+    "ratio": 1.120566,
     "value": 0.000567
    },
    {
-    "baseline": 0.000486,
+    "baseline": 0.000505,
     "date": "2026-03-08",
-    "ratio": 1.225964,
+    "ratio": 1.180088,
     "value": 0.000596
    },
    {
-    "baseline": 0.00048,
+    "baseline": 0.000504,
     "date": "2026-03-09",
-    "ratio": 1.361811,
+    "ratio": 1.296579,
     "value": 0.000654
    },
    {
-    "baseline": 0.000486,
+    "baseline": 0.000505,
     "date": "2026-03-10",
-    "ratio": 1.257077,
+    "ratio": 1.210037,
     "value": 0.000611
    },
    {
-    "baseline": 0.000492,
+    "baseline": 0.000506,
     "date": "2026-03-11",
-    "ratio": 1.196572,
+    "ratio": 1.1643,
     "value": 0.000589
    },
    {
-    "baseline": 0.000494,
+    "baseline": 0.000506,
     "date": "2026-03-12",
-    "ratio": 1.059368,
+    "ratio": 1.033749,
     "value": 0.000523
    },
    {
-    "baseline": 0.000492,
+    "baseline": 0.000506,
     "date": "2026-03-13",
-    "ratio": 1.085849,
+    "ratio": 1.056563,
     "value": 0.000534
    },
    {
-    "baseline": 0.000494,
+    "baseline": 0.000506,
     "date": "2026-03-14",
-    "ratio": 1.132248,
+    "ratio": 1.104866,
     "value": 0.000559
    },
    {
-    "baseline": 0.000495,
+    "baseline": 0.000506,
     "date": "2026-03-15",
-    "ratio": 1.177817,
+    "ratio": 1.152613,
     "value": 0.000584
    },
    {
-    "baseline": 0.0005,
+    "baseline": 0.000508,
     "date": "2026-03-16",
-    "ratio": 1.066603,
+    "ratio": 1.047792,
     "value": 0.000533
    },
    {
-    "baseline": 0.000495,
+    "baseline": 0.000506,
     "date": "2026-03-17",
-    "ratio": 1.398119,
+    "ratio": 1.3682,
     "value": 0.000693
    },
    {
-    "baseline": 0.0005,
+    "baseline": 0.000508,
     "date": "2026-03-18",
-    "ratio": 1.4459,
+    "ratio": 1.4204,
     "value": 0.000722
    },
    {
-    "baseline": 0.000495,
+    "baseline": 0.000506,
     "date": "2026-03-19",
-    "ratio": 1.91611,
+    "ratio": 1.875107,
     "value": 0.000949
    },
    {
-    "baseline": 0.0005,
+    "baseline": 0.000508,
     "date": "2026-03-20",
-    "ratio": 1.877026,
+    "ratio": 1.845537,
     "value": 0.000938
    },
    {
-    "baseline": 0.000504,
+    "baseline": 0.00051,
     "date": "2026-03-21",
-    "ratio": 1.943132,
+    "ratio": 1.919455,
     "value": 0.000979
    },
    {
-    "baseline": 0.000504,
+    "baseline": 0.00051,
     "date": "2026-03-22",
-    "ratio": 1.84934,
-    "value": 0.000932
+    "ratio": 1.827787,
+    "value": 0.000933
    },
    {
-    "baseline": 0.000504,
+    "baseline": 0.00051,
     "date": "2026-03-23",
-    "ratio": 1.836591,
-    "value": 0.000925
+    "ratio": 1.819504,
+    "value": 0.000928
    },
    {
-    "baseline": 0.000504,
+    "baseline": 0.00051,
     "date": "2026-03-24",
-    "ratio": 1.496478,
-    "value": 0.000754
+    "ratio": 1.495834,
+    "value": 0.000763
    },
    {
-    "baseline": 0.000504,
+    "baseline": 0.000511,
     "date": "2026-03-25",
-    "ratio": 1.456403,
-    "value": 0.000734
+    "ratio": 1.490276,
+    "value": 0.000761
    },
    {
-    "baseline": 0.000505,
+    "baseline": 0.000511,
     "date": "2026-03-26",
-    "ratio": 1.081787,
-    "value": 0.000547
-   },
-   {
-    "baseline": 0.000504,
-    "date": "2026-03-27",
-    "ratio": 1.107129,
-    "value": 0.000558
-   },
-   {
-    "baseline": 0.000505,
-    "date": "2026-03-28",
-    "ratio": 0.983468,
-    "value": 0.000497
-   },
-   {
-    "baseline": 0.000504,
-    "date": "2026-03-29",
-    "ratio": 1.062269,
-    "value": 0.000536
-   },
-   {
-    "baseline": 0.000504,
-    "date": "2026-03-30",
-    "ratio": 1.103843,
-    "value": 0.000556
-   },
-   {
-    "baseline": 0.000504,
-    "date": "2026-03-31",
-    "ratio": 1.208578,
-    "value": 0.000609
-   },
-   {
-    "baseline": 0.000504,
-    "date": "2026-04-01",
-    "ratio": 1.225929,
-    "value": 0.000618
-   },
-   {
-    "baseline": 0.000504,
-    "date": "2026-04-02",
-    "ratio": 1.160934,
-    "value": 0.000585
-   },
-   {
-    "baseline": 0.000505,
-    "date": "2026-04-03",
-    "ratio": 1.194996,
-    "value": 0.000604
-   },
-   {
-    "baseline": 0.000506,
-    "date": "2026-04-04",
-    "ratio": 1.154274,
-    "value": 0.000584
-   },
-   {
-    "baseline": 0.000508,
-    "date": "2026-04-05",
-    "ratio": 1.012061,
-    "value": 0.000514
-   },
-   {
-    "baseline": 0.000506,
-    "date": "2026-04-06",
-    "ratio": 1.151574,
+    "ratio": 1.139758,
     "value": 0.000583
    },
    {
-    "baseline": 0.000508,
-    "date": "2026-04-07",
-    "ratio": 1.216653,
-    "value": 0.000618
-   },
-   {
-    "baseline": 0.00051,
-    "date": "2026-04-08",
-    "ratio": 1.198744,
-    "value": 0.000611
-   },
-   {
-    "baseline": 0.000508,
-    "date": "2026-04-09",
-    "ratio": 1.226343,
-    "value": 0.000623
-   },
-   {
-    "baseline": 0.00051,
-    "date": "2026-04-10",
-    "ratio": 1.547416,
-    "value": 0.000789
-   },
-   {
-    "baseline": 0.000508,
-    "date": "2026-04-11",
-    "ratio": 1.635447,
-    "value": 0.000831
-   },
-   {
-    "baseline": 0.000506,
-    "date": "2026-04-12",
-    "ratio": 1.668429,
-    "value": 0.000845
-   },
-   {
-    "baseline": 0.000508,
-    "date": "2026-04-13",
-    "ratio": 1.513404,
-    "value": 0.000769
-   },
-   {
-    "baseline": 0.00051,
-    "date": "2026-04-14",
-    "ratio": 1.584069,
-    "value": 0.000808
-   },
-   {
-    "baseline": 0.00051,
-    "date": "2026-04-15",
-    "ratio": 2.459858,
-    "value": 0.001254
-   },
-   {
-    "baseline": 0.00051,
-    "date": "2026-04-16",
-    "ratio": 2.521846,
-    "value": 0.001286
-   },
-   {
-    "baseline": 0.00051,
-    "date": "2026-04-17",
-    "ratio": 2.281817,
-    "value": 0.001164
+    "baseline": 0.000511,
+    "date": "2026-03-27",
+    "ratio": 1.206283,
+    "value": 0.000616
    },
    {
     "baseline": 0.000511,
-    "date": "2026-04-18",
-    "ratio": 2.145931,
-    "value": 0.001096
+    "date": "2026-03-28",
+    "ratio": 1.193444,
+    "value": 0.00061
+   },
+   {
+    "baseline": 0.000511,
+    "date": "2026-03-29",
+    "ratio": 1.269724,
+    "value": 0.000648
    },
    {
     "baseline": 0.00051,
-    "date": "2026-04-19",
-    "ratio": 2.198279,
-    "value": 0.001122
+    "date": "2026-03-30",
+    "ratio": 1.307271,
+    "value": 0.000667
    },
    {
     "baseline": 0.00051,
-    "date": "2026-04-20",
-    "ratio": 2.210001,
-    "value": 0.001127
+    "date": "2026-03-31",
+    "ratio": 1.398524,
+    "value": 0.000713
    },
    {
     "baseline": 0.00051,
-    "date": "2026-04-21",
-    "ratio": 2.256355,
-    "value": 0.001151
+    "date": "2026-04-01",
+    "ratio": 1.380865,
+    "value": 0.000705
    },
    {
     "baseline": 0.000511,
-    "date": "2026-04-22",
-    "ratio": 1.576179,
-    "value": 0.000805
-   },
-   {
-    "baseline": 0.000511,
-    "date": "2026-04-23",
-    "ratio": 1.619829,
-    "value": 0.000828
-   },
-   {
-    "baseline": 0.000512,
-    "date": "2026-04-24",
-    "ratio": 1.507206,
-    "value": 0.000772
-   },
-   {
-    "baseline": 0.000511,
-    "date": "2026-04-25",
-    "ratio": 1.597898,
-    "value": 0.000817
-   },
-   {
-    "baseline": 0.000511,
-    "date": "2026-04-26",
-    "ratio": 1.633708,
-    "value": 0.000834
-   },
-   {
-    "baseline": 0.00051,
-    "date": "2026-04-27",
-    "ratio": 1.649825,
-    "value": 0.000842
-   },
-   {
-    "baseline": 0.000511,
-    "date": "2026-04-28",
-    "ratio": 1.415552,
-    "value": 0.000723
-   },
-   {
-    "baseline": 0.000511,
-    "date": "2026-04-29",
-    "ratio": 1.431051,
-    "value": 0.000732
-   },
-   {
-    "baseline": 0.000512,
-    "date": "2026-04-30",
-    "ratio": 1.423185,
-    "value": 0.000729
-   },
-   {
-    "baseline": 0.000513,
-    "date": "2026-05-01",
-    "ratio": 1.508755,
-    "value": 0.000774
-   },
-   {
-    "baseline": 0.000513,
-    "date": "2026-05-02",
-    "ratio": 1.472818,
-    "value": 0.000756
-   },
-   {
-    "baseline": 0.000516,
-    "date": "2026-05-03",
-    "ratio": 1.394276,
-    "value": 0.00072
-   },
-   {
-    "baseline": 0.00052,
-    "date": "2026-05-04",
-    "ratio": 1.370044,
-    "value": 0.000712
-   },
-   {
-    "baseline": 0.00052,
-    "date": "2026-05-05",
-    "ratio": 1.271418,
-    "value": 0.000661
-   },
-   {
-    "baseline": 0.000521,
-    "date": "2026-05-06",
-    "ratio": 1.024279,
-    "value": 0.000533
-   },
-   {
-    "baseline": 0.000521,
-    "date": "2026-05-07",
-    "ratio": 0.94392,
-    "value": 0.000492
-   },
-   {
-    "baseline": 0.000521,
-    "date": "2026-05-08",
-    "ratio": 0.816383,
-    "value": 0.000426
-   },
-   {
-    "baseline": 0.000521,
-    "date": "2026-05-09",
-    "ratio": 0.890949,
-    "value": 0.000464
-   },
-   {
-    "baseline": 0.000521,
-    "date": "2026-05-10",
-    "ratio": 0.898853,
-    "value": 0.000468
-   },
-   {
-    "baseline": 0.00052,
-    "date": "2026-05-11",
-    "ratio": 0.869194,
-    "value": 0.000452
-   },
-   {
-    "baseline": 0.00052,
-    "date": "2026-05-12",
-    "ratio": 1.106673,
-    "value": 0.000575
-   },
-   {
-    "baseline": 0.000516,
-    "date": "2026-05-13",
-    "ratio": 1.214401,
-    "value": 0.000627
-   },
-   {
-    "baseline": 0.00052,
-    "date": "2026-05-14",
-    "ratio": 1.146087,
-    "value": 0.000596
-   },
-   {
-    "baseline": 0.000516,
-    "date": "2026-05-15",
-    "ratio": 1.229783,
-    "value": 0.000635
-   },
-   {
-    "baseline": 0.00052,
-    "date": "2026-05-16",
-    "ratio": 1.124707,
-    "value": 0.000584
-   },
-   {
-    "baseline": 0.000516,
-    "date": "2026-05-17",
-    "ratio": 1.178893,
-    "value": 0.000609
-   },
-   {
-    "baseline": 0.000513,
-    "date": "2026-05-18",
-    "ratio": 1.185119,
-    "value": 0.000608
-   },
-   {
-    "baseline": 0.000516,
-    "date": "2026-05-19",
-    "ratio": 1.099334,
-    "value": 0.000568
-   },
-   {
-    "baseline": 0.00052,
-    "date": "2026-05-20",
-    "ratio": 1.225667,
-    "value": 0.000637
-   },
-   {
-    "baseline": 0.000516,
-    "date": "2026-05-21",
-    "ratio": 1.494691,
-    "value": 0.000772
-   },
-   {
-    "baseline": 0.00052,
-    "date": "2026-05-22",
-    "ratio": 1.544418,
-    "value": 0.000803
-   },
-   {
-    "baseline": 0.000516,
-    "date": "2026-05-23",
-    "ratio": 1.884402,
-    "value": 0.000973
-   },
-   {
-    "baseline": 0.000513,
-    "date": "2026-05-24",
-    "ratio": 1.943457,
-    "value": 0.000998
-   },
-   {
-    "baseline": 0.000513,
-    "date": "2026-05-25",
-    "ratio": 1.896071,
-    "value": 0.000972
-   },
-   {
-    "baseline": 0.000513,
-    "date": "2026-05-26",
-    "ratio": 1.791774,
-    "value": 0.00092
-   },
-   {
-    "baseline": 0.000516,
-    "date": "2026-05-27",
-    "ratio": 1.590721,
-    "value": 0.000822
-   },
-   {
-    "baseline": 0.00052,
-    "date": "2026-05-28",
-    "ratio": 1.276082,
+    "date": "2026-04-02",
+    "ratio": 1.297347,
     "value": 0.000663
    },
    {
-    "baseline": 0.00052,
-    "date": "2026-05-29",
-    "ratio": 1.114405,
-    "value": 0.00058
-   },
-   {
-    "baseline": 0.000521,
-    "date": "2026-05-30",
-    "ratio": 0.765488,
-    "value": 0.000399
-   },
-   {
-    "baseline": 0.000521,
-    "date": "2026-05-31",
-    "ratio": 0.702151,
-    "value": 0.000366
-   },
-   {
-    "baseline": 0.000521,
-    "date": "2026-06-01",
-    "ratio": 0.761426,
-    "value": 0.000396
-   },
-   {
-    "baseline": 0.00052,
-    "date": "2026-06-02",
-    "ratio": 0.769376,
-    "value": 0.0004
-   },
-   {
-    "baseline": 0.000521,
-    "date": "2026-06-03",
-    "ratio": 0.883359,
-    "value": 0.00046
-   },
-   {
-    "baseline": 0.00052,
-    "date": "2026-06-04",
-    "ratio": 0.925795,
-    "value": 0.000482
-   },
-   {
-    "baseline": 0.00052,
-    "date": "2026-06-05",
-    "ratio": 0.96008,
-    "value": 0.000499
-   },
-   {
-    "baseline": 0.000516,
-    "date": "2026-06-06",
-    "ratio": 1.046274,
-    "value": 0.00054
-   },
-   {
-    "baseline": 0.000513,
-    "date": "2026-06-07",
-    "ratio": 1.010098,
-    "value": 0.000518
-   },
-   {
-    "baseline": 0.000513,
-    "date": "2026-06-08",
-    "ratio": 0.975565,
-    "value": 0.0005
+    "baseline": 0.000511,
+    "date": "2026-04-03",
+    "ratio": 1.289477,
+    "value": 0.00066
    },
    {
     "baseline": 0.000512,
-    "date": "2026-06-09",
-    "ratio": 0.930747,
-    "value": 0.000477
+    "date": "2026-04-04",
+    "ratio": 1.140887,
+    "value": 0.000584
    },
    {
     "baseline": 0.000513,
-    "date": "2026-06-10",
-    "ratio": 0.719529,
-    "value": 0.000369
-   },
-   {
-    "baseline": 0.000512,
-    "date": "2026-06-11",
-    "ratio": 0.712172,
-    "value": 0.000365
-   },
-   {
-    "baseline": 0.000511,
-    "date": "2026-06-12",
-    "ratio": 0.652874,
-    "value": 0.000334
-   },
-   {
-    "baseline": 0.000512,
-    "date": "2026-06-13",
-    "ratio": 0.568017,
-    "value": 0.000291
-   },
-   {
-    "baseline": 0.000511,
-    "date": "2026-06-14",
-    "ratio": 0.540926,
-    "value": 0.000277
-   },
-   {
-    "baseline": 0.000511,
-    "date": "2026-06-15",
-    "ratio": 0.587484,
-    "value": 0.0003
-   },
-   {
-    "baseline": 0.00051,
-    "date": "2026-06-16",
-    "ratio": 0.584429,
-    "value": 0.000298
-   },
-   {
-    "baseline": 0.00051,
-    "date": "2026-06-17",
-    "ratio": 0.639327,
-    "value": 0.000326
-   },
-   {
-    "baseline": 0.00051,
-    "date": "2026-06-18",
-    "ratio": 0.591069,
-    "value": 0.000301
-   },
-   {
-    "baseline": 0.00051,
-    "date": "2026-06-19",
-    "ratio": 0.586007,
-    "value": 0.000299
-   },
-   {
-    "baseline": 0.000508,
-    "date": "2026-06-20",
-    "ratio": 0.547055,
-    "value": 0.000278
-   },
-   {
-    "baseline": 0.000506,
-    "date": "2026-06-21",
-    "ratio": 0.535755,
-    "value": 0.000271
-   },
-   {
-    "baseline": 0.000506,
-    "date": "2026-06-22",
-    "ratio": 0.484115,
-    "value": 0.000245
-   },
-   {
-    "baseline": 0.000506,
-    "date": "2026-06-23",
-    "ratio": 0.571424,
-    "value": 0.000289
-   },
-   {
-    "baseline": 0.000506,
-    "date": "2026-06-24",
-    "ratio": 0.578742,
-    "value": 0.000293
-   },
-   {
-    "baseline": 0.000505,
-    "date": "2026-06-25",
-    "ratio": 0.60639,
-    "value": 0.000306
-   },
-   {
-    "baseline": 0.000505,
-    "date": "2026-06-26",
-    "ratio": 0.650251,
-    "value": 0.000328
-   },
-   {
-    "baseline": 0.000504,
-    "date": "2026-06-27",
-    "ratio": 0.702811,
-    "value": 0.000354
-   },
-   {
-    "baseline": 0.000504,
-    "date": "2026-06-28",
-    "ratio": 0.822047,
-    "value": 0.000414
-   },
-   {
-    "baseline": 0.000504,
-    "date": "2026-06-29",
-    "ratio": 0.981255,
-    "value": 0.000494
-   },
-   {
-    "baseline": 0.000504,
-    "date": "2026-06-30",
-    "ratio": 0.977989,
-    "value": 0.000493
-   },
-   {
-    "baseline": 0.000504,
-    "date": "2026-07-09",
-    "ratio": 2.684372,
-    "value": 0.001354
-   },
-   {
-    "baseline": 0.000504,
-    "date": "2026-07-10",
-    "ratio": 2.522582,
-    "value": 0.001272
-   },
-   {
-    "baseline": 0.000504,
-    "date": "2026-07-11",
-    "ratio": 3.17688,
-    "value": 0.001602
-   },
-   {
-    "baseline": 0.000505,
-    "date": "2026-07-12",
-    "ratio": 2.277528,
-    "value": 0.001149
-   },
-   {
-    "baseline": 0.000505,
-    "date": "2026-07-13",
-    "ratio": 2.029841,
-    "value": 0.001025
-   },
-   {
-    "baseline": 0.000506,
-    "date": "2026-07-14",
-    "ratio": 1.964711,
-    "value": 0.000993
-   },
-   {
-    "baseline": 0.000505,
-    "date": "2026-07-15",
-    "ratio": 1.997566,
-    "value": 0.001009
-   },
-   {
-    "baseline": 0.000505,
-    "date": "2026-07-16",
-    "ratio": 2.008149,
-    "value": 0.001013
-   },
-   {
-    "baseline": 0.000505,
-    "date": "2026-07-17",
-    "ratio": 1.854544,
-    "value": 0.000937
-   },
-   {
-    "baseline": 0.000506,
-    "date": "2026-07-18",
-    "ratio": 0.927891,
-    "value": 0.000469
-   },
-   {
-    "baseline": 0.000505,
-    "date": "2026-07-19",
-    "ratio": 1.253652,
-    "value": 0.000633
-   },
-   {
-    "baseline": 0.000506,
-    "date": "2026-07-20",
-    "ratio": 1.187246,
-    "value": 0.0006
-   },
-   {
-    "baseline": 0.000506,
-    "date": "2026-07-21",
-    "ratio": 1.126694,
-    "value": 0.00057
-   },
-   {
-    "baseline": 0.000506,
-    "date": "2026-07-22",
-    "ratio": 1.08878,
-    "value": 0.000551
-   },
-   {
-    "baseline": 0.000506,
-    "date": "2026-07-23",
-    "ratio": 1.105478,
-    "value": 0.00056
-   },
-   {
-    "baseline": 0.000506,
-    "date": "2026-07-24",
-    "ratio": 1.11142,
-    "value": 0.000562
-   },
-   {
-    "baseline": 0.000505,
-    "date": "2026-07-25",
-    "ratio": 1.08801,
-    "value": 0.000549
-   },
-   {
-    "baseline": 0.000506,
-    "date": "2026-07-26",
-    "ratio": 0.716722,
-    "value": 0.000362
-   },
-   {
-    "baseline": 0.000505,
-    "date": "2026-07-27",
-    "ratio": 0.719246,
-    "value": 0.000363
-   },
-   {
-    "baseline": 0.000505,
-    "date": "2026-07-28",
-    "ratio": 0.66713,
-    "value": 0.000337
-   },
-   {
-    "baseline": 0.000504,
-    "date": "2026-07-29",
-    "ratio": 0.631265,
-    "value": 0.000318
-   },
-   {
-    "baseline": 0.000504,
-    "date": "2026-07-30",
-    "ratio": 0.675589,
-    "value": 0.00034
-   },
-   {
-    "baseline": 0.000504,
-    "date": "2026-07-31",
-    "ratio": 0.672486,
-    "value": 0.000339
-   },
-   {
-    "baseline": 0.000497,
-    "date": "2026-08-01",
-    "ratio": 0.710723,
-    "value": 0.000354
-   },
-   {
-    "baseline": 0.000497,
-    "date": "2026-08-02",
-    "ratio": 0.69391,
-    "value": 0.000345
-   },
-   {
-    "baseline": 0.000497,
-    "date": "2026-08-03",
-    "ratio": 0.788327,
-    "value": 0.000392
-   },
-   {
-    "baseline": 0.000497,
-    "date": "2026-08-04",
-    "ratio": 0.783121,
-    "value": 0.00039
-   },
-   {
-    "baseline": 0.000497,
-    "date": "2026-08-05",
-    "ratio": 1.096095,
-    "value": 0.000545
-   },
-   {
-    "baseline": 0.000497,
-    "date": "2026-08-06",
-    "ratio": 1.179246,
-    "value": 0.000587
-   },
-   {
-    "baseline": 0.000496,
-    "date": "2026-08-07",
-    "ratio": 1.260589,
-    "value": 0.000625
-   },
-   {
-    "baseline": 0.000495,
-    "date": "2026-08-08",
-    "ratio": 1.277818,
-    "value": 0.000633
-   },
-   {
-    "baseline": 0.000494,
-    "date": "2026-08-09",
-    "ratio": 1.278217,
-    "value": 0.000631
-   },
-   {
-    "baseline": 0.000495,
-    "date": "2026-08-10",
-    "ratio": 1.19119,
-    "value": 0.00059
-   },
-   {
-    "baseline": 0.000495,
-    "date": "2026-08-11",
-    "ratio": 1.227599,
-    "value": 0.000608
-   },
-   {
-    "baseline": 0.000496,
-    "date": "2026-08-12",
-    "ratio": 1.136208,
-    "value": 0.000563
-   },
-   {
-    "baseline": 0.000497,
-    "date": "2026-08-13",
-    "ratio": 1.042277,
-    "value": 0.000519
-   },
-   {
-    "baseline": 0.000504,
-    "date": "2026-08-14",
-    "ratio": 0.925041,
-    "value": 0.000466
-   },
-   {
-    "baseline": 0.000497,
-    "date": "2026-08-15",
-    "ratio": 0.875194,
-    "value": 0.000435
-   },
-   {
-    "baseline": 0.000497,
-    "date": "2026-08-16",
-    "ratio": 0.874846,
-    "value": 0.000435
-   },
-   {
-    "baseline": 0.000504,
-    "date": "2026-08-17",
-    "ratio": 0.764074,
-    "value": 0.000385
-   },
-   {
-    "baseline": 0.000504,
-    "date": "2026-08-18",
-    "ratio": 0.702138,
-    "value": 0.000354
-   },
-   {
-    "baseline": 0.000504,
-    "date": "2026-08-19",
-    "ratio": 0.456262,
-    "value": 0.00023
-   },
-   {
-    "baseline": 0.000504,
-    "date": "2026-08-20",
-    "ratio": 0.399765,
-    "value": 0.000201
-   },
-   {
-    "baseline": 0.000504,
-    "date": "2026-08-21",
-    "ratio": 0.460128,
-    "value": 0.000232
-   },
-   {
-    "baseline": 0.000504,
-    "date": "2026-08-22",
-    "ratio": 0.538702,
-    "value": 0.000271
-   },
-   {
-    "baseline": 0.000504,
-    "date": "2026-08-23",
-    "ratio": 0.562857,
-    "value": 0.000283
-   },
-   {
-    "baseline": 0.000504,
-    "date": "2026-08-24",
-    "ratio": 0.59367,
-    "value": 0.000299
-   },
-   {
-    "baseline": 0.000504,
-    "date": "2026-08-25",
-    "ratio": 0.665453,
-    "value": 0.000335
-   },
-   {
-    "baseline": 0.000497,
-    "date": "2026-08-26",
-    "ratio": 0.678431,
-    "value": 0.000338
-   },
-   {
-    "baseline": 0.000497,
-    "date": "2026-08-27",
-    "ratio": 0.788481,
-    "value": 0.000392
-   },
-   {
-    "baseline": 0.000497,
-    "date": "2026-08-28",
-    "ratio": 0.837259,
-    "value": 0.000417
-   },
-   {
-    "baseline": 0.000497,
-    "date": "2026-08-29",
-    "ratio": 0.860177,
-    "value": 0.000428
-   },
-   {
-    "baseline": 0.000497,
-    "date": "2026-08-30",
-    "ratio": 0.868223,
-    "value": 0.000432
-   },
-   {
-    "baseline": 0.000497,
-    "date": "2026-08-31",
-    "ratio": 0.990089,
-    "value": 0.000493
-   },
-   {
-    "baseline": 0.000497,
-    "date": "2026-09-01",
-    "ratio": 1.006638,
-    "value": 0.000501
-   },
-   {
-    "baseline": 0.000497,
-    "date": "2026-09-02",
-    "ratio": 1.11211,
-    "value": 0.000553
-   },
-   {
-    "baseline": 0.000504,
-    "date": "2026-09-03",
-    "ratio": 1.014674,
-    "value": 0.000511
-   },
-   {
-    "baseline": 0.000504,
-    "date": "2026-09-04",
-    "ratio": 1.020613,
+    "date": "2026-04-05",
+    "ratio": 1.002725,
     "value": 0.000514
    },
    {
-    "baseline": 0.000504,
-    "date": "2026-09-05",
-    "ratio": 0.916662,
-    "value": 0.000462
+    "baseline": 0.000512,
+    "date": "2026-04-06",
+    "ratio": 1.138218,
+    "value": 0.000583
    },
    {
-    "baseline": 0.000504,
-    "date": "2026-09-06",
-    "ratio": 0.878437,
-    "value": 0.000443
+    "baseline": 0.000513,
+    "date": "2026-04-07",
+    "ratio": 1.20543,
+    "value": 0.000618
    },
    {
-    "baseline": 0.000505,
-    "date": "2026-09-07",
-    "ratio": 0.72446,
-    "value": 0.000366
+    "baseline": 0.000513,
+    "date": "2026-04-08",
+    "ratio": 1.190524,
+    "value": 0.000611
    },
    {
-    "baseline": 0.000505,
-    "date": "2026-09-08",
-    "ratio": 0.662253,
-    "value": 0.000334
+    "baseline": 0.000513,
+    "date": "2026-04-09",
+    "ratio": 1.215266,
+    "value": 0.000623
    },
    {
-    "baseline": 0.000506,
-    "date": "2026-09-09",
-    "ratio": 0.705273,
-    "value": 0.000357
+    "baseline": 0.000513,
+    "date": "2026-04-10",
+    "ratio": 1.536805,
+    "value": 0.000789
    },
    {
-    "baseline": 0.000506,
-    "date": "2026-09-10",
-    "ratio": 0.993833,
-    "value": 0.000503
+    "baseline": 0.000513,
+    "date": "2026-04-11",
+    "ratio": 1.620674,
+    "value": 0.000831
    },
    {
-    "baseline": 0.000506,
-    "date": "2026-09-11",
-    "ratio": 1.081053,
-    "value": 0.000548
+    "baseline": 0.000512,
+    "date": "2026-04-12",
+    "ratio": 1.64972,
+    "value": 0.000845
    },
    {
-    "baseline": 0.000506,
-    "date": "2026-09-12",
-    "ratio": 1.172088,
-    "value": 0.000594
+    "baseline": 0.000513,
+    "date": "2026-04-13",
+    "ratio": 1.499734,
+    "value": 0.000769
    },
    {
-    "baseline": 0.000506,
-    "date": "2026-09-13",
-    "ratio": 1.42665,
+    "baseline": 0.000513,
+    "date": "2026-04-14",
+    "ratio": 1.573207,
+    "value": 0.000808
+   },
+   {
+    "baseline": 0.000515,
+    "date": "2026-04-15",
+    "ratio": 2.433312,
+    "value": 0.001254
+   },
+   {
+    "baseline": 0.000517,
+    "date": "2026-04-16",
+    "ratio": 2.484786,
+    "value": 0.001286
+   },
+   {
+    "baseline": 0.000519,
+    "date": "2026-04-17",
+    "ratio": 2.245424,
+    "value": 0.001164
+   },
+   {
+    "baseline": 0.00052,
+    "date": "2026-04-18",
+    "ratio": 2.109025,
+    "value": 0.001096
+   },
+   {
+    "baseline": 0.000519,
+    "date": "2026-04-19",
+    "ratio": 2.163217,
+    "value": 0.001122
+   },
+   {
+    "baseline": 0.000517,
+    "date": "2026-04-20",
+    "ratio": 2.177524,
+    "value": 0.001127
+   },
+   {
+    "baseline": 0.000519,
+    "date": "2026-04-21",
+    "ratio": 2.220368,
+    "value": 0.001151
+   },
+   {
+    "baseline": 0.00052,
+    "date": "2026-04-22",
+    "ratio": 1.549072,
+    "value": 0.000805
+   },
+   {
+    "baseline": 0.00052,
+    "date": "2026-04-23",
+    "ratio": 1.592742,
+    "value": 0.000828
+   },
+   {
+    "baseline": 0.000521,
+    "date": "2026-04-24",
+    "ratio": 1.482719,
+    "value": 0.000772
+   },
+   {
+    "baseline": 0.00052,
+    "date": "2026-04-25",
+    "ratio": 1.571178,
+    "value": 0.000817
+   },
+   {
+    "baseline": 0.00052,
+    "date": "2026-04-26",
+    "ratio": 1.605611,
+    "value": 0.000834
+   },
+   {
+    "baseline": 0.000519,
+    "date": "2026-04-27",
+    "ratio": 1.623511,
+    "value": 0.000842
+   },
+   {
+    "baseline": 0.00052,
+    "date": "2026-04-28",
+    "ratio": 1.391207,
     "value": 0.000723
    },
    {
-    "baseline": 0.000506,
-    "date": "2026-09-24",
-    "ratio": 0.706209,
-    "value": 0.000358
+    "baseline": 0.00052,
+    "date": "2026-04-29",
+    "ratio": 1.407121,
+    "value": 0.000732
    },
    {
-    "baseline": 0.000506,
-    "date": "2026-09-25",
-    "ratio": 0.627798,
-    "value": 0.000318
+    "baseline": 0.000521,
+    "date": "2026-04-30",
+    "ratio": 1.400063,
+    "value": 0.000729
    },
    {
-    "baseline": 0.000505,
-    "date": "2026-09-27",
-    "ratio": 0.643651,
-    "value": 0.000325
+    "baseline": 0.000521,
+    "date": "2026-05-01",
+    "ratio": 1.48483,
+    "value": 0.000774
    },
    {
-    "baseline": 0.000505,
-    "date": "2026-09-28",
-    "ratio": 0.571816,
-    "value": 0.000289
+    "baseline": 0.000521,
+    "date": "2026-05-02",
+    "ratio": 1.450036,
+    "value": 0.000756
    },
    {
-    "baseline": 0.000504,
-    "date": "2026-09-29",
-    "ratio": 0.544555,
-    "value": 0.000275
+    "baseline": 0.000522,
+    "date": "2026-05-03",
+    "ratio": 1.383411,
+    "value": 0.000723
    },
    {
-    "baseline": 0.000504,
-    "date": "2026-09-30",
-    "ratio": 0.487141,
-    "value": 0.000245
+    "baseline": 0.000523,
+    "date": "2026-05-04",
+    "ratio": 1.373477,
+    "value": 0.000719
    },
    {
-    "baseline": 0.000504,
-    "date": "2026-10-01",
-    "ratio": 0.503014,
-    "value": 0.000253
+    "baseline": 0.000525,
+    "date": "2026-05-05",
+    "ratio": 1.275662,
+    "value": 0.000669
    },
    {
-    "baseline": 0.000497,
-    "date": "2026-10-02",
-    "ratio": 0.607759,
-    "value": 0.000302
+    "baseline": 0.000526,
+    "date": "2026-05-06",
+    "ratio": 1.033722,
+    "value": 0.000543
    },
    {
-    "baseline": 0.000494,
-    "date": "2026-10-19",
-    "ratio": 1.098122,
-    "value": 0.000542
+    "baseline": 0.000526,
+    "date": "2026-05-07",
+    "ratio": 0.958933,
+    "value": 0.000505
    },
    {
-    "baseline": 0.000495,
-    "date": "2026-10-20",
-    "ratio": 1.149375,
-    "value": 0.000568
+    "baseline": 0.000527,
+    "date": "2026-05-08",
+    "ratio": 0.833906,
+    "value": 0.000439
    },
    {
-    "baseline": 0.000495,
-    "date": "2026-10-21",
-    "ratio": 1.091356,
-    "value": 0.000541
+    "baseline": 0.000526,
+    "date": "2026-05-09",
+    "ratio": 0.910155,
+    "value": 0.000479
    },
    {
-    "baseline": 0.000495,
-    "date": "2026-10-22",
-    "ratio": 0.709335,
-    "value": 0.000351
+    "baseline": 0.000526,
+    "date": "2026-05-10",
+    "ratio": 0.91485,
+    "value": 0.000481
    },
    {
-    "baseline": 0.000495,
-    "date": "2026-10-23",
-    "ratio": 0.64737,
-    "value": 0.000321
+    "baseline": 0.000525,
+    "date": "2026-05-11",
+    "ratio": 0.882851,
+    "value": 0.000463
    },
    {
-    "baseline": 0.000495,
-    "date": "2026-10-24",
-    "ratio": 0.682721,
-    "value": 0.000338
+    "baseline": 0.000523,
+    "date": "2026-05-12",
+    "ratio": 1.119719,
+    "value": 0.000586
    },
    {
-    "baseline": 0.000495,
-    "date": "2026-10-25",
-    "ratio": 0.693397,
-    "value": 0.000344
+    "baseline": 0.000522,
+    "date": "2026-05-13",
+    "ratio": 1.218783,
+    "value": 0.000637
    },
    {
-    "baseline": 0.000495,
-    "date": "2026-10-26",
-    "ratio": 0.596661,
-    "value": 0.000296
+    "baseline": 0.000523,
+    "date": "2026-05-14",
+    "ratio": 1.154204,
+    "value": 0.000604
    },
    {
-    "baseline": 0.000496,
-    "date": "2026-10-27",
-    "ratio": 0.39462,
-    "value": 0.000196
+    "baseline": 0.000522,
+    "date": "2026-05-15",
+    "ratio": 1.23497,
+    "value": 0.000645
    },
    {
-    "baseline": 0.00049,
-    "date": "2026-11-07",
-    "ratio": 4.284298,
-    "value": 0.002099
+    "baseline": 0.000523,
+    "date": "2026-05-16",
+    "ratio": 1.138381,
+    "value": 0.000596
    },
    {
-    "baseline": 0.00049,
-    "date": "2026-11-08",
-    "ratio": 3.633803,
-    "value": 0.001779
-   },
-   {
-    "baseline": 0.000489,
-    "date": "2026-11-09",
-    "ratio": 3.193838,
-    "value": 0.001562
-   },
-   {
-    "baseline": 0.000489,
-    "date": "2026-11-10",
-    "ratio": 2.535473,
-    "value": 0.00124
-   },
-   {
-    "baseline": 0.000489,
-    "date": "2026-11-11",
-    "ratio": 1.094754,
-    "value": 0.000535
-   },
-   {
-    "baseline": 0.000489,
-    "date": "2026-11-12",
-    "ratio": 1.423626,
-    "value": 0.000696
-   },
-   {
-    "baseline": 0.000489,
-    "date": "2026-11-13",
-    "ratio": 1.268256,
+    "baseline": 0.000522,
+    "date": "2026-05-17",
+    "ratio": 1.186049,
     "value": 0.00062
    },
    {
-    "baseline": 0.000488,
+    "baseline": 0.000521,
+    "date": "2026-05-18",
+    "ratio": 1.182791,
+    "value": 0.000617
+   },
+   {
+    "baseline": 0.000522,
+    "date": "2026-05-19",
+    "ratio": 1.101237,
+    "value": 0.000575
+   },
+   {
+    "baseline": 0.000523,
+    "date": "2026-05-20",
+    "ratio": 1.229574,
+    "value": 0.000643
+   },
+   {
+    "baseline": 0.000522,
+    "date": "2026-05-21",
+    "ratio": 1.486975,
+    "value": 0.000777
+   },
+   {
+    "baseline": 0.000523,
+    "date": "2026-05-22",
+    "ratio": 1.538194,
+    "value": 0.000805
+   },
+   {
+    "baseline": 0.000522,
+    "date": "2026-05-23",
+    "ratio": 1.863201,
+    "value": 0.000973
+   },
+   {
+    "baseline": 0.000521,
+    "date": "2026-05-24",
+    "ratio": 1.913396,
+    "value": 0.000998
+   },
+   {
+    "baseline": 0.000521,
+    "date": "2026-05-25",
+    "ratio": 1.866005,
+    "value": 0.000972
+   },
+   {
+    "baseline": 0.000521,
+    "date": "2026-05-26",
+    "ratio": 1.764058,
+    "value": 0.00092
+   },
+   {
+    "baseline": 0.000522,
+    "date": "2026-05-27",
+    "ratio": 1.572824,
+    "value": 0.000822
+   },
+   {
+    "baseline": 0.000523,
+    "date": "2026-05-28",
+    "ratio": 1.267086,
+    "value": 0.000663
+   },
+   {
+    "baseline": 0.000525,
+    "date": "2026-05-29",
+    "ratio": 1.105073,
+    "value": 0.00058
+   },
+   {
+    "baseline": 0.000526,
+    "date": "2026-05-30",
+    "ratio": 0.758069,
+    "value": 0.000399
+   },
+   {
+    "baseline": 0.000526,
+    "date": "2026-05-31",
+    "ratio": 0.695022,
+    "value": 0.000366
+   },
+   {
+    "baseline": 0.000526,
+    "date": "2026-06-01",
+    "ratio": 0.754046,
+    "value": 0.000396
+   },
+   {
+    "baseline": 0.000525,
+    "date": "2026-06-02",
+    "ratio": 0.762934,
+    "value": 0.0004
+   },
+   {
+    "baseline": 0.000526,
+    "date": "2026-06-03",
+    "ratio": 0.874798,
+    "value": 0.00046
+   },
+   {
+    "baseline": 0.000525,
+    "date": "2026-06-04",
+    "ratio": 0.918043,
+    "value": 0.000482
+   },
+   {
+    "baseline": 0.000523,
+    "date": "2026-06-05",
+    "ratio": 0.953312,
+    "value": 0.000499
+   },
+   {
+    "baseline": 0.000522,
+    "date": "2026-06-06",
+    "ratio": 1.034502,
+    "value": 0.00054
+   },
+   {
+    "baseline": 0.000521,
+    "date": "2026-06-07",
+    "ratio": 0.994473,
+    "value": 0.000518
+   },
+   {
+    "baseline": 0.000521,
+    "date": "2026-06-08",
+    "ratio": 0.960096,
+    "value": 0.0005
+   },
+   {
+    "baseline": 0.000521,
+    "date": "2026-06-09",
+    "ratio": 0.915626,
+    "value": 0.000477
+   },
+   {
+    "baseline": 0.000521,
+    "date": "2026-06-10",
+    "ratio": 0.708119,
+    "value": 0.000369
+   },
+   {
+    "baseline": 0.000521,
+    "date": "2026-06-11",
+    "ratio": 0.700602,
+    "value": 0.000365
+   },
+   {
+    "baseline": 0.00052,
+    "date": "2026-06-12",
+    "ratio": 0.641957,
+    "value": 0.000334
+   },
+   {
+    "baseline": 0.000521,
+    "date": "2026-06-13",
+    "ratio": 0.558789,
+    "value": 0.000291
+   },
+   {
+    "baseline": 0.00052,
+    "date": "2026-06-14",
+    "ratio": 0.537194,
+    "value": 0.000279
+   },
+   {
+    "baseline": 0.00052,
+    "date": "2026-06-15",
+    "ratio": 0.587111,
+    "value": 0.000305
+   },
+   {
+    "baseline": 0.000519,
+    "date": "2026-06-16",
+    "ratio": 0.587676,
+    "value": 0.000305
+   },
+   {
+    "baseline": 0.000517,
+    "date": "2026-06-17",
+    "ratio": 0.647535,
+    "value": 0.000335
+   },
+   {
+    "baseline": 0.000516,
+    "date": "2026-06-18",
+    "ratio": 0.607482,
+    "value": 0.000314
+   },
+   {
+    "baseline": 0.000516,
+    "date": "2026-06-19",
+    "ratio": 0.604435,
+    "value": 0.000312
+   },
+   {
+    "baseline": 0.000514,
+    "date": "2026-06-20",
+    "ratio": 0.565419,
+    "value": 0.000291
+   },
+   {
+    "baseline": 0.000513,
+    "date": "2026-06-21",
+    "ratio": 0.548379,
+    "value": 0.000281
+   },
+   {
+    "baseline": 0.000513,
+    "date": "2026-06-22",
+    "ratio": 0.493387,
+    "value": 0.000253
+   },
+   {
+    "baseline": 0.000512,
+    "date": "2026-06-23",
+    "ratio": 0.577262,
+    "value": 0.000296
+   },
+   {
+    "baseline": 0.000511,
+    "date": "2026-06-24",
+    "ratio": 0.57959,
+    "value": 0.000296
+   },
+   {
+    "baseline": 0.000511,
+    "date": "2026-06-25",
+    "ratio": 0.600565,
+    "value": 0.000307
+   },
+   {
+    "baseline": 0.00051,
+    "date": "2026-06-26",
+    "ratio": 0.643107,
+    "value": 0.000328
+   },
+   {
+    "baseline": 0.00051,
+    "date": "2026-06-27",
+    "ratio": 0.695167,
+    "value": 0.000354
+   },
+   {
+    "baseline": 0.000508,
+    "date": "2026-06-28",
+    "ratio": 0.815243,
+    "value": 0.000414
+   },
+   {
+    "baseline": 0.000506,
+    "date": "2026-06-29",
+    "ratio": 0.975702,
+    "value": 0.000494
+   },
+   {
+    "baseline": 0.000508,
+    "date": "2026-06-30",
+    "ratio": 0.969894,
+    "value": 0.000493
+   },
+   {
+    "baseline": 0.000508,
+    "date": "2026-07-09",
+    "ratio": 2.664204,
+    "value": 0.001354
+   },
+   {
+    "baseline": 0.000508,
+    "date": "2026-07-10",
+    "ratio": 2.503629,
+    "value": 0.001272
+   },
+   {
+    "baseline": 0.000508,
+    "date": "2026-07-11",
+    "ratio": 3.153011,
+    "value": 0.001602
+   },
+   {
+    "baseline": 0.000509,
+    "date": "2026-07-12",
+    "ratio": 2.258297,
+    "value": 0.001149
+   },
+   {
+    "baseline": 0.00051,
+    "date": "2026-07-13",
+    "ratio": 2.010819,
+    "value": 0.001025
+   },
+   {
+    "baseline": 0.00051,
+    "date": "2026-07-14",
+    "ratio": 1.94698,
+    "value": 0.000993
+   },
+   {
+    "baseline": 0.00051,
+    "date": "2026-07-15",
+    "ratio": 1.978846,
+    "value": 0.001009
+   },
+   {
+    "baseline": 0.000509,
+    "date": "2026-07-16",
+    "ratio": 1.991193,
+    "value": 0.001013
+   },
+   {
+    "baseline": 0.00051,
+    "date": "2026-07-17",
+    "ratio": 1.837165,
+    "value": 0.000937
+   },
+   {
+    "baseline": 0.00051,
+    "date": "2026-07-18",
+    "ratio": 0.919518,
+    "value": 0.000469
+   },
+   {
+    "baseline": 0.00051,
+    "date": "2026-07-19",
+    "ratio": 1.241904,
+    "value": 0.000633
+   },
+   {
+    "baseline": 0.00051,
+    "date": "2026-07-20",
+    "ratio": 1.176532,
+    "value": 0.0006
+   },
+   {
+    "baseline": 0.000511,
+    "date": "2026-07-21",
+    "ratio": 1.116916,
+    "value": 0.00057
+   },
+   {
+    "baseline": 0.000511,
+    "date": "2026-07-22",
+    "ratio": 1.077949,
+    "value": 0.000551
+   },
+   {
+    "baseline": 0.000511,
+    "date": "2026-07-23",
+    "ratio": 1.095884,
+    "value": 0.00056
+   },
+   {
+    "baseline": 0.00051,
+    "date": "2026-07-24",
+    "ratio": 1.10139,
+    "value": 0.000562
+   },
+   {
+    "baseline": 0.00051,
+    "date": "2026-07-25",
+    "ratio": 1.077814,
+    "value": 0.000549
+   },
+   {
+    "baseline": 0.00051,
+    "date": "2026-07-26",
+    "ratio": 0.710254,
+    "value": 0.000362
+   },
+   {
+    "baseline": 0.00051,
+    "date": "2026-07-27",
+    "ratio": 0.712506,
+    "value": 0.000363
+   },
+   {
+    "baseline": 0.000509,
+    "date": "2026-07-28",
+    "ratio": 0.661497,
+    "value": 0.000337
+   },
+   {
+    "baseline": 0.000508,
+    "date": "2026-07-29",
+    "ratio": 0.626522,
+    "value": 0.000318
+   },
+   {
+    "baseline": 0.000507,
+    "date": "2026-07-30",
+    "ratio": 0.671139,
+    "value": 0.00034
+   },
+   {
+    "baseline": 0.000506,
+    "date": "2026-07-31",
+    "ratio": 0.66868,
+    "value": 0.000339
+   },
+   {
+    "baseline": 0.000506,
+    "date": "2026-08-01",
+    "ratio": 0.698385,
+    "value": 0.000354
+   },
+   {
+    "baseline": 0.000506,
+    "date": "2026-08-02",
+    "ratio": 0.681864,
+    "value": 0.000345
+   },
+   {
+    "baseline": 0.000506,
+    "date": "2026-08-03",
+    "ratio": 0.774642,
+    "value": 0.000392
+   },
+   {
+    "baseline": 0.000506,
+    "date": "2026-08-04",
+    "ratio": 0.769526,
+    "value": 0.00039
+   },
+   {
+    "baseline": 0.000506,
+    "date": "2026-08-05",
+    "ratio": 1.077067,
+    "value": 0.000545
+   },
+   {
+    "baseline": 0.000506,
+    "date": "2026-08-06",
+    "ratio": 1.158775,
+    "value": 0.000587
+   },
+   {
+    "baseline": 0.000506,
+    "date": "2026-08-07",
+    "ratio": 1.235594,
+    "value": 0.000625
+   },
+   {
+    "baseline": 0.000505,
+    "date": "2026-08-08",
+    "ratio": 1.253531,
+    "value": 0.000633
+   },
+   {
+    "baseline": 0.000504,
+    "date": "2026-08-09",
+    "ratio": 1.251353,
+    "value": 0.000631
+   },
+   {
+    "baseline": 0.000505,
+    "date": "2026-08-10",
+    "ratio": 1.168549,
+    "value": 0.00059
+   },
+   {
+    "baseline": 0.000505,
+    "date": "2026-08-11",
+    "ratio": 1.204267,
+    "value": 0.000608
+   },
+   {
+    "baseline": 0.000506,
+    "date": "2026-08-12",
+    "ratio": 1.11368,
+    "value": 0.000563
+   },
+   {
+    "baseline": 0.000506,
+    "date": "2026-08-13",
+    "ratio": 1.024183,
+    "value": 0.000519
+   },
+   {
+    "baseline": 0.000506,
+    "date": "2026-08-14",
+    "ratio": 0.919806,
+    "value": 0.000466
+   },
+   {
+    "baseline": 0.000506,
+    "date": "2026-08-15",
+    "ratio": 0.860001,
+    "value": 0.000435
+   },
+   {
+    "baseline": 0.000506,
+    "date": "2026-08-16",
+    "ratio": 0.859659,
+    "value": 0.000435
+   },
+   {
+    "baseline": 0.000506,
+    "date": "2026-08-17",
+    "ratio": 0.760046,
+    "value": 0.000385
+   },
+   {
+    "baseline": 0.000506,
+    "date": "2026-08-18",
+    "ratio": 0.698436,
+    "value": 0.000354
+   },
+   {
+    "baseline": 0.000506,
+    "date": "2026-08-19",
+    "ratio": 0.453856,
+    "value": 0.00023
+   },
+   {
+    "baseline": 0.000506,
+    "date": "2026-08-20",
+    "ratio": 0.397657,
+    "value": 0.000201
+   },
+   {
+    "baseline": 0.000506,
+    "date": "2026-08-21",
+    "ratio": 0.457702,
+    "value": 0.000232
+   },
+   {
+    "baseline": 0.000506,
+    "date": "2026-08-22",
+    "ratio": 0.535862,
+    "value": 0.000271
+   },
+   {
+    "baseline": 0.000506,
+    "date": "2026-08-23",
+    "ratio": 0.55989,
+    "value": 0.000283
+   },
+   {
+    "baseline": 0.000506,
+    "date": "2026-08-24",
+    "ratio": 0.59054,
+    "value": 0.000299
+   },
+   {
+    "baseline": 0.000506,
+    "date": "2026-08-25",
+    "ratio": 0.661944,
+    "value": 0.000335
+   },
+   {
+    "baseline": 0.000506,
+    "date": "2026-08-26",
+    "ratio": 0.667396,
+    "value": 0.000338
+   },
+   {
+    "baseline": 0.000506,
+    "date": "2026-08-27",
+    "ratio": 0.775655,
+    "value": 0.000392
+   },
+   {
+    "baseline": 0.000506,
+    "date": "2026-08-28",
+    "ratio": 0.823641,
+    "value": 0.000417
+   },
+   {
+    "baseline": 0.000506,
+    "date": "2026-08-29",
+    "ratio": 0.846185,
+    "value": 0.000428
+   },
+   {
+    "baseline": 0.000506,
+    "date": "2026-08-30",
+    "ratio": 0.854101,
+    "value": 0.000432
+   },
+   {
+    "baseline": 0.000506,
+    "date": "2026-08-31",
+    "ratio": 0.973984,
+    "value": 0.000493
+   },
+   {
+    "baseline": 0.000506,
+    "date": "2026-09-01",
+    "ratio": 0.990264,
+    "value": 0.000501
+   },
+   {
+    "baseline": 0.000506,
+    "date": "2026-09-02",
+    "ratio": 1.094021,
+    "value": 0.000553
+   },
+   {
+    "baseline": 0.000506,
+    "date": "2026-09-03",
+    "ratio": 1.009324,
+    "value": 0.000511
+   },
+   {
+    "baseline": 0.000506,
+    "date": "2026-09-04",
+    "ratio": 1.014866,
+    "value": 0.000514
+   },
+   {
+    "baseline": 0.000508,
+    "date": "2026-09-05",
+    "ratio": 0.909774,
+    "value": 0.000462
+   },
+   {
+    "baseline": 0.000508,
+    "date": "2026-09-06",
+    "ratio": 0.871837,
+    "value": 0.000443
+   },
+   {
+    "baseline": 0.00051,
+    "date": "2026-09-07",
+    "ratio": 0.717671,
+    "value": 0.000366
+   },
+   {
+    "baseline": 0.00051,
+    "date": "2026-09-08",
+    "ratio": 0.656047,
+    "value": 0.000334
+   },
+   {
+    "baseline": 0.000511,
+    "date": "2026-09-09",
+    "ratio": 0.699152,
+    "value": 0.000357
+   },
+   {
+    "baseline": 0.000511,
+    "date": "2026-09-10",
+    "ratio": 0.985208,
+    "value": 0.000503
+   },
+   {
+    "baseline": 0.000512,
+    "date": "2026-09-11",
+    "ratio": 1.068931,
+    "value": 0.000548
+   },
+   {
+    "baseline": 0.000512,
+    "date": "2026-09-12",
+    "ratio": 1.158945,
+    "value": 0.000594
+   },
+   {
+    "baseline": 0.000512,
+    "date": "2026-09-13",
+    "ratio": 1.410652,
+    "value": 0.000723
+   },
+   {
+    "baseline": 0.000512,
+    "date": "2026-09-24",
+    "ratio": 0.69829,
+    "value": 0.000358
+   },
+   {
+    "baseline": 0.000511,
+    "date": "2026-09-25",
+    "ratio": 0.621553,
+    "value": 0.000318
+   },
+   {
+    "baseline": 0.00051,
+    "date": "2026-09-27",
+    "ratio": 0.637619,
+    "value": 0.000325
+   },
+   {
+    "baseline": 0.00051,
+    "date": "2026-09-28",
+    "ratio": 0.566457,
+    "value": 0.000289
+   },
+   {
+    "baseline": 0.000508,
+    "date": "2026-09-29",
+    "ratio": 0.540464,
+    "value": 0.000275
+   },
+   {
+    "baseline": 0.000506,
+    "date": "2026-09-30",
+    "ratio": 0.484398,
+    "value": 0.000245
+   },
+   {
+    "baseline": 0.000506,
+    "date": "2026-10-01",
+    "ratio": 0.500362,
+    "value": 0.000253
+   },
+   {
+    "baseline": 0.000506,
+    "date": "2026-10-02",
+    "ratio": 0.597873,
+    "value": 0.000302
+   },
+   {
+    "baseline": 0.000504,
+    "date": "2026-10-19",
+    "ratio": 1.076436,
+    "value": 0.000542
+   },
+   {
+    "baseline": 0.000504,
+    "date": "2026-10-20",
+    "ratio": 1.127962,
+    "value": 0.000568
+   },
+   {
+    "baseline": 0.000504,
+    "date": "2026-10-21",
+    "ratio": 1.072242,
+    "value": 0.000541
+   },
+   {
+    "baseline": 0.000504,
+    "date": "2026-10-22",
+    "ratio": 0.696912,
+    "value": 0.000351
+   },
+   {
+    "baseline": 0.000504,
+    "date": "2026-10-23",
+    "ratio": 0.636032,
+    "value": 0.000321
+   },
+   {
+    "baseline": 0.000504,
+    "date": "2026-10-24",
+    "ratio": 0.670763,
+    "value": 0.000338
+   },
+   {
+    "baseline": 0.000504,
+    "date": "2026-10-25",
+    "ratio": 0.681252,
+    "value": 0.000344
+   },
+   {
+    "baseline": 0.000504,
+    "date": "2026-10-26",
+    "ratio": 0.586211,
+    "value": 0.000296
+   },
+   {
+    "baseline": 0.000505,
+    "date": "2026-10-27",
+    "ratio": 0.38731,
+    "value": 0.000196
+   },
+   {
+    "baseline": 0.000504,
+    "date": "2026-11-07",
+    "ratio": 4.168127,
+    "value": 0.002099
+   },
+   {
+    "baseline": 0.000503,
+    "date": "2026-11-08",
+    "ratio": 3.534903,
+    "value": 0.001779
+   },
+   {
+    "baseline": 0.000503,
+    "date": "2026-11-09",
+    "ratio": 3.106588,
+    "value": 0.001562
+   },
+   {
+    "baseline": 0.000503,
+    "date": "2026-11-10",
+    "ratio": 2.466208,
+    "value": 0.00124
+   },
+   {
+    "baseline": 0.000503,
+    "date": "2026-11-11",
+    "ratio": 1.064848,
+    "value": 0.000535
+   },
+   {
+    "baseline": 0.000503,
+    "date": "2026-11-12",
+    "ratio": 1.384735,
+    "value": 0.000696
+   },
+   {
+    "baseline": 0.000503,
+    "date": "2026-11-13",
+    "ratio": 1.233609,
+    "value": 0.00062
+   },
+   {
+    "baseline": 0.000497,
     "date": "2026-11-14",
-    "ratio": 1.138307,
+    "ratio": 1.116967,
     "value": 0.000556
    },
    {
-    "baseline": 0.000485,
+    "baseline": 0.000496,
     "date": "2026-11-15",
-    "ratio": 1.254812,
+    "ratio": 1.228403,
     "value": 0.000609
    },
    {
-    "baseline": 0.000485,
+    "baseline": 0.000494,
     "date": "2026-11-16",
-    "ratio": 1.178347,
+    "ratio": 1.157788,
     "value": 0.000572
    },
    {
-    "baseline": 0.000185,
+    "baseline": 0.000248,
     "date": "2026-11-18",
-    "ratio": 0.376999,
-    "value": 7e-05
+    "ratio": 0.313377,
+    "value": 7.8e-05
    },
    {
-    "baseline": 0.000185,
+    "baseline": 0.000247,
     "date": "2026-11-19",
-    "ratio": 0.288981,
+    "ratio": 0.216401,
     "value": 5.3e-05
    },
    {
-    "baseline": 0.000185,
+    "baseline": 0.000247,
     "date": "2026-11-20",
-    "ratio": 0.322979,
-    "value": 6e-05
+    "ratio": 0.253103,
+    "value": 6.3e-05
    },
    {
-    "baseline": 0.000182,
+    "baseline": 0.000245,
     "date": "2026-11-21",
-    "ratio": 0.56941,
-    "value": 0.000104
+    "ratio": 0.433913,
+    "value": 0.000106
    },
    {
-    "baseline": 0.000173,
+    "baseline": 0.000237,
     "date": "2026-11-22",
-    "ratio": 0.676131,
-    "value": 0.000117
+    "ratio": 0.502895,
+    "value": 0.000119
    },
    {
-    "baseline": 0.000172,
+    "baseline": 0.000234,
     "date": "2026-11-23",
-    "ratio": 0.797499,
-    "value": 0.000137
+    "ratio": 0.598125,
+    "value": 0.00014
    },
    {
-    "baseline": 0.000171,
+    "baseline": 0.000234,
     "date": "2026-11-24",
-    "ratio": 0.813477,
-    "value": 0.000139
+    "ratio": 0.638834,
+    "value": 0.00015
    },
    {
-    "baseline": 0.00017,
+    "baseline": 0.000233,
     "date": "2026-11-25",
-    "ratio": 0.703638,
-    "value": 0.00012
-   },
-   {
-    "baseline": 0.00017,
-    "date": "2026-11-26",
-    "ratio": 0.719498,
-    "value": 0.000122
-   },
-   {
-    "baseline": 0.000169,
-    "date": "2026-11-27",
-    "ratio": 0.685872,
-    "value": 0.000116
-   },
-   {
-    "baseline": 0.000169,
-    "date": "2026-11-28",
-    "ratio": 0.542548,
-    "value": 9.2e-05
-   },
-   {
-    "baseline": 0.000168,
-    "date": "2026-11-29",
-    "ratio": 0.785166,
+    "ratio": 0.565769,
     "value": 0.000132
    },
    {
-    "baseline": 0.000167,
+    "baseline": 0.000232,
+    "date": "2026-11-26",
+    "ratio": 0.593759,
+    "value": 0.000138
+   },
+   {
+    "baseline": 0.000231,
+    "date": "2026-11-27",
+    "ratio": 0.568498,
+    "value": 0.000131
+   },
+   {
+    "baseline": 0.000231,
+    "date": "2026-11-28",
+    "ratio": 0.477204,
+    "value": 0.00011
+   },
+   {
+    "baseline": 0.000228,
+    "date": "2026-11-29",
+    "ratio": 0.67774,
+    "value": 0.000155
+   },
+   {
+    "baseline": 0.000226,
     "date": "2026-11-30",
-    "ratio": 0.873939,
-    "value": 0.000146
+    "ratio": 0.768911,
+    "value": 0.000173
    },
    {
-    "baseline": 0.000167,
+    "baseline": 0.000224,
     "date": "2026-12-01",
-    "ratio": 0.958029,
-    "value": 0.00016
+    "ratio": 0.845573,
+    "value": 0.00019
    },
    {
-    "baseline": 0.000166,
+    "baseline": 0.000222,
     "date": "2026-12-02",
-    "ratio": 0.958405,
-    "value": 0.000159
+    "ratio": 0.922823,
+    "value": 0.000205
    },
    {
-    "baseline": 0.000165,
+    "baseline": 0.00022,
     "date": "2026-12-03",
-    "ratio": 0.897513,
-    "value": 0.000148
+    "ratio": 0.935739,
+    "value": 0.000206
+   },
+   {
+    "baseline": 0.000219,
+    "date": "2026-12-04",
+    "ratio": 0.967812,
+    "value": 0.000212
+   },
+   {
+    "baseline": 0.000187,
+    "date": "2026-12-05",
+    "ratio": 0.922832,
+    "value": 0.000173
    }
   ],
   "wikipedia": [
-   {
-    "baseline": 68254.5,
-    "date": "2025-12-04",
-    "ratio": 0.864177,
-    "value": 58984.0
-   },
    {
     "baseline": 67474.0,
     "date": "2025-12-05",
@@ -6007,11 +6001,17 @@
     "date": "2026-12-04",
     "ratio": 0.795701,
     "value": 30560.071429
+   },
+   {
+    "baseline": 37963.0,
+    "date": "2026-12-05",
+    "ratio": 0.823236,
+    "value": 31252.5
    }
   ]
  },
  "meta": {
-  "as_of": "2026-12-05",
+  "as_of": "2026-12-06",
   "counts": {
    "accounts": 62,
    "adjacent": 9,
@@ -6020,10 +6020,10 @@
    "people": 25,
    "reference": 12
   },
-  "days_scored": 18,
+  "days_scored": 19,
   "first_scored": "2026-11-17",
-  "input_digest": "57b252b0240e0c7fd572b84660eaf52589fe7ece8dd4fd5d24066ef2ab0e98cc",
-  "last_run": "2026-12-05",
+  "input_digest": "67a93ce25a56a03582861affc74c7403be764f83a584b0c25f9270e69a69a31d",
+  "last_run": "2026-12-06",
   "model_version": "2.3.1",
   "registry_version": "2026.11.17.4",
   "rules": {
@@ -6342,8 +6342,8 @@
    "detail": {
     "accounts_observed": 55,
     "accounts_registered": 62,
-    "extremism_audience": 35070795.166301,
-    "reference_audience": 249713522.75049
+    "extremism_audience": 35071151.041282,
+    "reference_audience": 249714129.569524
    },
    "explain": "Followers of the extremism basket as a share of its own plus the mainstream reference basket's.",
    "group": "scale",
@@ -6420,6 +6420,10 @@
     {
      "date": "2026-12-05",
      "score": 12.31
+    },
+    {
+     "date": "2026-12-06",
+     "score": 12.31
     }
    ],
    "id": "reach",
@@ -6431,7 +6435,7 @@
   },
   {
    "available": true,
-   "contribution": 0.41,
+   "contribution": 0.37,
    "coverage": 0.8333,
    "detail": {
     "accounts_observed": 30,
@@ -6440,8 +6444,8 @@
      "extremism": 0.75,
      "reference": 1.0
     },
-    "extremism_views": 8125227.325,
-    "reference_views": 387120712.0
+    "extremism_views": 7940338.5,
+    "reference_views": 425599194.0
    },
    "explain": "Views on the last seven days of posts and uploads, against the same for the reference basket.",
    "group": "scale",
@@ -6514,24 +6518,28 @@
     {
      "date": "2026-12-05",
      "score": 2.06
+    },
+    {
+     "date": "2026-12-06",
+     "score": 1.83
     }
    ],
    "id": "engagement",
    "label": "Engagement",
-   "raw": 0.020557,
+   "raw": 0.018315,
    "reason": null,
-   "score": 2.06,
+   "score": 1.83,
    "weight": 0.2
   },
   {
    "available": true,
-   "contribution": 0.64,
+   "contribution": 0.57,
    "coverage": 1.0,
    "detail": {
     "charts": {
      "news": {
-      "date": "2026-12-05",
-      "share": 0.102676,
+      "date": "2026-12-06",
+      "share": 0.098172,
       "shows": [
        {
         "entity": "ref_nyt",
@@ -6552,9 +6560,15 @@
         "show": "Up First from NPR"
        },
        {
-        "entity": "ref_megyn_kelly",
+        "entity": "ref_meidastouch",
         "points": 0.7386,
         "rank": 4,
+        "show": "The MeidasTouch Podcast"
+       },
+       {
+        "entity": "ref_megyn_kelly",
+        "points": 0.6965,
+        "rank": 5,
         "show": "The Megyn Kelly Show"
        },
        {
@@ -6565,64 +6579,58 @@
        },
        {
         "entity": "tucker_carlson",
-        "points": 0.5478,
-        "rank": 11,
+        "points": 0.5163,
+        "rank": 13,
         "show": "The Tucker Carlson Show"
        },
        {
-        "entity": "ref_meidastouch",
-        "points": 0.5024,
-        "rank": 14,
-        "show": "The MeidasTouch Podcast"
-       },
-       {
         "entity": "ref_ben_shapiro",
-        "points": 0.4894,
-        "rank": 15,
+        "points": 0.4658,
+        "rank": 17,
         "show": "Morning Wire"
        },
        {
-        "entity": "ref_ms_now",
-        "points": 0.3465,
-        "rank": 32,
-        "show": "Morning Joe"
-       },
-       {
-        "entity": "candace_owens",
-        "points": 0.2952,
-        "rank": 42,
-        "show": "Candace"
-       },
-       {
-        "entity": "ref_abc_news",
-        "points": 0.2549,
-        "rank": 52,
-        "show": "Start Here"
-       },
-       {
-        "entity": "ref_fox_news",
-        "points": 0.2311,
-        "rank": 59,
-        "show": "Fox News Hourly Update"
-       },
-       {
         "entity": "steve_bannon",
-        "points": 0.228,
-        "rank": 60,
+        "points": 0.274,
+        "rank": 47,
         "show": "Bannon's War Room"
        },
        {
+        "entity": "candace_owens",
+        "points": 0.2514,
+        "rank": 53,
+        "show": "Candace"
+       },
+       {
         "entity": "ref_ms_now",
-        "points": 0.112,
-        "rank": 111,
+        "points": 0.241,
+        "rank": 56,
+        "show": "Morning Joe"
+       },
+       {
+        "entity": "ref_fox_news",
+        "points": 0.2344,
+        "rank": 58,
+        "show": "Fox News Hourly Update"
+       },
+       {
+        "entity": "ref_abc_news",
+        "points": 0.1453,
+        "rank": 93,
+        "show": "Start Here"
+       },
+       {
+        "entity": "ref_ms_now",
+        "points": 0.1224,
+        "rank": 105,
         "show": "The Rachel Maddow Show"
        }
       ],
       "size": 200
      },
      "top": {
-      "date": "2026-12-05",
-      "share": 0.025736,
+      "date": "2026-12-06",
+      "share": 0.016792,
       "shows": [
        {
         "entity": "ref_nyt",
@@ -6638,38 +6646,38 @@
        },
        {
         "entity": "ref_npr",
-        "points": 0.5239,
-        "rank": 9,
+        "points": 0.5784,
+        "rank": 7,
         "show": "Up First from NPR"
        },
        {
+        "entity": "ref_meidastouch",
+        "points": 0.3403,
+        "rank": 21,
+        "show": "The MeidasTouch Podcast"
+       },
+       {
         "entity": "ref_megyn_kelly",
-        "points": 0.4616,
-        "rank": 12,
+        "points": 0.294,
+        "rank": 26,
         "show": "The Megyn Kelly Show"
        },
        {
         "entity": "ref_ben_shapiro",
-        "points": 0.3206,
-        "rank": 23,
+        "points": 0.249,
+        "rank": 32,
         "show": "The Ben Shapiro Show"
        },
        {
         "entity": "tucker_carlson",
-        "points": 0.1704,
-        "rank": 46,
+        "points": 0.1093,
+        "rank": 61,
         "show": "The Tucker Carlson Show"
        },
        {
-        "entity": "ref_meidastouch",
-        "points": 0.1481,
-        "rank": 51,
-        "show": "The MeidasTouch Podcast"
-       },
-       {
         "entity": "ref_ben_shapiro",
-        "points": 0.1202,
-        "rank": 58,
+        "points": 0.0857,
+        "rank": 68,
         "show": "Morning Wire"
        }
       ],
@@ -6752,24 +6760,28 @@
     {
      "date": "2026-12-05",
      "score": 6.42
+    },
+    {
+     "date": "2026-12-06",
+     "score": 5.75
     }
    ],
    "id": "mainstreaming",
    "label": "Mainstreaming",
-   "raw": 0.064206,
+   "raw": 0.057482,
    "reason": null,
-   "score": 6.42,
+   "score": 5.75,
    "weight": 0.1
   },
   {
    "available": true,
-   "contribution": 7.18,
+   "contribution": 7.2,
    "coverage": 1.0,
    "detail": {
     "accounts": 32,
-    "annual_change": -0.057367,
-    "mean_span_days": 18.0,
-    "reference_growth": -0.006872
+    "annual_change": -0.054424,
+    "mean_span_days": 19.0,
+    "reference_growth": -0.006462
    },
    "explain": "Follower growth of basket accounts, annualised and weighted by audience size.",
    "group": "dynamics",
@@ -6846,22 +6858,26 @@
     {
      "date": "2026-12-05",
      "score": 47.87
+    },
+    {
+     "date": "2026-12-06",
+     "score": 47.98
     }
    ],
    "id": "momentum",
    "label": "Momentum",
-   "raw": -0.059078,
+   "raw": -0.055961,
    "reason": null,
-   "score": 47.87,
+   "score": 47.98,
    "weight": 0.15
   },
   {
    "available": true,
-   "contribution": 2.35,
+   "contribution": 2.12,
    "coverage": 1.0,
    "detail": {
     "accounts": 32,
-    "growing": 9
+    "growing": 8
    },
    "explain": "The share of basket accounts whose audience grew over the comparison window.",
    "group": "dynamics",
@@ -6938,37 +6954,41 @@
     {
      "date": "2026-12-05",
      "score": 29.41
+    },
+    {
+     "date": "2026-12-06",
+     "score": 26.47
     }
    ],
    "id": "breadth",
    "label": "Breadth",
-   "raw": 0.28125,
+   "raw": 0.25,
    "reason": null,
-   "score": 29.41,
+   "score": 26.47,
    "weight": 0.08
   },
   {
    "available": true,
-   "contribution": 5.28,
+   "contribution": 5.41,
    "coverage": 1.0,
    "detail": {
     "indicators": {
      "news": {
-      "baseline": 0.000165,
+      "baseline": 0.000187,
       "baseline_days": 338,
-      "current": 0.000148,
-      "last_day": "2026-12-03",
-      "ratio": 0.897513,
-      "score": 46.107991,
-      "series": 16
+      "current": 0.000173,
+      "last_day": "2026-12-05",
+      "ratio": 0.922832,
+      "score": 47.106726,
+      "series": 15
      },
      "wikipedia": {
-      "baseline": 38406.5,
+      "baseline": 37963.0,
       "baseline_days": 365,
-      "current": 30560.071429,
-      "last_day": "2026-12-04",
-      "ratio": 0.795701,
-      "score": 41.831299,
+      "current": 31252.5,
+      "last_day": "2026-12-05",
+      "ratio": 0.823236,
+      "score": 43.030119,
       "series": 38
      }
     }
@@ -6979,86 +6999,90 @@
    "history": [
     {
      "date": "2026-01-24",
-     "score": 52.11
+     "score": 51.22
     },
     {
      "date": "2026-11-17",
-     "score": 47.91
+     "score": 47.6
     },
     {
      "date": "2026-11-18",
-     "score": 29.15
+     "score": 27.21
     },
     {
      "date": "2026-11-19",
-     "score": 26.05
+     "score": 23.85
     },
     {
      "date": "2026-11-20",
-     "score": 27.13
+     "score": 25.0
     },
     {
      "date": "2026-11-21",
-     "score": 34.76
+     "score": 30.92
     },
     {
      "date": "2026-11-22",
-     "score": 37.89
+     "score": 33.29
     },
     {
      "date": "2026-11-23",
-     "score": 40.7
+     "score": 35.88
     },
     {
      "date": "2026-11-24",
-     "score": 40.92
+     "score": 36.8
     },
     {
      "date": "2026-11-25",
-     "score": 38.23
+     "score": 34.7
     },
     {
      "date": "2026-11-26",
-     "score": 38.51
+     "score": 35.35
     },
     {
      "date": "2026-11-27",
-     "score": 37.45
+     "score": 34.43
     },
     {
      "date": "2026-11-28",
-     "score": 33.14
+     "score": 31.3
     },
     {
      "date": "2026-11-29",
-     "score": 38.36
+     "score": 35.84
     },
     {
      "date": "2026-11-30",
-     "score": 39.94
+     "score": 37.68
     },
     {
      "date": "2026-12-02",
-     "score": 42.22
+     "score": 41.54
     },
     {
      "date": "2026-12-03",
-     "score": 42.34
+     "score": 43.09
     },
     {
      "date": "2026-12-04",
-     "score": 43.97
+     "score": 45.33
     },
     {
      "date": "2026-12-05",
-     "score": 43.97
+     "score": 45.07
+    },
+    {
+     "date": "2026-12-06",
+     "score": 45.07
     }
    ],
    "id": "heat",
    "label": "Heat",
-   "raw": 0.845075,
+   "raw": 0.871612,
    "reason": null,
-   "score": 43.97,
+   "score": 45.07,
    "weight": 0.12
   },
   {
@@ -7067,9 +7091,9 @@
    "coverage": 0.8205,
    "detail": {
     "audience_by_platform": {
-     "bitchute": 209186.5,
-     "telegram": 516908.0,
-     "x": 32291359.5,
+     "bitchute": 209184.5,
+     "telegram": 516679.5,
+     "x": 32291614.5,
      "youtube": 9406290.0
     }
    },
@@ -7152,11 +7176,15 @@
     {
      "date": "2026-12-05",
      "score": 43.05
+    },
+    {
+     "date": "2026-12-06",
+     "score": 43.05
     }
    ],
    "id": "depth",
    "label": "Depth",
-   "raw": 0.430462,
+   "raw": 0.430459,
    "reason": null,
    "score": 43.05,
    "weight": 0.15
@@ -7174,10 +7202,10 @@
   },
   {
    "depth": 0.5,
-   "extremism_followers": 53135795.0,
+   "extremism_followers": 53135765.0,
    "observed": 25,
    "platform": "x",
-   "reference_followers": 204609148.0,
+   "reference_followers": 204609933.0,
    "registered": 26,
    "view_equiv": 0.05
   },
@@ -7192,7 +7220,7 @@
   },
   {
    "depth": 0.9,
-   "extremism_followers": 290404.0,
+   "extremism_followers": 290402.0,
    "observed": 6,
    "platform": "bitchute",
    "reference_followers": 0.0,
@@ -7201,7 +7229,7 @@
   },
   {
    "depth": 1.0,
-   "extremism_followers": 758884.0,
+   "extremism_followers": 758513.0,
    "observed": 7,
    "platform": "telegram",
    "reference_followers": 0.0,
@@ -11247,204 +11275,209 @@
   {
    "group": "baseline",
    "scenario": "Published model",
-   "score": 24.78
+   "score": 24.58
   },
   {
    "group": "weights",
    "scenario": "Equal pillar weights",
-   "score": 26.44
+   "score": 26.07
   },
   {
    "group": "weights",
    "scenario": "Without reach",
-   "score": 27.9
+   "score": 27.65
   },
   {
    "group": "weights",
    "scenario": "Without engagement",
-   "score": 30.46
+   "score": 30.27
   },
   {
    "group": "weights",
    "scenario": "Without mainstreaming",
-   "score": 26.82
+   "score": 26.68
   },
   {
    "group": "weights",
    "scenario": "Without momentum",
-   "score": 20.71
+   "score": 20.46
   },
   {
    "group": "weights",
    "scenario": "Without breadth",
-   "score": 24.38
+   "score": 24.42
   },
   {
    "group": "weights",
    "scenario": "Without heat",
-   "score": 22.17
+   "score": 21.79
   },
   {
    "group": "weights",
    "scenario": "Without depth",
-   "score": 21.56
+   "score": 21.33
   },
   {
    "group": "basket",
    "scenario": "Adjacent tier weighted 0.25",
-   "score": 23.57
+   "score": 23.41
   },
   {
    "group": "basket",
    "scenario": "Adjacent tier weighted 0.75",
-   "score": 25.88
+   "score": 25.55
   },
   {
    "group": "basket",
    "scenario": "Adjacent tier weighted 1",
-   "score": 26.79
+   "score": 26.46
   },
   {
    "group": "overlap",
    "scenario": "Audiences do not overlap (q=1)",
-   "score": 24.69
+   "score": 24.49
   },
   {
    "group": "overlap",
    "scenario": "Audiences fully overlap (q=inf)",
-   "score": 24.83
+   "score": 24.63
   },
   {
    "group": "views",
    "scenario": "Telegram view worth 0.1 YouTube views",
-   "score": 24.78
+   "score": 24.58
   },
   {
    "group": "views",
    "scenario": "Telegram view worth 0.5 YouTube views",
-   "score": 24.8
+   "score": 24.59
   }
  ],
  "series": [
   {
    "confidence": 0.6174,
    "date": "2026-11-17",
-   "score": 34.75
+   "score": 34.71
   },
   {
    "confidence": 0.8174,
    "date": "2026-11-18",
-   "score": 26.07
+   "score": 25.83
   },
   {
    "confidence": 0.8174,
    "date": "2026-11-19",
-   "score": 25.95
+   "score": 25.69
   },
   {
    "confidence": 0.8174,
    "date": "2026-11-20",
-   "score": 26.22
+   "score": 25.96
   },
   {
    "confidence": 0.7841,
    "date": "2026-11-21",
-   "score": 26.99
+   "score": 26.53
   },
   {
    "confidence": 0.7841,
    "date": "2026-11-22",
-   "score": 27.47
+   "score": 26.92
   },
   {
    "confidence": 0.7841,
    "date": "2026-11-23",
-   "score": 27.62
+   "score": 27.04
   },
   {
    "confidence": 0.9869,
    "date": "2026-11-24",
-   "score": 26.14
+   "score": 25.64
   },
   {
    "confidence": 0.9929,
    "date": "2026-11-25",
-   "score": 25.8
+   "score": 25.38
   },
   {
    "confidence": 0.9929,
    "date": "2026-11-26",
-   "score": 25.77
+   "score": 25.39
   },
   {
    "confidence": 0.9929,
    "date": "2026-11-27",
-   "score": 25.39
+   "score": 25.03
   },
   {
    "confidence": 0.9596,
    "date": "2026-11-28",
-   "score": 24.86
+   "score": 24.64
   },
   {
    "confidence": 0.9596,
    "date": "2026-11-29",
-   "score": 25.36
+   "score": 25.06
   },
   {
    "confidence": 0.9596,
    "date": "2026-11-30",
-   "score": 25.26
+   "score": 24.99
   },
   {
    "confidence": 0.9596,
    "date": "2026-12-02",
-   "score": 25.37
+   "score": 25.29
   },
   {
    "confidence": 0.9596,
    "date": "2026-12-03",
-   "score": 25.47
+   "score": 25.56
   },
   {
    "confidence": 0.9596,
    "date": "2026-12-04",
-   "score": 26.05
+   "score": 26.21
   },
   {
    "confidence": 0.9172,
    "date": "2026-12-05",
-   "score": 24.78
+   "score": 24.91
+  },
+  {
+   "confidence": 0.9172,
+   "date": "2026-12-06",
+   "score": 24.58
   }
  ],
  "sources": [
   {
    "failed": [],
    "first": "2026-11-17",
-   "last": "2026-12-05",
+   "last": "2026-12-06",
    "note": "subscribers from YouTube Data API v3",
    "ok": 17,
-   "rows": 918,
+   "rows": 969,
    "skipped": null,
    "source": "youtube"
   },
   {
    "failed": [],
    "first": "2026-01-24",
-   "last": "2026-12-05",
+   "last": "2026-12-06",
    "note": "t.me public channel pages",
    "ok": 7,
-   "rows": 256,
+   "rows": 270,
    "skipped": null,
    "source": "telegram"
   },
   {
    "failed": [],
    "first": "2026-11-17",
-   "last": "2026-12-05",
+   "last": "2026-12-06",
    "note": "BitChute public channel API; exact subscriber and lifetime view counts",
    "ok": 6,
-   "rows": 216,
+   "rows": 228,
    "skipped": null,
    "source": "bitchute"
   },
@@ -11478,56 +11511,96 @@
     }
    ],
    "first": "2026-11-17",
-   "last": "2026-12-05",
+   "last": "2026-12-06",
    "note": "FxTwitter public profile API (free third-party mirror of X profiles)",
    "ok": 25,
-   "rows": 432,
+   "rows": 457,
    "skipped": null,
    "source": "x"
   },
   {
    "failed": [],
    "first": "2026-11-17",
-   "last": "2026-12-05",
+   "last": "2026-12-06",
    "note": "Apple Podcasts US charts: overall top 100 and News top 200",
    "ok": 2,
-   "rows": 450,
+   "rows": 474,
    "skipped": null,
    "source": "apple_podcasts"
   },
   {
    "failed": [],
    "first": "2025-07-25",
-   "last": "2026-12-04",
+   "last": "2026-12-05",
    "note": "Wikimedia pageviews API, human traffic only",
    "ok": 50,
-   "rows": 24615,
+   "rows": 24665,
    "skipped": null,
    "source": "wikipedia"
   },
   {
    "failed": [
     {
-     "account": "nick_fuentes",
-     "entity": "nick_fuentes",
-     "reason": "rate limited (HTTP 429)"
-    },
-    {
      "account": "stew_peters",
      "entity": "stew_peters",
      "reason": "rate limited (HTTP 429)"
     },
     {
-     "account": "candace_owens",
-     "entity": "candace_owens",
+     "account": "jackson_hinkle",
+     "entity": "jackson_hinkle",
+     "reason": "rate limited (HTTP 429)"
+    },
+    {
+     "account": "jake_shields",
+     "entity": "jake_shields",
+     "reason": "rate limited (HTTP 429)"
+    },
+    {
+     "account": "david_duke",
+     "entity": "david_duke",
+     "reason": "rate limited (HTTP 429)"
+    },
+    {
+     "account": "peter_brimelow",
+     "entity": "peter_brimelow",
+     "reason": "rate limited (HTTP 429)"
+    },
+    {
+     "account": "alex_jones",
+     "entity": "alex_jones",
+     "reason": "rate limited (HTTP 429)"
+    },
+    {
+     "account": "jack_posobiec",
+     "entity": "jack_posobiec",
+     "reason": "rate limited (HTTP 429)"
+    },
+    {
+     "account": "andrew_tate",
+     "entity": "andrew_tate",
+     "reason": "rate limited (HTTP 429)"
+    },
+    {
+     "account": "groypers",
+     "entity": "groypers",
+     "reason": "rate limited (HTTP 429)"
+    },
+    {
+     "account": "proud_boys",
+     "entity": "proud_boys",
+     "reason": "rate limited (HTTP 429)"
+    },
+    {
+     "account": "patriot_front",
+     "entity": "patriot_front",
      "reason": "rate limited (HTTP 429)"
     }
    ],
    "first": "2025-07-25",
-   "last": "2026-12-03",
+   "last": "2026-12-05",
    "note": "GDELT DOC 2.0 API, US-sourced articles",
-   "ok": 0,
-   "rows": 14740,
+   "ok": 15,
+   "rows": 14844,
    "skipped": "GDELT kept rate-limiting this client; remaining queries left for the next run",
    "source": "gdelt"
   },
