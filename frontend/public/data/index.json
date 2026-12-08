@@ -3,10 +3,10 @@
   {
    "accounts": [
     {
-     "annual_growth": 0.058607,
-     "as_of": "2026-12-07",
-     "followers": 1323525,
-     "growth_days": 20,
+     "annual_growth": 0.06335,
+     "as_of": "2026-12-08",
+     "followers": 1324072,
+     "growth_days": 21,
      "handle": "NickJFuentes",
      "platform": "x",
      "unverified": false,
@@ -24,26 +24,26 @@
     },
     {
      "annual_growth": 0.0,
-     "as_of": "2026-12-07",
+     "as_of": "2026-12-08",
      "followers": 6433,
-     "growth_days": 20,
+     "growth_days": 21,
      "handle": "americafirst",
      "platform": "bitchute",
      "unverified": false,
-     "views_7d": 602.0
+     "views_7d": 623.0
     },
     {
-     "annual_growth": -0.087639,
-     "as_of": "2026-12-07",
-     "followers": 111742,
-     "growth_days": 20,
+     "annual_growth": -0.086208,
+     "as_of": "2026-12-08",
+     "followers": 111724,
+     "growth_days": 21,
      "handle": "nickjfuentes",
      "platform": "telegram",
      "unverified": false,
-     "views_7d": 284400
+     "views_7d": 278390
     }
    ],
-   "audience": 1328249.255102,
+   "audience": 1328792.796808,
    "basis": [
     {
      "org": "SPLC",
@@ -55,7 +55,7 @@
     }
    ],
    "basket": "extremism",
-   "basket_share": 0.037879,
+   "basket_share": 0.037893,
    "charts": [],
    "cohort": "white_nationalist",
    "id": "nick_fuentes",
@@ -64,7 +64,7 @@
    "news_7d": 6.0,
    "tier": "core",
    "weight": 1.0,
-   "wiki_daily": 9850.428571,
+   "wiki_daily": 10021.142857,
    "wikipedia": [
     "Nick_Fuentes"
    ]
@@ -72,10 +72,10 @@
   {
    "accounts": [
     {
-     "annual_growth": -0.014436,
-     "as_of": "2026-12-07",
-     "followers": 939632,
-     "growth_days": 20,
+     "annual_growth": -0.012111,
+     "as_of": "2026-12-08",
+     "followers": 939722,
+     "growth_days": 21,
      "handle": "realstewpeters",
      "platform": "x",
      "unverified": false,
@@ -92,27 +92,27 @@
      "views_7d": null
     },
     {
-     "annual_growth": 0.024409,
-     "as_of": "2026-12-07",
+     "annual_growth": 0.023234,
+     "as_of": "2026-12-08",
      "followers": 15145,
-     "growth_days": 20,
+     "growth_days": 21,
      "handle": "stewpeters",
      "platform": "bitchute",
      "unverified": false,
-     "views_7d": 6167.0
+     "views_7d": 5724.833333
     },
     {
-     "annual_growth": -0.201478,
-     "as_of": "2026-12-07",
-     "followers": 130112,
-     "growth_days": 20,
+     "annual_growth": -0.197501,
+     "as_of": "2026-12-08",
+     "followers": 130069,
+     "growth_days": 21,
      "handle": "StewPeters",
      "platform": "telegram",
      "unverified": false,
-     "views_7d": 53784
+     "views_7d": 51919
     }
    ],
-   "audience": 948718.503558,
+   "audience": 948801.745925,
    "basis": [
     {
      "org": "SPLC",
@@ -124,7 +124,7 @@
     }
    ],
    "basket": "extremism",
-   "basket_share": 0.027055,
+   "basket_share": 0.027057,
    "charts": [],
    "cohort": "antisemitic_conspiracy",
    "id": "stew_peters",
@@ -133,7 +133,7 @@
    "news_7d": null,
    "tier": "core",
    "weight": 1.0,
-   "wiki_daily": 95.0,
+   "wiki_daily": 94.714286,
    "wikipedia": [
     "Stew_Peters"
    ]
@@ -141,20 +141,20 @@
   {
    "accounts": [
     {
-     "annual_growth": -0.029642,
-     "as_of": "2026-12-07",
+     "annual_growth": -0.028251,
+     "as_of": "2026-12-08",
      "followers": 6060000,
-     "growth_days": 20,
+     "growth_days": 21,
      "handle": "RealCandaceO",
      "platform": "youtube",
      "unverified": false,
-     "views_7d": 2904361.0
+     "views_7d": 3853593.333333
     },
     {
-     "annual_growth": -0.079517,
-     "as_of": "2026-12-07",
-     "followers": 7720360,
-     "growth_days": 20,
+     "annual_growth": -0.076908,
+     "as_of": "2026-12-08",
+     "followers": 7719865,
+     "growth_days": 21,
      "handle": "RealCandaceO",
      "platform": "x",
      "unverified": false,
@@ -171,7 +171,7 @@
      "views_7d": null
     }
    ],
-   "audience": 9814660.387889,
+   "audience": 9814271.018177,
    "basis": [
     {
      "org": "ADL",
@@ -179,11 +179,11 @@
     }
    ],
    "basket": "extremism",
-   "basket_share": 0.279893,
+   "basket_share": 0.279871,
    "charts": [
     {
      "chart": "news",
-     "rank": 58,
+     "rank": 29,
      "show": "Candace"
     }
    ],
@@ -194,7 +194,7 @@
    "news_7d": 2.0,
    "tier": "core",
    "weight": 1.0,
-   "wiki_daily": 1847.142857,
+   "wiki_daily": 1833.714286,
    "wikipedia": [
     "Candace_Owens"
    ]
@@ -212,17 +212,17 @@
      "views_7d": null
     },
     {
-     "annual_growth": -0.140352,
-     "as_of": "2026-12-07",
-     "followers": 32808,
-     "growth_days": 20,
+     "annual_growth": -0.143722,
+     "as_of": "2026-12-08",
+     "followers": 32787,
+     "growth_days": 21,
      "handle": "jacksonhinkle",
      "platform": "telegram",
      "unverified": false,
-     "views_7d": 3260
+     "views_7d": 8420
     }
    ],
-   "audience": 32808.0,
+   "audience": 32787.0,
    "basis": [
     {
      "org": "ADL",
@@ -230,7 +230,7 @@
     }
    ],
    "basket": "extremism",
-   "basket_share": 0.000936,
+   "basket_share": 0.000935,
    "charts": [],
    "cohort": "antisemitic_conspiracy",
    "id": "jackson_hinkle",
@@ -239,7 +239,7 @@
    "news_7d": 0.0,
    "tier": "core",
    "weight": 1.0,
-   "wiki_daily": 710.571429,
+   "wiki_daily": 717.142857,
    "wikipedia": [
     "Jackson_Hinkle"
    ]
@@ -247,17 +247,17 @@
   {
    "accounts": [
     {
-     "annual_growth": 0.141203,
-     "as_of": "2026-12-07",
-     "followers": 919529,
-     "growth_days": 20,
+     "annual_growth": 0.136387,
+     "as_of": "2026-12-08",
+     "followers": 919638,
+     "growth_days": 21,
      "handle": "jakeshieldsajj",
      "platform": "x",
      "unverified": false,
      "views_7d": null
     }
    ],
-   "audience": 919529.0,
+   "audience": 919638.0,
    "basis": [
     {
      "org": "ADL",
@@ -265,7 +265,7 @@
     }
    ],
    "basket": "extremism",
-   "basket_share": 0.026223,
+   "basket_share": 0.026225,
    "charts": [],
    "cohort": "antisemitic_conspiracy",
    "id": "jake_shields",
@@ -274,7 +274,7 @@
    "news_7d": 0.0,
    "tier": "core",
    "weight": 1.0,
-   "wiki_daily": 261.0,
+   "wiki_daily": 274.0,
    "wikipedia": [
     "Jake_Shields"
    ]
@@ -298,7 +298,7 @@
    "news_7d": 0.0,
    "tier": "core",
    "weight": 1.0,
-   "wiki_daily": 140.142857,
+   "wiki_daily": 158.857143,
    "wikipedia": [
     "Lucas_Gage"
    ]
@@ -306,17 +306,17 @@
   {
    "accounts": [
     {
-     "annual_growth": -0.025653,
-     "as_of": "2026-12-07",
-     "followers": 113684,
-     "growth_days": 20,
+     "annual_growth": -0.027276,
+     "as_of": "2026-12-08",
+     "followers": 113665,
+     "growth_days": 21,
      "handle": "RichardBSpencer",
      "platform": "x",
      "unverified": false,
      "views_7d": null
     }
    ],
-   "audience": 113684.0,
+   "audience": 113665.0,
    "basis": [
     {
      "org": "SPLC",
@@ -324,7 +324,7 @@
     }
    ],
    "basket": "extremism",
-   "basket_share": 0.003242,
+   "basket_share": 0.003241,
    "charts": [],
    "cohort": "white_nationalist",
    "id": "richard_spencer",
@@ -333,7 +333,7 @@
    "news_7d": null,
    "tier": "core",
    "weight": 1.0,
-   "wiki_daily": 650.857143,
+   "wiki_daily": 586.285714,
    "wikipedia": [
     "Richard_B._Spencer"
    ]
@@ -361,7 +361,7 @@
    "news_7d": 0.0,
    "tier": "core",
    "weight": 1.0,
-   "wiki_daily": 337.142857,
+   "wiki_daily": 327.142857,
    "wikipedia": [
     "Jared_Taylor",
     "American_Renaissance_(magazine)"
@@ -371,13 +371,13 @@
    "accounts": [
     {
      "annual_growth": 0.0,
-     "as_of": "2026-12-07",
+     "as_of": "2026-12-08",
      "followers": 4055,
-     "growth_days": 20,
+     "growth_days": 21,
      "handle": "davidduke",
      "platform": "bitchute",
      "unverified": false,
-     "views_7d": 159.0
+     "views_7d": 172.666667
     }
    ],
    "audience": 4055.0,
@@ -397,7 +397,7 @@
    "news_7d": null,
    "tier": "core",
    "weight": 1.0,
-   "wiki_daily": 1722.428571,
+   "wiki_daily": 1830.857143,
    "wikipedia": [
     "David_Duke"
    ]
@@ -425,7 +425,7 @@
    "news_7d": 0.0,
    "tier": "core",
    "weight": 1.0,
-   "wiki_daily": 137.285714,
+   "wiki_daily": 134.142857,
    "wikipedia": [
     "Peter_Brimelow",
     "VDARE"
@@ -434,27 +434,27 @@
   {
    "accounts": [
     {
-     "annual_growth": 0.016672,
-     "as_of": "2026-12-07",
-     "followers": 431752,
-     "growth_days": 20,
+     "annual_growth": 0.015218,
+     "as_of": "2026-12-08",
+     "followers": 431736,
+     "growth_days": 21,
      "handle": "StefanMolyneux",
      "platform": "x",
      "unverified": false,
      "views_7d": null
     },
     {
-     "annual_growth": 0.000224,
-     "as_of": "2026-12-07",
+     "annual_growth": 0.000213,
+     "as_of": "2026-12-08",
      "followers": 81567,
-     "growth_days": 20,
+     "growth_days": 21,
      "handle": "freedomainradio",
      "platform": "bitchute",
      "unverified": false,
-     "views_7d": 10783.0
+     "views_7d": 10342.5
     }
    ],
-   "audience": 439389.309147,
+   "audience": 439373.587264,
    "basis": [
     {
      "org": "SPLC",
@@ -462,7 +462,7 @@
     }
    ],
    "basket": "extremism",
-   "basket_share": 0.01253,
+   "basket_share": 0.012529,
    "charts": [],
    "cohort": "white_nationalist",
    "id": "stefan_molyneux",
@@ -471,7 +471,7 @@
    "news_7d": 0.0,
    "tier": "core",
    "weight": 1.0,
-   "wiki_daily": 188.0,
+   "wiki_daily": 185.571429,
    "wikipedia": [
     "Stefan_Molyneux"
    ]
@@ -495,7 +495,7 @@
    "news_7d": 0.0,
    "tier": "core",
    "weight": 1.0,
-   "wiki_daily": 215.714286,
+   "wiki_daily": 221.857143,
    "wikipedia": [
     "Andrew_Anglin"
    ]
@@ -519,7 +519,7 @@
    "news_7d": null,
    "tier": "core",
    "weight": 1.0,
-   "wiki_daily": 48.142857,
+   "wiki_daily": 48.0,
    "wikipedia": [
     "Mike_Enoch"
    ]
@@ -527,14 +527,14 @@
   {
    "accounts": [
     {
-     "annual_growth": 0.005287,
-     "as_of": "2026-12-07",
+     "annual_growth": 0.005035,
+     "as_of": "2026-12-08",
      "followers": 20768,
-     "growth_days": 20,
+     "growth_days": 21,
      "handle": "emichaeljones",
      "platform": "bitchute",
      "unverified": false,
-     "views_7d": 8814.0
+     "views_7d": 9541.0
     }
    ],
    "audience": 20768.0,
@@ -554,7 +554,7 @@
    "news_7d": 0.0,
    "tier": "core",
    "weight": 1.0,
-   "wiki_daily": 120.571429,
+   "wiki_daily": 127.285714,
    "wikipedia": [
     "E._Michael_Jones"
    ]
@@ -578,7 +578,7 @@
    "news_7d": 16.0,
    "tier": "core",
    "weight": 1.0,
-   "wiki_daily": 246.428571,
+   "wiki_daily": 208.714286,
    "wikipedia": [
     "Stewart_Rhodes"
    ]
@@ -602,7 +602,7 @@
    "news_7d": 0.0,
    "tier": "core",
    "weight": 1.0,
-   "wiki_daily": 356.285714,
+   "wiki_daily": 352.0,
    "wikipedia": [
     "Enrique_Tarrio"
    ]
@@ -610,20 +610,20 @@
   {
    "accounts": [
     {
-     "annual_growth": 0.0,
-     "as_of": "2026-12-07",
-     "followers": 5800000,
-     "growth_days": 20,
+     "annual_growth": 0.030394,
+     "as_of": "2026-12-08",
+     "followers": 5810000,
+     "growth_days": 21,
      "handle": "TuckerCarlson",
      "platform": "youtube",
      "unverified": false,
-     "views_7d": 8204008.0
+     "views_7d": 11612473.833333
     },
     {
-     "annual_growth": -0.071076,
-     "as_of": "2026-12-07",
-     "followers": 17906054,
-     "growth_days": 20,
+     "annual_growth": -0.067034,
+     "as_of": "2026-12-08",
+     "followers": 17906910,
+     "growth_days": 21,
      "handle": "TuckerCarlson",
      "platform": "x",
      "unverified": false,
@@ -640,7 +640,7 @@
      "views_7d": null
     }
    ],
-   "audience": 18821975.715926,
+   "audience": 18825873.83757,
    "basis": [
     {
      "org": "SPLC",
@@ -652,16 +652,16 @@
     }
    ],
    "basket": "extremism",
-   "basket_share": 0.268381,
+   "basket_share": 0.268426,
    "charts": [
     {
      "chart": "news",
-     "rank": 18,
+     "rank": 12,
      "show": "The Tucker Carlson Show"
     },
     {
      "chart": "top",
-     "rank": 82,
+     "rank": 44,
      "show": "The Tucker Carlson Show"
     }
    ],
@@ -672,7 +672,7 @@
    "news_7d": 27.0,
    "tier": "adjacent",
    "weight": 0.5,
-   "wiki_daily": 2495.142857,
+   "wiki_daily": 2660.285714,
    "wikipedia": [
     "Tucker_Carlson"
    ]
@@ -680,27 +680,27 @@
   {
    "accounts": [
     {
-     "annual_growth": 0.014547,
-     "as_of": "2026-12-07",
-     "followers": 4448628,
-     "growth_days": 20,
+     "annual_growth": 0.013085,
+     "as_of": "2026-12-08",
+     "followers": 4448435,
+     "growth_days": 21,
      "handle": "RealAlexJones",
      "platform": "x",
      "unverified": false,
      "views_7d": null
     },
     {
-     "annual_growth": -0.000112,
-     "as_of": "2026-12-07",
-     "followers": 162437,
-     "growth_days": 20,
+     "annual_growth": -0.000214,
+     "as_of": "2026-12-08",
+     "followers": 162436,
+     "growth_days": 21,
      "handle": "banned-dot-video",
      "platform": "bitchute",
      "unverified": false,
-     "views_7d": 71407.0
+     "views_7d": 78968.166667
     }
    ],
-   "audience": 4451592.620777,
+   "audience": 4451399.712823,
    "basis": [
     {
      "org": "SPLC",
@@ -712,7 +712,7 @@
     }
    ],
    "basket": "extremism",
-   "basket_share": 0.063475,
+   "basket_share": 0.06347,
    "charts": [],
    "cohort": "conspiracy",
    "id": "alex_jones",
@@ -721,7 +721,7 @@
    "news_7d": 3.0,
    "tier": "adjacent",
    "weight": 0.5,
-   "wiki_daily": 2370.0,
+   "wiki_daily": 2466.714286,
    "wikipedia": [
     "Alex_Jones",
     "Infowars"
@@ -730,27 +730,27 @@
   {
    "accounts": [
     {
-     "annual_growth": -0.060088,
-     "as_of": "2026-12-07",
+     "annual_growth": -0.057311,
+     "as_of": "2026-12-08",
      "followers": 5880,
-     "growth_days": 20,
+     "growth_days": 21,
      "handle": "JackPosobiec",
      "platform": "youtube",
      "unverified": false,
-     "views_7d": 2.0
+     "views_7d": 1.166667
     },
     {
-     "annual_growth": -0.128821,
-     "as_of": "2026-12-07",
-     "followers": 3246308,
-     "growth_days": 20,
+     "annual_growth": -0.123311,
+     "as_of": "2026-12-08",
+     "followers": 3246259,
+     "growth_days": 21,
      "handle": "JackPosobiec",
      "platform": "x",
      "unverified": false,
      "views_7d": null
     }
    ],
-   "audience": 3246313.325184,
+   "audience": 3246264.325264,
    "basis": [
     {
      "org": "SPLC",
@@ -758,7 +758,7 @@
     }
    ],
    "basket": "extremism",
-   "basket_share": 0.046289,
+   "basket_share": 0.046286,
    "charts": [],
    "cohort": "conspiracy",
    "id": "jack_posobiec",
@@ -767,7 +767,7 @@
    "news_7d": 0.0,
    "tier": "adjacent",
    "weight": 0.5,
-   "wiki_daily": 281.571429,
+   "wiki_daily": 278.571429,
    "wikipedia": [
     "Jack_Posobiec"
    ]
@@ -775,27 +775,27 @@
   {
    "accounts": [
     {
-     "annual_growth": -0.062183,
-     "as_of": "2026-12-07",
-     "followers": 1448049,
-     "growth_days": 20,
+     "annual_growth": -0.059955,
+     "as_of": "2026-12-08",
+     "followers": 1447992,
+     "growth_days": 21,
      "handle": "Cernovich",
      "platform": "x",
      "unverified": false,
      "views_7d": null
     },
     {
-     "annual_growth": -0.211797,
-     "as_of": "2026-12-07",
+     "annual_growth": -0.202813,
+     "as_of": "2026-12-08",
      "followers": 2514,
-     "growth_days": 20,
+     "growth_days": 21,
      "handle": "Cernovich",
      "platform": "telegram",
      "unverified": false,
      "views_7d": 0
     }
    ],
-   "audience": 1448051.182313,
+   "audience": 1447994.182399,
    "basis": [
     {
      "org": "SPLC",
@@ -803,7 +803,7 @@
     }
    ],
    "basket": "extremism",
-   "basket_share": 0.020648,
+   "basket_share": 0.020646,
    "charts": [],
    "cohort": "conspiracy",
    "id": "mike_cernovich",
@@ -812,7 +812,7 @@
    "news_7d": 0.0,
    "tier": "adjacent",
    "weight": 0.5,
-   "wiki_daily": 110.857143,
+   "wiki_daily": 109.571429,
    "wikipedia": [
     "Mike_Cernovich"
    ]
@@ -820,10 +820,10 @@
   {
    "accounts": [
     {
-     "annual_growth": -0.126385,
-     "as_of": "2026-12-07",
-     "followers": 10606984,
-     "growth_days": 20,
+     "annual_growth": -0.122556,
+     "as_of": "2026-12-08",
+     "followers": 10605726,
+     "growth_days": 21,
      "handle": "Cobratate",
      "platform": "x",
      "unverified": false,
@@ -840,17 +840,17 @@
      "views_7d": null
     },
     {
-     "annual_growth": -0.227785,
-     "as_of": "2026-12-07",
-     "followers": 288123,
-     "growth_days": 20,
+     "annual_growth": -0.22909,
+     "as_of": "2026-12-08",
+     "followers": 287891,
+     "growth_days": 21,
      "handle": "TateSpeech",
      "platform": "telegram",
      "unverified": false,
-     "views_7d": 272000
+     "views_7d": 267280
     }
    ],
-   "audience": 10610896.495555,
+   "audience": 10609632.661641,
    "basis": [
     {
      "org": "SPLC",
@@ -858,7 +858,7 @@
     }
    ],
    "basket": "extremism",
-   "basket_share": 0.1513,
+   "basket_share": 0.151276,
    "charts": [],
    "cohort": "male_supremacy",
    "id": "andrew_tate",
@@ -867,7 +867,7 @@
    "news_7d": 7.0,
    "tier": "adjacent",
    "weight": 0.5,
-   "wiki_daily": 9922.285714,
+   "wiki_daily": 9964.428571,
    "wikipedia": [
     "Andrew_Tate"
    ]
@@ -875,27 +875,27 @@
   {
    "accounts": [
     {
-     "annual_growth": -0.067228,
-     "as_of": "2026-12-07",
-     "followers": 2273143,
-     "growth_days": 20,
+     "annual_growth": -0.064304,
+     "as_of": "2026-12-08",
+     "followers": 2273119,
+     "growth_days": 21,
      "handle": "GenFlynn",
      "platform": "x",
      "unverified": false,
      "views_7d": null
     },
     {
-     "annual_growth": -0.184193,
-     "as_of": "2026-12-07",
-     "followers": 142903,
-     "growth_days": 20,
+     "annual_growth": -0.181042,
+     "as_of": "2026-12-08",
+     "followers": 142855,
+     "growth_days": 21,
      "handle": "RealGenFlynn",
      "platform": "telegram",
      "unverified": false,
-     "views_7d": 239420
+     "views_7d": 304480
     }
    ],
-   "audience": 2277630.427848,
+   "audience": 2277603.463991,
    "basis": [
     {
      "org": "SPLC",
@@ -903,7 +903,7 @@
     }
    ],
    "basket": "extremism",
-   "basket_share": 0.032477,
+   "basket_share": 0.032475,
    "charts": [],
    "cohort": "conspiracy",
    "id": "michael_flynn",
@@ -912,7 +912,7 @@
    "news_7d": 0.0,
    "tier": "adjacent",
    "weight": 0.5,
-   "wiki_daily": 564.857143,
+   "wiki_daily": 577.714286,
    "wikipedia": [
     "Michael_Flynn"
    ]
@@ -930,17 +930,17 @@
      "views_7d": null
     },
     {
-     "annual_growth": -0.200485,
-     "as_of": "2026-12-07",
-     "followers": 49693,
-     "growth_days": 20,
+     "annual_growth": -0.199518,
+     "as_of": "2026-12-08",
+     "followers": 49666,
+     "growth_days": 21,
      "handle": "bannonwarroom",
      "platform": "telegram",
      "unverified": false,
-     "views_7d": 364718
+     "views_7d": 306084
     }
    ],
-   "audience": 49693.0,
+   "audience": 49666.0,
    "basis": [
     {
      "org": "ADL (as reported by The Forward)",
@@ -948,11 +948,11 @@
     }
    ],
    "basket": "extremism",
-   "basket_share": 0.000709,
+   "basket_share": 0.000708,
    "charts": [
     {
      "chart": "news",
-     "rank": 74,
+     "rank": 63,
      "show": "Bannon's War Room"
     }
    ],
@@ -963,7 +963,7 @@
    "news_7d": 17.0,
    "tier": "adjacent",
    "weight": 0.5,
-   "wiki_daily": 1160.142857,
+   "wiki_daily": 1171.285714,
    "wikipedia": [
     "Steve_Bannon"
    ]
@@ -971,27 +971,27 @@
   {
    "accounts": [
     {
-     "annual_growth": 0.070469,
-     "as_of": "2026-12-07",
+     "annual_growth": 0.067004,
+     "as_of": "2026-12-08",
      "followers": 53700,
-     "growth_days": 20,
+     "growth_days": 21,
      "handle": "MartyrMade",
      "platform": "youtube",
      "unverified": false,
-     "views_7d": 7620.0
+     "views_7d": 8046.5
     },
     {
-     "annual_growth": -0.042793,
-     "as_of": "2026-12-07",
-     "followers": 360101,
-     "growth_days": 20,
+     "annual_growth": -0.042046,
+     "as_of": "2026-12-08",
+     "followers": 360074,
+     "growth_days": 21,
      "handle": "martyrmade",
      "platform": "x",
      "unverified": false,
      "views_7d": null
     }
    ],
-   "audience": 364082.985322,
+   "audience": 364056.280644,
    "basis": [
     {
      "org": "ADL",
@@ -1008,7 +1008,7 @@
    "news_7d": 0.0,
    "tier": "adjacent",
    "weight": 0.5,
-   "wiki_daily": 140.428571,
+   "wiki_daily": 131.142857,
    "wikipedia": [
     "Darryl_Cooper"
    ]
@@ -1016,27 +1016,27 @@
   {
    "accounts": [
     {
-     "annual_growth": 0.094067,
-     "as_of": "2026-12-07",
+     "annual_growth": 0.089393,
+     "as_of": "2026-12-08",
      "followers": 814000,
-     "growth_days": 20,
+     "growth_days": 21,
      "handle": "IanCarrollShow",
      "platform": "youtube",
      "unverified": false,
-     "views_7d": 878810.0
+     "views_7d": 873506.666667
     },
     {
-     "annual_growth": -0.027354,
-     "as_of": "2026-12-07",
-     "followers": 1397850,
-     "growth_days": 20,
+     "annual_growth": -0.027606,
+     "as_of": "2026-12-08",
+     "followers": 1397723,
+     "growth_days": 21,
      "handle": "IanCarrollShow",
      "platform": "x",
      "unverified": false,
      "views_7d": null
     }
    ],
-   "audience": 1617584.811532,
+   "audience": 1617475.064639,
    "basis": [
     {
      "org": "ADL",
@@ -1044,7 +1044,7 @@
     }
    ],
    "basket": "extremism",
-   "basket_share": 0.023065,
+   "basket_share": 0.023063,
    "charts": [],
    "cohort": "antisemitic_conspiracy",
    "id": "ian_carroll",
@@ -1075,7 +1075,7 @@
    "news_7d": null,
    "tier": "core",
    "weight": 1.0,
-   "wiki_daily": 1842.857143,
+   "wiki_daily": 1828.571429,
    "wikipedia": [
     "Groypers"
    ]
@@ -1103,7 +1103,7 @@
    "news_7d": null,
    "tier": "core",
    "weight": 1.0,
-   "wiki_daily": 716.142857,
+   "wiki_daily": 711.571429,
    "wikipedia": [
     "Proud_Boys"
    ]
@@ -1131,7 +1131,7 @@
    "news_7d": null,
    "tier": "core",
    "weight": 1.0,
-   "wiki_daily": 654.285714,
+   "wiki_daily": 696.714286,
    "wikipedia": [
     "Patriot_Front"
    ]
@@ -1159,7 +1159,7 @@
    "news_7d": null,
    "tier": "core",
    "weight": 1.0,
-   "wiki_daily": 305.714286,
+   "wiki_daily": 306.428571,
    "wikipedia": [
     "Oath_Keepers"
    ]
@@ -1183,7 +1183,7 @@
    "news_7d": null,
    "tier": "core",
    "weight": 1.0,
-   "wiki_daily": 676.857143,
+   "wiki_daily": 805.142857,
    "wikipedia": [
     "Three_Percenters"
    ]
@@ -1211,7 +1211,7 @@
    "news_7d": null,
    "tier": "core",
    "weight": 1.0,
-   "wiki_daily": 187.857143,
+   "wiki_daily": 197.285714,
    "wikipedia": [
     "Goyim_Defense_League"
    ]
@@ -1259,7 +1259,7 @@
    "news_7d": null,
    "tier": "core",
    "weight": 1.0,
-   "wiki_daily": 1495.571429,
+   "wiki_daily": 1414.857143,
    "wikipedia": [
     "Great_Replacement_conspiracy_theory",
     "White_genocide_conspiracy_theory"
@@ -1288,7 +1288,7 @@
    "news_7d": null,
    "tier": "core",
    "weight": 1.0,
-   "wiki_daily": 882.571429,
+   "wiki_daily": 869.571429,
    "wikipedia": [
     "White_nationalism",
     "Alt-right"
@@ -1298,33 +1298,33 @@
    "accounts": [
     {
      "annual_growth": 0.0,
-     "as_of": "2026-12-07",
+     "as_of": "2026-12-08",
      "followers": 15600000,
-     "growth_days": 20,
+     "growth_days": 21,
      "handle": "FoxNews",
      "platform": "youtube",
      "unverified": false,
-     "views_7d": 68771802.0
+     "views_7d": 81194746.5
     },
     {
-     "annual_growth": -0.02269,
-     "as_of": "2026-12-07",
-     "followers": 29428159,
-     "growth_days": 20,
+     "annual_growth": -0.0211,
+     "as_of": "2026-12-08",
+     "followers": 29429061,
+     "growth_days": 21,
      "handle": "FoxNews",
      "platform": "x",
      "unverified": false,
      "views_7d": null
     }
    ],
-   "audience": 33307304.63621,
+   "audience": 33308101.587177,
    "basis": [],
    "basket": "reference",
-   "basket_share": 0.133382,
+   "basket_share": 0.133369,
    "charts": [
     {
      "chart": "news",
-     "rank": 39,
+     "rank": 44,
      "show": "Fox News Hourly Update"
     }
    ],
@@ -1335,7 +1335,7 @@
    "news_7d": null,
    "tier": "reference",
    "weight": 1.0,
-   "wiki_daily": 1228.714286,
+   "wiki_daily": 1298.142857,
    "wikipedia": [
     "Fox_News"
    ]
@@ -1343,34 +1343,34 @@
   {
    "accounts": [
     {
-     "annual_growth": 0.0,
-     "as_of": "2026-12-07",
-     "followers": 20100000,
-     "growth_days": 20,
+     "annual_growth": 0.090088,
+     "as_of": "2026-12-08",
+     "followers": 20200000,
+     "growth_days": 21,
      "handle": "CNN",
      "platform": "youtube",
      "unverified": false,
-     "views_7d": 72008329.0
+     "views_7d": 74614031.333333
     },
     {
-     "annual_growth": -0.027731,
-     "as_of": "2026-12-07",
-     "followers": 61634425,
-     "growth_days": 20,
+     "annual_growth": -0.026681,
+     "as_of": "2026-12-08",
+     "followers": 61633503,
+     "growth_days": 21,
      "handle": "CNN",
      "platform": "x",
      "unverified": false,
      "views_7d": null
     }
    ],
-   "audience": 64829101.066424,
+   "audience": 64859299.19488,
    "basis": [],
    "basket": "reference",
-   "basket_share": 0.259614,
+   "basket_share": 0.259702,
    "charts": [
     {
      "chart": "news",
-     "rank": 40,
+     "rank": 96,
      "show": "Fareed Zakaria GPS"
     }
    ],
@@ -1381,7 +1381,7 @@
    "news_7d": null,
    "tier": "reference",
    "weight": 1.0,
-   "wiki_daily": 1303.428571,
+   "wiki_daily": 1297.571429,
    "wikipedia": [
     "CNN"
    ]
@@ -1390,28 +1390,33 @@
    "accounts": [
     {
      "annual_growth": 0.0,
-     "as_of": "2026-12-07",
+     "as_of": "2026-12-08",
      "followers": 10100000,
-     "growth_days": 20,
+     "growth_days": 21,
      "handle": "MSNOW",
      "platform": "youtube",
      "unverified": false,
-     "views_7d": 89099736.0
+     "views_7d": 107261977.666667
     }
    ],
    "audience": 10100000.0,
    "basis": [],
    "basket": "reference",
-   "basket_share": 0.040446,
+   "basket_share": 0.040441,
    "charts": [
     {
      "chart": "news",
-     "rank": 24,
-     "show": "Morning Joe"
+     "rank": 18,
+     "show": "The Rachel Maddow Show"
     },
     {
      "chart": "news",
-     "rank": 135,
+     "rank": 37,
+     "show": "Morning Joe"
+    },
+    {
+     "chart": "top",
+     "rank": 61,
      "show": "The Rachel Maddow Show"
     }
    ],
@@ -1422,7 +1427,7 @@
    "news_7d": null,
    "tier": "reference",
    "weight": 1.0,
-   "wiki_daily": 839.142857,
+   "wiki_daily": 834.142857,
    "wikipedia": [
     "MS_NOW"
    ]
@@ -1430,34 +1435,34 @@
   {
    "accounts": [
     {
-     "annual_growth": 0.095794,
-     "as_of": "2026-12-07",
+     "annual_growth": 0.091031,
+     "as_of": "2026-12-08",
      "followers": 20000000,
-     "growth_days": 20,
+     "growth_days": 21,
      "handle": "ABCNews",
      "platform": "youtube",
      "unverified": false,
-     "views_7d": 56568513.0
+     "views_7d": 64001285.833333
     },
     {
-     "annual_growth": -0.018687,
-     "as_of": "2026-12-07",
-     "followers": 18579686,
-     "growth_days": 20,
+     "annual_growth": -0.017653,
+     "as_of": "2026-12-08",
+     "followers": 18579852,
+     "growth_days": 21,
      "handle": "ABC",
      "platform": "x",
      "unverified": false,
      "views_7d": null
     }
    ],
-   "audience": 27298438.267758,
+   "audience": 27298551.249872,
    "basis": [],
    "basket": "reference",
-   "basket_share": 0.109319,
+   "basket_share": 0.109306,
    "charts": [
     {
      "chart": "news",
-     "rank": 30,
+     "rank": 34,
      "show": "Start Here"
     }
    ],
@@ -1468,7 +1473,7 @@
    "news_7d": null,
    "tier": "reference",
    "weight": 1.0,
-   "wiki_daily": 339.428571,
+   "wiki_daily": 344.142857,
    "wikipedia": [
     "ABC_News_(United_States)"
    ]
@@ -1477,29 +1482,29 @@
    "accounts": [
     {
      "annual_growth": 0.0,
-     "as_of": "2026-12-07",
+     "as_of": "2026-12-08",
      "followers": 12200000,
-     "growth_days": 20,
+     "growth_days": 21,
      "handle": "NBCNews",
      "platform": "youtube",
      "unverified": false,
-     "views_7d": 38679253.0
+     "views_7d": 40221066.666667
     },
     {
-     "annual_growth": -0.016107,
-     "as_of": "2026-12-07",
-     "followers": 9274725,
-     "growth_days": 20,
+     "annual_growth": -0.015215,
+     "as_of": "2026-12-08",
+     "followers": 9274796,
+     "growth_days": 21,
      "handle": "NBCNews",
      "platform": "x",
      "unverified": false,
      "views_7d": null
     }
    ],
-   "audience": 15325159.830345,
+   "audience": 15325202.799363,
    "basis": [],
    "basket": "reference",
-   "basket_share": 0.061371,
+   "basket_share": 0.061363,
    "charts": [],
    "cohort": "reference",
    "id": "ref_nbc_news",
@@ -1508,7 +1513,7 @@
    "news_7d": null,
    "tier": "reference",
    "weight": 1.0,
-   "wiki_daily": 340.714286,
+   "wiki_daily": 340.571429,
    "wikipedia": [
     "NBC_News"
    ]
@@ -1516,30 +1521,30 @@
   {
    "accounts": [
     {
-     "annual_growth": 0.025908,
-     "as_of": "2026-12-07",
+     "annual_growth": 0.024659,
+     "as_of": "2026-12-08",
      "followers": 7140000,
-     "growth_days": 20,
+     "growth_days": 21,
      "handle": "CBSNews",
      "platform": "youtube",
      "unverified": false,
-     "views_7d": 15703221.0
+     "views_7d": 18858793.333333
     },
     {
-     "annual_growth": -0.00905,
-     "as_of": "2026-12-07",
-     "followers": 9858226,
-     "growth_days": 20,
+     "annual_growth": -0.007769,
+     "as_of": "2026-12-08",
+     "followers": 9858713,
+     "growth_days": 21,
      "handle": "CBSNews",
      "platform": "x",
      "unverified": false,
      "views_7d": null
     }
    ],
-   "audience": 12172272.584324,
+   "audience": 12172667.005072,
    "basis": [],
    "basket": "reference",
-   "basket_share": 0.048745,
+   "basket_share": 0.04874,
    "charts": [],
    "cohort": "reference",
    "id": "ref_cbs_news",
@@ -1548,7 +1553,7 @@
    "news_7d": null,
    "tier": "reference",
    "weight": 1.0,
-   "wiki_daily": 313.714286,
+   "wiki_daily": 317.0,
    "wikipedia": [
     "CBS_News"
    ]
@@ -1556,30 +1561,30 @@
   {
    "accounts": [
     {
-     "annual_growth": 0.390811,
-     "as_of": "2026-12-07",
+     "annual_growth": 0.369133,
+     "as_of": "2026-12-08",
      "followers": 949000,
-     "growth_days": 20,
+     "growth_days": 21,
      "handle": "NPR",
      "platform": "youtube",
      "unverified": false,
-     "views_7d": 1874547.0
+     "views_7d": 1404382.0
     },
     {
-     "annual_growth": -0.019886,
-     "as_of": "2026-12-07",
-     "followers": 7695186,
-     "growth_days": 20,
+     "annual_growth": -0.019508,
+     "as_of": "2026-12-08",
+     "followers": 7694933,
+     "growth_days": 21,
      "handle": "NPR",
      "platform": "x",
      "unverified": false,
      "views_7d": null
     }
    ],
-   "audience": 7753482.351473,
+   "audience": 7753231.253773,
    "basis": [],
    "basket": "reference",
-   "basket_share": 0.031049,
+   "basket_share": 0.031045,
    "charts": [
     {
      "chart": "news",
@@ -1599,7 +1604,7 @@
    "news_7d": null,
    "tier": "reference",
    "weight": 1.0,
-   "wiki_daily": 835.857143,
+   "wiki_daily": 799.571429,
    "wikipedia": [
     "NPR"
    ]
@@ -1607,30 +1612,30 @@
   {
    "accounts": [
     {
-     "annual_growth": 0.107439,
-     "as_of": "2026-12-07",
+     "annual_growth": 0.102071,
+     "as_of": "2026-12-08",
      "followers": 5380000,
-     "growth_days": 20,
+     "growth_days": 21,
      "handle": "nytimes",
      "platform": "youtube",
      "unverified": false,
-     "views_7d": 5733479.0
+     "views_7d": 7200674.833333
     },
     {
-     "annual_growth": -0.020543,
-     "as_of": "2026-12-07",
-     "followers": 53798865,
-     "growth_days": 20,
+     "annual_growth": -0.019609,
+     "as_of": "2026-12-08",
+     "followers": 53798758,
+     "growth_days": 21,
      "handle": "nytimes",
      "platform": "x",
      "unverified": false,
      "views_7d": null
     }
    ],
-   "audience": 54067201.474537,
+   "audience": 54067095.005581,
    "basis": [],
    "basket": "reference",
-   "basket_share": 0.216517,
+   "basket_share": 0.216489,
    "charts": [
     {
      "chart": "news",
@@ -1650,7 +1655,7 @@
    "news_7d": null,
    "tier": "reference",
    "weight": 1.0,
-   "wiki_daily": 4045.857143,
+   "wiki_daily": 4310.0,
    "wikipedia": [
     "The_New_York_Times"
    ]
@@ -1658,50 +1663,50 @@
   {
    "accounts": [
     {
-     "annual_growth": -0.025899,
-     "as_of": "2026-12-07",
+     "annual_growth": -0.024681,
+     "as_of": "2026-12-08",
      "followers": 6950000,
-     "growth_days": 20,
+     "growth_days": 21,
      "handle": "BenShapiro",
      "platform": "youtube",
      "unverified": false,
-     "views_7d": 5498720.0
+     "views_7d": 6935685.166667
     },
     {
-     "annual_growth": -0.043572,
-     "as_of": "2026-12-07",
-     "followers": 8831529,
-     "growth_days": 20,
+     "annual_growth": -0.042162,
+     "as_of": "2026-12-08",
+     "followers": 8831200,
+     "growth_days": 21,
      "handle": "benshapiro",
      "platform": "x",
      "unverified": false,
      "views_7d": null
     }
    ],
-   "audience": 11238256.291696,
+   "audience": 11237997.750489,
    "basis": [],
    "basket": "reference",
-   "basket_share": 0.045005,
+   "basket_share": 0.044998,
    "charts": [
     {
      "chart": "news",
-     "rank": 7,
-     "show": "Morning Wire"
+     "rank": 8,
+     "show": "The Ben Shapiro Show"
     },
     {
      "chart": "news",
-     "rank": 13,
-     "show": "The Ben Shapiro Show"
+     "rank": 9,
+     "show": "Morning Wire"
     },
     {
      "chart": "top",
      "rank": 34,
-     "show": "Morning Wire"
+     "show": "The Ben Shapiro Show"
     },
     {
      "chart": "top",
-     "rank": 56,
-     "show": "The Ben Shapiro Show"
+     "rank": 38,
+     "show": "Morning Wire"
     }
    ],
    "cohort": "reference",
@@ -1711,7 +1716,7 @@
    "news_7d": null,
    "tier": "reference",
    "weight": 1.0,
-   "wiki_daily": 2567.285714,
+   "wiki_daily": 2515.571429,
    "wikipedia": [
     "Ben_Shapiro"
    ]
@@ -1719,39 +1724,39 @@
   {
    "accounts": [
     {
-     "annual_growth": 0.044464,
-     "as_of": "2026-12-07",
+     "annual_growth": 0.042303,
+     "as_of": "2026-12-08",
      "followers": 4200000,
-     "growth_days": 20,
+     "growth_days": 21,
      "handle": "MegynKelly",
      "platform": "youtube",
      "unverified": false,
-     "views_7d": 15813597.0
+     "views_7d": 17964496.666667
     },
     {
-     "annual_growth": -0.033684,
-     "as_of": "2026-12-07",
-     "followers": 3603560,
-     "growth_days": 20,
+     "annual_growth": -0.032619,
+     "as_of": "2026-12-08",
+     "followers": 3603450,
+     "growth_days": 21,
      "handle": "megynkelly",
      "platform": "x",
      "unverified": false,
      "views_7d": null
     }
    ],
-   "audience": 5534044.151757,
+   "audience": 5533972.524552,
    "basis": [],
    "basket": "reference",
-   "basket_share": 0.022162,
+   "basket_share": 0.022159,
    "charts": [
     {
      "chart": "news",
-     "rank": 6,
+     "rank": 4,
      "show": "The Megyn Kelly Show"
     },
     {
      "chart": "top",
-     "rank": 27,
+     "rank": 14,
      "show": "The Megyn Kelly Show"
     }
    ],
@@ -1762,7 +1767,7 @@
    "news_7d": null,
    "tier": "reference",
    "weight": 1.0,
-   "wiki_daily": 2506.428571,
+   "wiki_daily": 2537.428571,
    "wikipedia": [
     "Megyn_Kelly"
    ]
@@ -1771,38 +1776,38 @@
    "accounts": [
     {
      "annual_growth": 0.0,
-     "as_of": "2026-12-07",
+     "as_of": "2026-12-08",
      "followers": 6510000,
-     "growth_days": 20,
+     "growth_days": 21,
      "handle": "MeidasTouch",
      "platform": "youtube",
      "unverified": false,
-     "views_7d": 52362335.0
+     "views_7d": 55870430.0
     },
     {
-     "annual_growth": 0.005574,
-     "as_of": "2026-12-07",
-     "followers": 1356263,
-     "growth_days": 20,
+     "annual_growth": 0.006352,
+     "as_of": "2026-12-08",
+     "followers": 1356344,
+     "growth_days": 21,
      "handle": "MeidasTouch",
      "platform": "x",
      "unverified": false,
      "views_7d": null
     }
    ],
-   "audience": 6649778.141049,
+   "audience": 6649794.661968,
    "basis": [],
    "basket": "reference",
-   "basket_share": 0.02663,
+   "basket_share": 0.026626,
    "charts": [
     {
      "chart": "news",
-     "rank": 5,
+     "rank": 7,
      "show": "The MeidasTouch Podcast"
     },
     {
      "chart": "top",
-     "rank": 21,
+     "rank": 28,
      "show": "The MeidasTouch Podcast"
     }
    ],
@@ -1813,7 +1818,7 @@
    "news_7d": null,
    "tier": "reference",
    "weight": 1.0,
-   "wiki_daily": 432.285714,
+   "wiki_daily": 376.285714,
    "wikipedia": [
     "MeidasTouch"
    ]
@@ -1822,29 +1827,29 @@
    "accounts": [
     {
      "annual_growth": 0.0,
-     "as_of": "2026-12-07",
+     "as_of": "2026-12-08",
      "followers": 1330000,
-     "growth_days": 20,
+     "growth_days": 21,
      "handle": "PodSaveAmerica",
      "platform": "youtube",
      "unverified": false,
-     "views_7d": 2083701.0
+     "views_7d": 2097681.833333
     },
     {
-     "annual_growth": 0.014403,
-     "as_of": "2026-12-07",
-     "followers": 548972,
-     "growth_days": 20,
+     "annual_growth": 0.015351,
+     "as_of": "2026-12-08",
+     "followers": 549023,
+     "growth_days": 21,
      "handle": "PodSaveAmerica",
      "platform": "x",
      "unverified": false,
      "views_7d": null
     }
    ],
-   "audience": 1438843.374653,
+   "audience": 1438862.833813,
    "basis": [],
    "basket": "reference",
-   "basket_share": 0.005762,
+   "basket_share": 0.005761,
    "charts": [
     {
      "chart": "news",
@@ -1853,7 +1858,7 @@
     },
     {
      "chart": "top",
-     "rank": 9,
+     "rank": 8,
      "show": "Pod Save America"
     }
    ],
@@ -1864,7 +1869,7 @@
    "news_7d": null,
    "tier": "reference",
    "weight": 1.0,
-   "wiki_daily": 138.428571,
+   "wiki_daily": 141.285714,
    "wikipedia": [
     "Pod_Save_America"
    ]
@@ -1872,13 +1877,13 @@
  ],
  "headline": {
   "band": {
-   "high": 30.46,
-   "low": 20.63
+   "high": 31.06,
+   "low": 21.25
   },
   "change": {
-   "d1": 0.07,
+   "d1": 0.52,
    "d28": null,
-   "d7": -0.26
+   "d7": null
   },
   "confidence": 0.9172,
   "grade": "A",
@@ -1891,7 +1896,7 @@
    "heat",
    "depth"
   ],
-  "score": 24.73,
+  "score": 25.28,
   "weight_coverage": 1.0
  },
  "heat_series": {
@@ -3818,12 +3823,6 @@
    }
   ],
   "wikipedia": [
-   {
-    "baseline": 67372.0,
-    "date": "2025-12-06",
-    "ratio": 0.907726,
-    "value": 61155.285714
-   },
    {
     "baseline": 67270.0,
     "date": "2025-12-07",
@@ -6013,11 +6012,17 @@
     "date": "2026-12-06",
     "ratio": 0.853434,
     "value": 32262.785714
+   },
+   {
+    "baseline": 37803.0,
+    "date": "2026-12-07",
+    "ratio": 0.86455,
+    "value": 32682.571429
    }
   ]
  },
  "meta": {
-  "as_of": "2026-12-07",
+  "as_of": "2026-12-08",
   "counts": {
    "accounts": 62,
    "adjacent": 9,
@@ -6026,10 +6031,10 @@
    "people": 25,
    "reference": 12
   },
-  "days_scored": 20,
+  "days_scored": 21,
   "first_scored": "2026-11-17",
-  "input_digest": "e910d5c7f92fe9f7e9d59428914d149d7639a02be94c603a7cb9fd336de846db",
-  "last_run": "2026-12-07",
+  "input_digest": "e8af628275ef2974599b79565f645a1e5be2c407a12ecac3f32e8843e1dfcb4f",
+  "last_run": "2026-12-08",
   "model_version": "2.3.1",
   "registry_version": "2026.11.17.4",
   "rules": {
@@ -6348,8 +6353,8 @@
    "detail": {
     "accounts_observed": 55,
     "accounts_registered": 62,
-    "extremism_audience": 35065771.737924,
-    "reference_audience": 249713882.170226
+    "extremism_audience": 35067134.912659,
+    "reference_audience": 249744775.866543
    },
    "explain": "Followers of the extremism basket as a share of its own plus the mainstream reference basket's.",
    "group": "scale",
@@ -6434,18 +6439,22 @@
     {
      "date": "2026-12-07",
      "score": 12.31
+    },
+    {
+     "date": "2026-12-08",
+     "score": 12.31
     }
    ],
    "id": "reach",
    "label": "Reach",
-   "raw": 0.123133,
+   "raw": 0.123124,
    "reason": null,
    "score": 12.31,
    "weight": 0.2
   },
   {
    "available": true,
-   "contribution": 0.36,
+   "contribution": 0.42,
    "coverage": 0.8333,
    "detail": {
     "accounts_observed": 30,
@@ -6454,8 +6463,8 @@
      "extremism": 0.75,
      "reference": 1.0
     },
-    "extremism_views": 7681796.35,
-    "reference_views": 424197233.0
+    "extremism_views": 10334553.016667,
+    "reference_views": 477625251.833333
    },
    "explain": "Views on the last seven days of posts and uploads, against the same for the reference basket.",
    "group": "scale",
@@ -6536,24 +6545,28 @@
     {
      "date": "2026-12-07",
      "score": 1.78
+    },
+    {
+     "date": "2026-12-08",
+     "score": 2.12
     }
    ],
    "id": "engagement",
    "label": "Engagement",
-   "raw": 0.017787,
+   "raw": 0.021179,
    "reason": null,
-   "score": 1.78,
+   "score": 2.12,
    "weight": 0.2
   },
   {
    "available": true,
-   "contribution": 0.42,
+   "contribution": 0.62,
    "coverage": 1.0,
    "detail": {
     "charts": {
      "news": {
-      "date": "2026-12-07",
-      "share": 0.077506,
+      "date": "2026-12-08",
+      "share": 0.098655,
       "shows": [
        {
         "entity": "ref_nyt",
@@ -6574,83 +6587,83 @@
         "show": "Pod Save America"
        },
        {
-        "entity": "ref_meidastouch",
-        "points": 0.6965,
-        "rank": 5,
-        "show": "The MeidasTouch Podcast"
-       },
-       {
         "entity": "ref_megyn_kelly",
-        "points": 0.6621,
-        "rank": 6,
+        "points": 0.7386,
+        "rank": 4,
         "show": "The Megyn Kelly Show"
        },
        {
-        "entity": "ref_ben_shapiro",
+        "entity": "ref_meidastouch",
         "points": 0.6331,
         "rank": 7,
-        "show": "Morning Wire"
+        "show": "The MeidasTouch Podcast"
        },
        {
         "entity": "ref_ben_shapiro",
-        "points": 0.5163,
-        "rank": 13,
+        "points": 0.6079,
+        "rank": 8,
         "show": "The Ben Shapiro Show"
        },
        {
+        "entity": "ref_ben_shapiro",
+        "points": 0.5857,
+        "rank": 9,
+        "show": "Morning Wire"
+       },
+       {
         "entity": "tucker_carlson",
-        "points": 0.455,
-        "rank": 18,
+        "points": 0.5314,
+        "rank": 12,
         "show": "The Tucker Carlson Show"
        },
        {
         "entity": "ref_ms_now",
-        "points": 0.4007,
-        "rank": 24,
-        "show": "Morning Joe"
-       },
-       {
-        "entity": "ref_abc_news",
-        "points": 0.3587,
-        "rank": 30,
-        "show": "Start Here"
-       },
-       {
-        "entity": "ref_fox_news",
-        "points": 0.3092,
-        "rank": 39,
-        "show": "Fox News Hourly Update"
-       },
-       {
-        "entity": "ref_cnn",
-        "points": 0.3044,
-        "rank": 40,
-        "show": "Fareed Zakaria GPS"
+        "points": 0.455,
+        "rank": 18,
+        "show": "The Rachel Maddow Show"
        },
        {
         "entity": "candace_owens",
-        "points": 0.2344,
-        "rank": 58,
+        "points": 0.3651,
+        "rank": 29,
         "show": "Candace"
        },
        {
-        "entity": "steve_bannon",
-        "points": 0.1884,
-        "rank": 74,
-        "show": "Bannon's War Room"
+        "entity": "ref_abc_news",
+        "points": 0.3351,
+        "rank": 34,
+        "show": "Start Here"
        },
        {
         "entity": "ref_ms_now",
-        "points": 0.0751,
-        "rank": 135,
-        "show": "The Rachel Maddow Show"
+        "points": 0.3191,
+        "rank": 37,
+        "show": "Morning Joe"
+       },
+       {
+        "entity": "ref_fox_news",
+        "points": 0.2864,
+        "rank": 44,
+        "show": "Fox News Hourly Update"
+       },
+       {
+        "entity": "steve_bannon",
+        "points": 0.2188,
+        "rank": 63,
+        "show": "Bannon's War Room"
+       },
+       {
+        "entity": "ref_cnn",
+        "points": 0.1393,
+        "rank": 96,
+        "show": "Fareed Zakaria GPS"
        }
       ],
       "size": 200
      },
      "top": {
-      "date": "2026-12-07",
-      "share": 0.006845,
+      "date": "2026-12-08",
+      "share": 0.024566,
       "shows": [
        {
         "entity": "ref_nyt",
@@ -6666,39 +6679,45 @@
        },
        {
         "entity": "ref_pod_save_america",
-        "points": 0.5239,
-        "rank": 9,
+        "points": 0.5494,
+        "rank": 8,
         "show": "Pod Save America"
        },
        {
-        "entity": "ref_meidastouch",
-        "points": 0.3403,
-        "rank": 21,
-        "show": "The MeidasTouch Podcast"
+        "entity": "ref_megyn_kelly",
+        "points": 0.4282,
+        "rank": 14,
+        "show": "The Megyn Kelly Show"
        },
        {
-        "entity": "ref_megyn_kelly",
-        "points": 0.2859,
-        "rank": 27,
-        "show": "The Megyn Kelly Show"
+        "entity": "ref_meidastouch",
+        "points": 0.278,
+        "rank": 28,
+        "show": "The MeidasTouch Podcast"
        },
        {
         "entity": "ref_ben_shapiro",
         "points": 0.2359,
         "rank": 34,
-        "show": "Morning Wire"
-       },
-       {
-        "entity": "ref_ben_shapiro",
-        "points": 0.1278,
-        "rank": 56,
         "show": "The Ben Shapiro Show"
        },
        {
+        "entity": "ref_ben_shapiro",
+        "points": 0.2118,
+        "rank": 38,
+        "show": "Morning Wire"
+       },
+       {
         "entity": "tucker_carlson",
-        "points": 0.0452,
-        "rank": 82,
+        "points": 0.18,
+        "rank": 44,
         "show": "The Tucker Carlson Show"
+       },
+       {
+        "entity": "ref_ms_now",
+        "points": 0.1093,
+        "rank": 61,
+        "show": "The Rachel Maddow Show"
        }
       ],
       "size": 100
@@ -6788,24 +6807,28 @@
     {
      "date": "2026-12-07",
      "score": 4.22
+    },
+    {
+     "date": "2026-12-08",
+     "score": 6.16
     }
    ],
    "id": "mainstreaming",
    "label": "Mainstreaming",
-   "raw": 0.042176,
+   "raw": 0.06161,
    "reason": null,
-   "score": 4.22,
+   "score": 6.16,
    "weight": 0.1
   },
   {
    "available": true,
-   "contribution": 7.19,
+   "contribution": 7.22,
    "coverage": 1.0,
    "detail": {
     "accounts": 32,
-    "annual_change": -0.055631,
-    "mean_span_days": 20.0,
-    "reference_growth": -0.006102
+    "annual_change": -0.051301,
+    "mean_span_days": 21.0,
+    "reference_growth": -0.000308
    },
    "explain": "Follower growth of basket accounts, annualised and weighted by audience size.",
    "group": "dynamics",
@@ -6890,22 +6913,26 @@
     {
      "date": "2026-12-07",
      "score": 47.94
+    },
+    {
+     "date": "2026-12-08",
+     "score": 48.1
     }
    ],
    "id": "momentum",
    "label": "Momentum",
-   "raw": -0.057238,
+   "raw": -0.052664,
    "reason": null,
-   "score": 47.94,
+   "score": 48.1,
    "weight": 0.15
   },
   {
    "available": true,
-   "contribution": 2.35,
+   "contribution": 2.59,
    "coverage": 1.0,
    "detail": {
     "accounts": 32,
-    "growing": 9
+    "growing": 10
    },
    "explain": "The share of basket accounts whose audience grew over the comparison window.",
    "group": "dynamics",
@@ -6990,18 +7017,22 @@
     {
      "date": "2026-12-07",
      "score": 29.41
+    },
+    {
+     "date": "2026-12-08",
+     "score": 32.35
     }
    ],
    "id": "breadth",
    "label": "Breadth",
-   "raw": 0.28125,
+   "raw": 0.3125,
    "reason": null,
-   "score": 29.41,
+   "score": 32.35,
    "weight": 0.08
   },
   {
    "available": true,
-   "contribution": 5.48,
+   "contribution": 5.51,
    "coverage": 1.0,
    "detail": {
     "indicators": {
@@ -7015,12 +7046,12 @@
       "series": 15
      },
      "wikipedia": {
-      "baseline": 37803.5,
+      "baseline": 37803.0,
       "baseline_days": 365,
-      "current": 32262.785714,
-      "last_day": "2026-12-06",
-      "ratio": 0.853434,
-      "score": 44.308554,
+      "current": 32682.571429,
+      "last_day": "2026-12-07",
+      "ratio": 0.86455,
+      "score": 44.769723,
       "series": 38
      }
     }
@@ -7111,14 +7142,18 @@
     },
     {
      "date": "2026-12-07",
-     "score": 45.71
+     "score": 45.94
+    },
+    {
+     "date": "2026-12-08",
+     "score": 45.94
     }
    ],
    "id": "heat",
    "label": "Heat",
-   "raw": 0.887455,
+   "raw": 0.893215,
    "reason": null,
-   "score": 45.71,
+   "score": 45.94,
    "weight": 0.12
   },
   {
@@ -7127,10 +7162,10 @@
    "coverage": 0.8205,
    "detail": {
     "audience_by_platform": {
-     "bitchute": 209186.5,
-     "telegram": 516278.5,
-     "x": 32292040.5,
-     "youtube": 9396790.0
+     "bitchute": 209186.0,
+     "telegram": 516043.0,
+     "x": 32291817.0,
+     "youtube": 9401790.0
     }
    },
    "explain": "Where the basket's audience sits, from heavily moderated (0) to unmoderated (100).",
@@ -7220,11 +7255,15 @@
     {
      "date": "2026-12-07",
      "score": 43.05
+    },
+    {
+     "date": "2026-12-08",
+     "score": 43.05
     }
    ],
    "id": "depth",
    "label": "Depth",
-   "raw": 0.430517,
+   "raw": 0.430481,
    "reason": null,
    "score": 43.05,
    "weight": 0.15
@@ -7233,19 +7272,19 @@
  "platforms": [
   {
    "depth": 0.15,
-   "extremism_followers": 12733580.0,
+   "extremism_followers": 12743580.0,
    "observed": 17,
    "platform": "youtube",
-   "reference_followers": 110459000.0,
+   "reference_followers": 110559000.0,
    "registered": 17,
    "view_equiv": 1.0
   },
   {
    "depth": 0.5,
-   "extremism_followers": 53135599.0,
+   "extremism_followers": 53134936.0,
    "observed": 25,
    "platform": "x",
-   "reference_followers": 204609596.0,
+   "reference_followers": 204609633.0,
    "registered": 26,
    "view_equiv": 0.05
   },
@@ -7260,7 +7299,7 @@
   },
   {
    "depth": 0.9,
-   "extremism_followers": 290405.0,
+   "extremism_followers": 290404.0,
    "observed": 6,
    "platform": "bitchute",
    "reference_followers": 0.0,
@@ -7269,7 +7308,7 @@
   },
   {
    "depth": 1.0,
-   "extremism_followers": 757895.0,
+   "extremism_followers": 757506.0,
    "observed": 7,
    "platform": "telegram",
    "reference_followers": 0.0,
@@ -11315,82 +11354,82 @@
   {
    "group": "baseline",
    "scenario": "Published model",
-   "score": 24.73
+   "score": 25.28
   },
   {
    "group": "weights",
    "scenario": "Equal pillar weights",
-   "score": 26.35
+   "score": 27.15
   },
   {
    "group": "weights",
    "scenario": "Without reach",
-   "score": 27.83
+   "score": 28.52
   },
   {
    "group": "weights",
    "scenario": "Without engagement",
-   "score": 30.46
+   "score": 31.06
   },
   {
    "group": "weights",
    "scenario": "Without mainstreaming",
-   "score": 27.01
+   "score": 27.4
   },
   {
    "group": "weights",
    "scenario": "Without momentum",
-   "score": 20.63
+   "score": 21.25
   },
   {
    "group": "weights",
    "scenario": "Without breadth",
-   "score": 24.32
+   "score": 24.66
   },
   {
    "group": "weights",
    "scenario": "Without heat",
-   "score": 21.87
+   "score": 22.46
   },
   {
    "group": "weights",
    "scenario": "Without depth",
-   "score": 21.49
+   "score": 22.14
   },
   {
    "group": "basket",
    "scenario": "Adjacent tier weighted 0.25",
-   "score": 23.61
+   "score": 24.08
   },
   {
    "group": "basket",
    "scenario": "Adjacent tier weighted 0.75",
-   "score": 25.64
+   "score": 26.27
   },
   {
    "group": "basket",
    "scenario": "Adjacent tier weighted 1",
-   "score": 26.5
+   "score": 27.21
   },
   {
    "group": "overlap",
    "scenario": "Audiences do not overlap (q=1)",
-   "score": 24.64
+   "score": 25.19
   },
   {
    "group": "overlap",
    "scenario": "Audiences fully overlap (q=inf)",
-   "score": 24.77
+   "score": 25.32
   },
   {
    "group": "views",
    "scenario": "Telegram view worth 0.1 YouTube views",
-   "score": 24.72
+   "score": 25.27
   },
   {
    "group": "views",
    "scenario": "Telegram view worth 0.5 YouTube views",
-   "score": 24.74
+   "score": 25.28
   }
  ],
  "series": [
@@ -11492,37 +11531,42 @@
   {
    "confidence": 0.9172,
    "date": "2026-12-07",
-   "score": 24.73
+   "score": 24.75
+  },
+  {
+   "confidence": 0.9172,
+   "date": "2026-12-08",
+   "score": 25.28
   }
  ],
  "sources": [
   {
    "failed": [],
    "first": "2026-11-17",
-   "last": "2026-12-07",
+   "last": "2026-12-08",
    "note": "subscribers from YouTube Data API v3",
    "ok": 17,
-   "rows": 1020,
+   "rows": 1071,
    "skipped": null,
    "source": "youtube"
   },
   {
    "failed": [],
    "first": "2026-01-24",
-   "last": "2026-12-07",
+   "last": "2026-12-08",
    "note": "t.me public channel pages",
    "ok": 7,
-   "rows": 284,
+   "rows": 298,
    "skipped": null,
    "source": "telegram"
   },
   {
    "failed": [],
    "first": "2026-11-17",
-   "last": "2026-12-07",
+   "last": "2026-12-08",
    "note": "BitChute public channel API; exact subscriber and lifetime view counts",
    "ok": 6,
-   "rows": 240,
+   "rows": 252,
    "skipped": null,
    "source": "bitchute"
   },
@@ -11556,30 +11600,30 @@
     }
    ],
    "first": "2026-11-17",
-   "last": "2026-12-07",
+   "last": "2026-12-08",
    "note": "FxTwitter public profile API (free third-party mirror of X profiles)",
    "ok": 25,
-   "rows": 482,
+   "rows": 507,
    "skipped": null,
    "source": "x"
   },
   {
    "failed": [],
    "first": "2026-11-17",
-   "last": "2026-12-07",
+   "last": "2026-12-08",
    "note": "Apple Podcasts US charts: overall top 100 and News top 200",
    "ok": 2,
-   "rows": 499,
+   "rows": 525,
    "skipped": null,
    "source": "apple_podcasts"
   },
   {
    "failed": [],
    "first": "2025-07-25",
-   "last": "2026-12-06",
+   "last": "2026-12-07",
    "note": "Wikimedia pageviews API, human traffic only",
    "ok": 50,
-   "rows": 24715,
+   "rows": 24765,
    "skipped": null,
    "source": "wikipedia"
   },
