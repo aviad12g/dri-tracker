@@ -1,0 +1,277 @@
+{
+ "date": "2026-12-10",
+ "started_at": "2026-12-10T23:00:01+00:00",
+ "finished_at": "2026-12-10T23:29:04+00:00",
+ "requests": 271,
+ "reports": [
+  {
+   "source": "apple_podcasts",
+   "ok": 2,
+   "failed": [],
+   "skipped": null,
+   "note": "Apple Podcasts US charts: overall top 100 and News top 200"
+  },
+  {
+   "source": "bitchute",
+   "ok": 6,
+   "failed": [],
+   "skipped": null,
+   "note": "BitChute public channel API; exact subscriber and lifetime view counts"
+  },
+  {
+   "source": "gdelt",
+   "ok": 14,
+   "failed": [
+    {
+     "entity": "nick_fuentes",
+     "account": "nick_fuentes",
+     "reason": "rate limited (HTTP 429)"
+    },
+    {
+     "entity": "candace_owens",
+     "account": "candace_owens",
+     "reason": "rate limited (HTTP 429)"
+    },
+    {
+     "entity": "lucas_gage",
+     "account": "lucas_gage",
+     "reason": "rate limited (HTTP 429)"
+    },
+    {
+     "entity": "jared_taylor",
+     "account": "jared_taylor",
+     "reason": "rate limited (HTTP 429)"
+    },
+    {
+     "entity": "stefan_molyneux",
+     "account": "stefan_molyneux",
+     "reason": "rate limited (HTTP 429)"
+    },
+    {
+     "entity": "andrew_anglin",
+     "account": "andrew_anglin",
+     "reason": "rate limited (HTTP 429)"
+    },
+    {
+     "entity": "stewart_rhodes",
+     "account": "stewart_rhodes",
+     "reason": "rate limited (HTTP 429)"
+    },
+    {
+     "entity": "tucker_carlson",
+     "account": "tucker_carlson",
+     "reason": "rate limited (HTTP 429)"
+    },
+    {
+     "entity": "jack_posobiec",
+     "account": "jack_posobiec",
+     "reason": "rate limited (HTTP 429)"
+    },
+    {
+     "entity": "michael_flynn",
+     "account": "michael_flynn",
+     "reason": "rate limited (HTTP 429)"
+    },
+    {
+     "entity": "steve_bannon",
+     "account": "steve_bannon",
+     "reason": "rate limited (HTTP 429)"
+    },
+    {
+     "entity": "groypers",
+     "account": "groypers",
+     "reason": "rate limited (HTTP 429)"
+    },
+    {
+     "entity": "patriot_front",
+     "account": "patriot_front",
+     "reason": "rate limited (HTTP 429)"
+    },
+    {
+     "entity": "three_percenters",
+     "account": "three_percenters",
+     "reason": "rate limited (HTTP 429)"
+    },
+    {
+     "entity": "goyim_defense_league",
+     "account": "goyim_defense_league",
+     "reason": "rate limited (HTTP 429)"
+    },
+    {
+     "entity": "active_clubs",
+     "account": "active_clubs",
+     "reason": "rate limited (HTTP 429)"
+    }
+   ],
+   "skipped": "GDELT kept rate-limiting this client; remaining queries left for the next run",
+   "note": "GDELT DOC 2.0 API, US-sourced articles"
+  },
+  {
+   "source": "rumble",
+   "ok": 0,
+   "failed": [
+    {
+     "entity": "nick_fuentes",
+     "account": "nickjfuentes",
+     "reason": "blocked (HTTP 403)"
+    },
+    {
+     "entity": "stew_peters",
+     "account": "StewPeters",
+     "reason": "blocked (HTTP 403)"
+    }
+   ],
+   "skipped": "Rumble refused this client (HTTP 403); remaining channels not requested",
+   "note": "public channel pages; Rumble refuses automated clients, so readings usually come from a browser capture"
+  },
+  {
+   "source": "telegram",
+   "ok": 7,
+   "failed": [],
+   "skipped": null,
+   "note": "t.me public channel pages"
+  },
+  {
+   "source": "wikipedia",
+   "ok": 50,
+   "failed": [],
+   "skipped": null,
+   "note": "Wikimedia pageviews API, human traffic only"
+  },
+  {
+   "source": "x",
+   "ok": 2,
+   "failed": [
+    {
+     "entity": "nick_fuentes",
+     "account": "NickJFuentes",
+     "reason": "mirror did not return the profile (not found (HTTP 404), 4 tries)"
+    },
+    {
+     "entity": "jackson_hinkle",
+     "account": "jacksonhinklle",
+     "reason": "mirror did not return the profile (not found (HTTP 404), 4 tries)"
+    },
+    {
+     "entity": "jake_shields",
+     "account": "jakeshieldsajj",
+     "reason": "mirror did not return the profile (not found (HTTP 404), 4 tries)"
+    },
+    {
+     "entity": "richard_spencer",
+     "account": "RichardBSpencer",
+     "reason": "mirror did not return the profile (not found (HTTP 404), 4 tries)"
+    },
+    {
+     "entity": "stefan_molyneux",
+     "account": "StefanMolyneux",
+     "reason": "mirror did not return the profile (not found (HTTP 404), 4 tries)"
+    },
+    {
+     "entity": "tucker_carlson",
+     "account": "TuckerCarlson",
+     "reason": "mirror did not return the profile (not found (HTTP 404), 4 tries)"
+    },
+    {
+     "entity": "alex_jones",
+     "account": "RealAlexJones",
+     "reason": "mirror did not return the profile (not found (HTTP 404), 4 tries)"
+    },
+    {
+     "entity": "jack_posobiec",
+     "account": "JackPosobiec",
+     "reason": "mirror did not return the profile (not found (HTTP 404), 4 tries)"
+    },
+    {
+     "entity": "mike_cernovich",
+     "account": "Cernovich",
+     "reason": "mirror did not return the profile (not found (HTTP 404), 4 tries)"
+    },
+    {
+     "entity": "andrew_tate",
+     "account": "Cobratate",
+     "reason": "mirror did not return the profile (not found (HTTP 404), 4 tries)"
+    },
+    {
+     "entity": "michael_flynn",
+     "account": "GenFlynn",
+     "reason": "mirror did not return the profile (not found (HTTP 404), 4 tries)"
+    },
+    {
+     "entity": "darryl_cooper",
+     "account": "martyrmade",
+     "reason": "mirror did not return the profile (not found (HTTP 404), 4 tries)"
+    },
+    {
+     "entity": "ian_carroll",
+     "account": "IanCarrollShow",
+     "reason": "mirror did not return the profile (not found (HTTP 404), 4 tries)"
+    },
+    {
+     "entity": "ref_fox_news",
+     "account": "FoxNews",
+     "reason": "mirror did not return the profile (not found (HTTP 404), 4 tries)"
+    },
+    {
+     "entity": "ref_cnn",
+     "account": "CNN",
+     "reason": "mirror did not return the profile (not found (HTTP 404), 4 tries)"
+    },
+    {
+     "entity": "ref_abc_news",
+     "account": "ABC",
+     "reason": "mirror did not return the profile (not found (HTTP 404), 4 tries)"
+    },
+    {
+     "entity": "ref_nbc_news",
+     "account": "NBCNews",
+     "reason": "mirror did not return the profile (not found (HTTP 404), 4 tries)"
+    },
+    {
+     "entity": "ref_cbs_news",
+     "account": "CBSNews",
+     "reason": "mirror did not return the profile (not found (HTTP 404), 4 tries)"
+    },
+    {
+     "entity": "ref_npr",
+     "account": "NPR",
+     "reason": "mirror did not return the profile (not found (HTTP 404), 4 tries)"
+    },
+    {
+     "entity": "ref_nyt",
+     "account": "nytimes",
+     "reason": "mirror did not return the profile (not found (HTTP 404), 4 tries)"
+    },
+    {
+     "entity": "ref_ben_shapiro",
+     "account": "benshapiro",
+     "reason": "mirror did not return the profile (not found (HTTP 404), 4 tries)"
+    },
+    {
+     "entity": "ref_megyn_kelly",
+     "account": "megynkelly",
+     "reason": "mirror did not return the profile (not found (HTTP 404), 4 tries)"
+    },
+    {
+     "entity": "ref_meidastouch",
+     "account": "MeidasTouch",
+     "reason": "mirror did not return the profile (not found (HTTP 404), 4 tries)"
+    },
+    {
+     "entity": "ref_pod_save_america",
+     "account": "PodSaveAmerica",
+     "reason": "mirror did not return the profile (not found (HTTP 404), 4 tries)"
+    }
+   ],
+   "skipped": null,
+   "note": "FxTwitter public profile API (free third-party mirror of X profiles)"
+  },
+  {
+   "source": "youtube",
+   "ok": 17,
+   "failed": [],
+   "skipped": null,
+   "note": "subscribers from YouTube Data API v3"
+  }
+ ]
+}

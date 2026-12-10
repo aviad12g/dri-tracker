@@ -406,3 +406,54 @@
 {"date":"2026-12-09","source":"youtube","entity":"tucker_carlson","account":"TuckerCarlson","metric":"followers","value":5810000,"meta":{"channel_id":"UCGttrUON87gWfU6dMWm1fcA","title":"Tucker Carlson"}}
 {"date":"2026-12-09","source":"youtube","entity":"tucker_carlson","account":"TuckerCarlson","metric":"total_views","value":1881129860}
 {"date":"2026-12-09","source":"youtube","entity":"tucker_carlson","account":"TuckerCarlson","metric":"views_7d_partial","value":4709433,"meta":{"items":15}}
+{"date":"2026-12-10","source":"youtube","entity":"candace_owens","account":"RealCandaceO","metric":"followers","value":6060000,"meta":{"channel_id":"UCL0u5uz7KZ9q-pe-VC8TY-w","title":"Candace Owens"}}
+{"date":"2026-12-10","source":"youtube","entity":"candace_owens","account":"RealCandaceO","metric":"total_views","value":1645587300}
+{"date":"2026-12-10","source":"youtube","entity":"candace_owens","account":"RealCandaceO","metric":"views_7d","value":2055242,"meta":{"items":4}}
+{"date":"2026-12-10","source":"youtube","entity":"darryl_cooper","account":"MartyrMade","metric":"followers","value":53700,"meta":{"channel_id":"UCeDF9E2rwf_iQhcVGoFiqKQ","title":"Martyr Made"}}
+{"date":"2026-12-10","source":"youtube","entity":"darryl_cooper","account":"MartyrMade","metric":"total_views","value":1540644}
+{"date":"2026-12-10","source":"youtube","entity":"darryl_cooper","account":"MartyrMade","metric":"views_7d","value":0,"meta":{"items":0}}
+{"date":"2026-12-10","source":"youtube","entity":"ian_carroll","account":"IanCarrollShow","metric":"followers","value":814000,"meta":{"channel_id":"UCCgpGpylCfrJIV-RwA_L7tg","title":"Ian Carroll"}}
+{"date":"2026-12-10","source":"youtube","entity":"ian_carroll","account":"IanCarrollShow","metric":"total_views","value":66073099}
+{"date":"2026-12-10","source":"youtube","entity":"ian_carroll","account":"IanCarrollShow","metric":"views_7d","value":179862,"meta":{"items":1}}
+{"date":"2026-12-10","source":"youtube","entity":"jack_posobiec","account":"JackPosobiec","metric":"followers","value":5880,"meta":{"channel_id":"UCCn76FWHperqtmfMe8EZJCg","title":"Jack Posobiec"}}
+{"date":"2026-12-10","source":"youtube","entity":"jack_posobiec","account":"JackPosobiec","metric":"total_views","value":5156}
+{"date":"2026-12-10","source":"youtube","entity":"jack_posobiec","account":"JackPosobiec","metric":"views_7d","value":0,"meta":{"items":0}}
+{"date":"2026-12-10","source":"youtube","entity":"ref_abc_news","account":"ABCNews","metric":"followers","value":20000000,"meta":{"channel_id":"UCBi2mrWuNuyYy4gbM6fU18Q","title":"ABC News"}}
+{"date":"2026-12-10","source":"youtube","entity":"ref_abc_news","account":"ABCNews","metric":"total_views","value":19600482814}
+{"date":"2026-12-10","source":"youtube","entity":"ref_abc_news","account":"ABCNews","metric":"views_7d_partial","value":42920,"meta":{"items":15}}
+{"date":"2026-12-10","source":"youtube","entity":"ref_ben_shapiro","account":"BenShapiro","metric":"followers","value":6950000,"meta":{"channel_id":"UCnQC_G5Xsjhp9fEJKuIcrSw","title":"Ben Shapiro"}}
+{"date":"2026-12-10","source":"youtube","entity":"ref_ben_shapiro","account":"BenShapiro","metric":"total_views","value":4877736847}
+{"date":"2026-12-10","source":"youtube","entity":"ref_ben_shapiro","account":"BenShapiro","metric":"views_7d_partial","value":932397,"meta":{"items":15}}
+{"date":"2026-12-10","source":"youtube","entity":"ref_cbs_news","account":"CBSNews","metric":"followers","value":7140000,"meta":{"channel_id":"UC8p1vwvWtl6T73JiExfWs1g","title":"CBS News"}}
+{"date":"2026-12-10","source":"youtube","entity":"ref_cbs_news","account":"CBSNews","metric":"total_views","value":6921664738}
+{"date":"2026-12-10","source":"youtube","entity":"ref_cbs_news","account":"CBSNews","metric":"views_7d_partial","value":137128,"meta":{"items":15}}
+{"date":"2026-12-10","source":"youtube","entity":"ref_cnn","account":"CNN","metric":"followers","value":20200000,"meta":{"channel_id":"UCupvZG-5ko_eiXAupbDfxWw","title":"CNN"}}
+{"date":"2026-12-10","source":"youtube","entity":"ref_cnn","account":"CNN","metric":"total_views","value":22966985618}
+{"date":"2026-12-10","source":"youtube","entity":"ref_cnn","account":"CNN","metric":"views_7d_partial","value":466591,"meta":{"items":15}}
+{"date":"2026-12-10","source":"youtube","entity":"ref_fox_news","account":"FoxNews","metric":"followers","value":15600000,"meta":{"channel_id":"UCXIJgqnII2ZOINSWNOGFThA","title":"Fox News"}}
+{"date":"2026-12-10","source":"youtube","entity":"ref_fox_news","account":"FoxNews","metric":"total_views","value":27771115082}
+{"date":"2026-12-10","source":"youtube","entity":"ref_fox_news","account":"FoxNews","metric":"views_7d_partial","value":467895,"meta":{"items":15}}
+{"date":"2026-12-10","source":"youtube","entity":"ref_megyn_kelly","account":"MegynKelly","metric":"followers","value":4210000,"meta":{"channel_id":"UCzJXNzqz6VMHSNInQt_7q6w","title":"Megyn Kelly"}}
+{"date":"2026-12-10","source":"youtube","entity":"ref_megyn_kelly","account":"MegynKelly","metric":"total_views","value":3636363897}
+{"date":"2026-12-10","source":"youtube","entity":"ref_megyn_kelly","account":"MegynKelly","metric":"views_7d_partial","value":442912,"meta":{"items":15}}
+{"date":"2026-12-10","source":"youtube","entity":"ref_meidastouch","account":"MeidasTouch","metric":"followers","value":6510000,"meta":{"channel_id":"UC9r9HYFxEQOBXSopFS61ZWg","title":"MeidasTouch"}}
+{"date":"2026-12-10","source":"youtube","entity":"ref_meidastouch","account":"MeidasTouch","metric":"total_views","value":11471725729}
+{"date":"2026-12-10","source":"youtube","entity":"ref_meidastouch","account":"MeidasTouch","metric":"views_7d_partial","value":3971599,"meta":{"items":15}}
+{"date":"2026-12-10","source":"youtube","entity":"ref_ms_now","account":"MSNOW","metric":"followers","value":10100000,"meta":{"channel_id":"UCaXkIU1QidjPwiAYu6GcHjg","title":"MS NOW"}}
+{"date":"2026-12-10","source":"youtube","entity":"ref_ms_now","account":"MSNOW","metric":"total_views","value":22367480846}
+{"date":"2026-12-10","source":"youtube","entity":"ref_ms_now","account":"MSNOW","metric":"views_7d_partial","value":578142,"meta":{"items":15}}
+{"date":"2026-12-10","source":"youtube","entity":"ref_nbc_news","account":"NBCNews","metric":"followers","value":12200000,"meta":{"channel_id":"UCeY0bbntWzzVIaj2z3QigXg","title":"NBC News"}}
+{"date":"2026-12-10","source":"youtube","entity":"ref_nbc_news","account":"NBCNews","metric":"total_views","value":10923901033}
+{"date":"2026-12-10","source":"youtube","entity":"ref_nbc_news","account":"NBCNews","metric":"views_7d_partial","value":66092,"meta":{"items":15}}
+{"date":"2026-12-10","source":"youtube","entity":"ref_npr","account":"NPR","metric":"followers","value":950000,"meta":{"channel_id":"UCJnS2EsPfv46u1JR8cnD0NA","title":"NPR"}}
+{"date":"2026-12-10","source":"youtube","entity":"ref_npr","account":"NPR","metric":"total_views","value":223142978}
+{"date":"2026-12-10","source":"youtube","entity":"ref_npr","account":"NPR","metric":"views_7d_partial","value":154165,"meta":{"items":15}}
+{"date":"2026-12-10","source":"youtube","entity":"ref_nyt","account":"nytimes","metric":"followers","value":5390000,"meta":{"channel_id":"UCqnbDFdCpuN8CMEg0VuEBqA","title":"The New York Times"}}
+{"date":"2026-12-10","source":"youtube","entity":"ref_nyt","account":"nytimes","metric":"total_views","value":1534388888}
+{"date":"2026-12-10","source":"youtube","entity":"ref_nyt","account":"nytimes","metric":"views_7d_partial","value":2294611,"meta":{"items":15}}
+{"date":"2026-12-10","source":"youtube","entity":"ref_pod_save_america","account":"PodSaveAmerica","metric":"followers","value":1330000,"meta":{"channel_id":"UCKRoXz3hHAu2XL_k3Ef4vJQ","title":"Pod Save America"}}
+{"date":"2026-12-10","source":"youtube","entity":"ref_pod_save_america","account":"PodSaveAmerica","metric":"total_views","value":414793088}
+{"date":"2026-12-10","source":"youtube","entity":"ref_pod_save_america","account":"PodSaveAmerica","metric":"views_7d_partial","value":1405987,"meta":{"items":15}}
+{"date":"2026-12-10","source":"youtube","entity":"tucker_carlson","account":"TuckerCarlson","metric":"followers","value":5820000,"meta":{"channel_id":"UCGttrUON87gWfU6dMWm1fcA","title":"Tucker Carlson"}}
+{"date":"2026-12-10","source":"youtube","entity":"tucker_carlson","account":"TuckerCarlson","metric":"total_views","value":1883197662}
+{"date":"2026-12-10","source":"youtube","entity":"tucker_carlson","account":"TuckerCarlson","metric":"views_7d_partial","value":5745166,"meta":{"items":15}}
