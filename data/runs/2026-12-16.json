@@ -1,8 +1,8 @@
 {
  "date": "2026-12-16",
- "started_at": "2026-12-16T02:27:03+00:00",
- "finished_at": "2026-12-16T02:39:20+00:00",
- "requests": 184,
+ "started_at": "2026-12-16T17:22:47+00:00",
+ "finished_at": "2026-12-16T17:32:05+00:00",
+ "requests": 144,
  "reports": [
   {
    "source": "apple_podcasts",
@@ -20,8 +20,13 @@
   },
   {
    "source": "gdelt",
-   "ok": 2,
+   "ok": 1,
    "failed": [
+    {
+     "entity": "stew_peters",
+     "account": "stew_peters",
+     "reason": "rate limited (HTTP 429)"
+    },
     {
      "entity": "candace_owens",
      "account": "candace_owens",
@@ -30,11 +35,6 @@
     {
      "entity": "jackson_hinkle",
      "account": "jackson_hinkle",
-     "reason": "rate limited (HTTP 429)"
-    },
-    {
-     "entity": "jake_shields",
-     "account": "jake_shields",
      "reason": "rate limited (HTTP 429)"
     }
    ],
@@ -75,51 +75,11 @@
   },
   {
    "source": "x",
-   "ok": 17,
+   "ok": 25,
    "failed": [
-    {
-     "entity": "candace_owens",
-     "account": "RealCandaceO",
-     "reason": "mirror did not return the profile (not found (HTTP 404), 4 tries)"
-    },
     {
      "entity": "jackson_hinkle",
      "account": "jacksonhinklle",
-     "reason": "mirror did not return the profile (not found (HTTP 404), 4 tries)"
-    },
-    {
-     "entity": "jake_shields",
-     "account": "jakeshieldsajj",
-     "reason": "mirror did not return the profile (not found (HTTP 404), 4 tries)"
-    },
-    {
-     "entity": "mike_cernovich",
-     "account": "Cernovich",
-     "reason": "mirror did not return the profile (not found (HTTP 404), 4 tries)"
-    },
-    {
-     "entity": "ian_carroll",
-     "account": "IanCarrollShow",
-     "reason": "mirror did not return the profile (not found (HTTP 404), 4 tries)"
-    },
-    {
-     "entity": "ref_fox_news",
-     "account": "FoxNews",
-     "reason": "mirror did not return the profile (not found (HTTP 404), 4 tries)"
-    },
-    {
-     "entity": "ref_megyn_kelly",
-     "account": "megynkelly",
-     "reason": "mirror did not return the profile (not found (HTTP 404), 4 tries)"
-    },
-    {
-     "entity": "ref_meidastouch",
-     "account": "MeidasTouch",
-     "reason": "mirror did not return the profile (not found (HTTP 404), 4 tries)"
-    },
-    {
-     "entity": "ref_pod_save_america",
-     "account": "PodSaveAmerica",
      "reason": "mirror did not return the profile (not found (HTTP 404), 4 tries)"
     }
    ],
