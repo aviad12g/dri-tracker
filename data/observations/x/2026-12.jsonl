@@ -354,3 +354,14 @@
 {"date":"2026-12-19","source":"x","entity":"ref_npr","account":"NPR","metric":"followers","value":7693224,"meta":{"user_id":"5392522","name":"NPR","origin":"fxtwitter mirror"}}
 {"date":"2026-12-19","source":"x","entity":"ref_nyt","account":"nytimes","metric":"followers","value":53796894,"meta":{"user_id":"807095","name":"The New York Times","origin":"fxtwitter mirror"}}
 {"date":"2026-12-19","source":"x","entity":"ref_pod_save_america","account":"PodSaveAmerica","metric":"followers","value":549354,"meta":{"user_id":"816869611480186880","name":"Pod Save America","origin":"fxtwitter mirror"}}
+{"date":"2026-12-20","source":"x","entity":"jake_shields","account":"jakeshieldsajj","metric":"followers","value":919221,"meta":{"user_id":"80233893","name":"Jake Shields","origin":"fxtwitter mirror"}}
+{"date":"2026-12-20","source":"x","entity":"nick_fuentes","account":"NickJFuentes","metric":"followers","value":1327054,"meta":{"user_id":"2442888666","name":"Nicholas J. Fuentes","origin":"fxtwitter mirror"}}
+{"date":"2026-12-20","source":"x","entity":"ref_cbs_news","account":"CBSNews","metric":"followers","value":9865114,"meta":{"user_id":"15012486","name":"CBS News","origin":"fxtwitter mirror"}}
+{"date":"2026-12-20","source":"x","entity":"ref_cnn","account":"CNN","metric":"followers","value":61627123,"meta":{"user_id":"759251","name":"CNN","origin":"fxtwitter mirror"}}
+{"date":"2026-12-20","source":"x","entity":"ref_fox_news","account":"FoxNews","metric":"followers","value":29437441,"meta":{"user_id":"1367531","name":"Fox News","origin":"fxtwitter mirror"}}
+{"date":"2026-12-20","source":"x","entity":"ref_nbc_news","account":"NBCNews","metric":"followers","value":9274222,"meta":{"user_id":"14173315","name":"NBC News","origin":"fxtwitter mirror"}}
+{"date":"2026-12-20","source":"x","entity":"ref_npr","account":"NPR","metric":"followers","value":7693126,"meta":{"user_id":"5392522","name":"NPR","origin":"fxtwitter mirror"}}
+{"date":"2026-12-20","source":"x","entity":"ref_nyt","account":"nytimes","metric":"followers","value":53797801,"meta":{"user_id":"807095","name":"The New York Times","origin":"fxtwitter mirror"}}
+{"date":"2026-12-20","source":"x","entity":"richard_spencer","account":"RichardBSpencer","metric":"followers","value":113672,"meta":{"user_id":"402181258","name":"Richard Spencer 🇺🇦","origin":"fxtwitter mirror"}}
+{"date":"2026-12-20","source":"x","entity":"stefan_molyneux","account":"StefanMolyneux","metric":"followers","value":431729,"meta":{"user_id":"313038011","name":"Freedomain - with Stefan Molyneux, MA","origin":"fxtwitter mirror"}}
+{"date":"2026-12-20","source":"x","entity":"tucker_carlson","account":"TuckerCarlson","metric":"followers","value":17900037,"meta":{"user_id":"22703645","name":"Tucker Carlson","origin":"fxtwitter mirror"}}
