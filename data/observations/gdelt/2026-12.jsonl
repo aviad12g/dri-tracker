@@ -436,7 +436,7 @@
 {"date":"2026-12-17","source":"gdelt","entity":"stew_peters","account":"stew_peters","metric":"news_articles","value":0}
 {"date":"2026-12-17","source":"gdelt","entity":"stewart_rhodes","account":"stewart_rhodes","metric":"news_articles","value":0}
 {"date":"2026-12-17","source":"gdelt","entity":"three_percenters","account":"three_percenters","metric":"news_articles","value":0}
-{"date":"2026-12-19","source":"gdelt","entity":"_total","account":"us","metric":"news_total","value":2007}
+{"date":"2026-12-19","source":"gdelt","entity":"_total","account":"us","metric":"news_total","value":2854}
 {"date":"2026-12-19","source":"gdelt","entity":"alex_jones","account":"alex_jones","metric":"news_articles","value":0}
 {"date":"2026-12-19","source":"gdelt","entity":"candace_owens","account":"candace_owens","metric":"news_articles","value":0}
 {"date":"2026-12-19","source":"gdelt","entity":"darryl_cooper","account":"darryl_cooper","metric":"news_articles","value":0}
@@ -456,3 +456,6 @@
 {"date":"2026-12-19","source":"gdelt","entity":"steve_bannon","account":"steve_bannon","metric":"news_articles","value":0}
 {"date":"2026-12-19","source":"gdelt","entity":"stewart_rhodes","account":"stewart_rhodes","metric":"news_articles","value":0}
 {"date":"2026-12-19","source":"gdelt","entity":"three_percenters","account":"three_percenters","metric":"news_articles","value":0}
+{"date":"2026-12-20","source":"gdelt","entity":"_total","account":"us","metric":"news_total","value":3518}
+{"date":"2026-12-20","source":"gdelt","entity":"candace_owens","account":"candace_owens","metric":"news_articles","value":0}
+{"date":"2026-12-20","source":"gdelt","entity":"nick_fuentes","account":"nick_fuentes","metric":"news_articles","value":0}
