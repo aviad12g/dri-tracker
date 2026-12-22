@@ -381,3 +381,11 @@
 {"date":"2026-12-21","source":"x","entity":"ref_npr","account":"NPR","metric":"followers","value":7692967,"meta":{"user_id":"5392522","name":"NPR","origin":"fxtwitter mirror"}}
 {"date":"2026-12-21","source":"x","entity":"ref_nyt","account":"nytimes","metric":"followers","value":53797864,"meta":{"user_id":"807095","name":"The New York Times","origin":"fxtwitter mirror"}}
 {"date":"2026-12-21","source":"x","entity":"ref_pod_save_america","account":"PodSaveAmerica","metric":"followers","value":549379,"meta":{"user_id":"816869611480186880","name":"Pod Save America","origin":"fxtwitter mirror"}}
+{"date":"2026-12-22","source":"x","entity":"mike_cernovich","account":"Cernovich","metric":"followers","value":1447057,"meta":{"user_id":"358545917","name":"Cernovich","origin":"fxtwitter mirror"}}
+{"date":"2026-12-22","source":"x","entity":"ref_cnn","account":"CNN","metric":"followers","value":61626352,"meta":{"user_id":"759251","name":"CNN","origin":"fxtwitter mirror"}}
+{"date":"2026-12-22","source":"x","entity":"ref_megyn_kelly","account":"megynkelly","metric":"followers","value":3601881,"meta":{"user_id":"110445334","name":"Megyn Kelly","origin":"fxtwitter mirror"}}
+{"date":"2026-12-22","source":"x","entity":"ref_meidastouch","account":"MeidasTouch","metric":"followers","value":1358369,"meta":{"user_id":"1243560408025198593","name":"MeidasTouch","origin":"fxtwitter mirror"}}
+{"date":"2026-12-22","source":"x","entity":"ref_pod_save_america","account":"PodSaveAmerica","metric":"followers","value":549362,"meta":{"user_id":"816869611480186880","name":"Pod Save America","origin":"fxtwitter mirror"}}
+{"date":"2026-12-22","source":"x","entity":"richard_spencer","account":"RichardBSpencer","metric":"followers","value":113659,"meta":{"user_id":"402181258","name":"Richard Spencer 🇺🇦","origin":"fxtwitter mirror"}}
+{"date":"2026-12-22","source":"x","entity":"stefan_molyneux","account":"StefanMolyneux","metric":"followers","value":431763,"meta":{"user_id":"313038011","name":"Freedomain - with Stefan Molyneux, MA","origin":"fxtwitter mirror"}}
+{"date":"2026-12-22","source":"x","entity":"tucker_carlson","account":"TuckerCarlson","metric":"followers","value":17898774,"meta":{"user_id":"22703645","name":"Tucker Carlson","origin":"fxtwitter mirror"}}
