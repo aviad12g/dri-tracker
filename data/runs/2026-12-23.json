@@ -1,0 +1,147 @@
+{
+ "date": "2026-12-23",
+ "started_at": "2026-12-23T13:58:51+00:00",
+ "finished_at": "2026-12-23T14:28:28+00:00",
+ "requests": 214,
+ "reports": [
+  {
+   "source": "apple_podcasts",
+   "ok": 2,
+   "failed": [],
+   "skipped": null,
+   "note": "Apple Podcasts US charts: overall top 100 and News top 200"
+  },
+  {
+   "source": "bitchute",
+   "ok": 6,
+   "failed": [],
+   "skipped": null,
+   "note": "BitChute public channel API; exact subscriber and lifetime view counts"
+  },
+  {
+   "source": "gdelt",
+   "ok": 21,
+   "failed": [
+    {
+     "entity": "candace_owens",
+     "account": "candace_owens",
+     "reason": "rate limited (HTTP 429)"
+    },
+    {
+     "entity": "lucas_gage",
+     "account": "lucas_gage",
+     "reason": "rate limited (HTTP 429)"
+    },
+    {
+     "entity": "jared_taylor",
+     "account": "jared_taylor",
+     "reason": "rate limited (HTTP 429)"
+    },
+    {
+     "entity": "stefan_molyneux",
+     "account": "stefan_molyneux",
+     "reason": "rate limited (HTTP 429)"
+    },
+    {
+     "entity": "stewart_rhodes",
+     "account": "stewart_rhodes",
+     "reason": "rate limited (HTTP 429)"
+    },
+    {
+     "entity": "jack_posobiec",
+     "account": "jack_posobiec",
+     "reason": "rate limited (HTTP 429)"
+    },
+    {
+     "entity": "andrew_tate",
+     "account": "andrew_tate",
+     "reason": "rate limited (HTTP 429)"
+    },
+    {
+     "entity": "darryl_cooper",
+     "account": "darryl_cooper",
+     "reason": "rate limited (HTTP 429)"
+    },
+    {
+     "entity": "groypers",
+     "account": "groypers",
+     "reason": "rate limited (HTTP 429)"
+    },
+    {
+     "entity": "three_percenters",
+     "account": "three_percenters",
+     "reason": "rate limited (HTTP 429)"
+    },
+    {
+     "entity": "goyim_defense_league",
+     "account": "goyim_defense_league",
+     "reason": "rate limited (HTTP 429)"
+    }
+   ],
+   "skipped": null,
+   "note": "GDELT DOC 2.0 API, US-sourced articles"
+  },
+  {
+   "source": "rumble",
+   "ok": 0,
+   "failed": [
+    {
+     "entity": "nick_fuentes",
+     "account": "nickjfuentes",
+     "reason": "blocked (HTTP 403)"
+    },
+    {
+     "entity": "stew_peters",
+     "account": "StewPeters",
+     "reason": "blocked (HTTP 403)"
+    }
+   ],
+   "skipped": "Rumble refused this client (HTTP 403); remaining channels not requested",
+   "note": "public channel pages; Rumble refuses automated clients, so readings usually come from a browser capture"
+  },
+  {
+   "source": "telegram",
+   "ok": 7,
+   "failed": [],
+   "skipped": null,
+   "note": "t.me public channel pages"
+  },
+  {
+   "source": "wikipedia",
+   "ok": 50,
+   "failed": [],
+   "skipped": null,
+   "note": "Wikimedia pageviews API, human traffic only"
+  },
+  {
+   "source": "x",
+   "ok": 23,
+   "failed": [
+    {
+     "entity": "nick_fuentes",
+     "account": "NickJFuentes",
+     "reason": "mirror did not return the profile (not found (HTTP 404), 4 tries)"
+    },
+    {
+     "entity": "stew_peters",
+     "account": "realstewpeters",
+     "reason": "mirror did not return the profile (not found (HTTP 404), 4 tries)"
+    },
+    {
+     "entity": "jackson_hinkle",
+     "account": "jacksonhinklle",
+     "reason": "mirror did not return the profile (not found (HTTP 404), 4 tries)"
+    }
+   ],
+   "skipped": null,
+   "note": "FxTwitter public profile API (free third-party mirror of X profiles)"
+  },
+  {
+   "source": "youtube",
+   "ok": 17,
+   "failed": [],
+   "skipped": null,
+   "note": "subscribers from YouTube Data API v3"
+  }
+ ]
+}
