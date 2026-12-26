@@ -460,3 +460,7 @@
 {"date":"2026-12-25","source":"x","entity":"richard_spencer","account":"RichardBSpencer","metric":"followers","value":113661,"meta":{"user_id":"402181258","name":"Richard Spencer 🇺🇦","origin":"fxtwitter mirror"}}
 {"date":"2026-12-25","source":"x","entity":"stefan_molyneux","account":"StefanMolyneux","metric":"followers","value":431745,"meta":{"user_id":"313038011","name":"Freedomain - with Stefan Molyneux, MA","origin":"fxtwitter mirror"}}
 {"date":"2026-12-25","source":"x","entity":"tucker_carlson","account":"TuckerCarlson","metric":"followers","value":17900811,"meta":{"user_id":"22703645","name":"Tucker Carlson","origin":"fxtwitter mirror"}}
+{"date":"2026-12-26","source":"x","entity":"andrew_tate","account":"Cobratate","metric":"followers","value":10583859,"meta":{"user_id":"333357345","name":"Andrew Tate","origin":"fxtwitter mirror"}}
+{"date":"2026-12-26","source":"x","entity":"ref_ben_shapiro","account":"benshapiro","metric":"followers","value":8827133,"meta":{"user_id":"17995040","name":"Ben Shapiro","origin":"fxtwitter mirror"}}
+{"date":"2026-12-26","source":"x","entity":"ref_fox_news","account":"FoxNews","metric":"followers","value":29438734,"meta":{"user_id":"1367531","name":"Fox News","origin":"fxtwitter mirror"}}
+{"date":"2026-12-26","source":"x","entity":"ref_nbc_news","account":"NBCNews","metric":"followers","value":9274252,"meta":{"user_id":"14173315","name":"NBC News","origin":"fxtwitter mirror"}}
