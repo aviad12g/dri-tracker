@@ -464,3 +464,10 @@
 {"date":"2026-12-26","source":"x","entity":"ref_ben_shapiro","account":"benshapiro","metric":"followers","value":8827133,"meta":{"user_id":"17995040","name":"Ben Shapiro","origin":"fxtwitter mirror"}}
 {"date":"2026-12-26","source":"x","entity":"ref_fox_news","account":"FoxNews","metric":"followers","value":29438734,"meta":{"user_id":"1367531","name":"Fox News","origin":"fxtwitter mirror"}}
 {"date":"2026-12-26","source":"x","entity":"ref_nbc_news","account":"NBCNews","metric":"followers","value":9274252,"meta":{"user_id":"14173315","name":"NBC News","origin":"fxtwitter mirror"}}
+{"date":"2026-12-27","source":"x","entity":"jake_shields","account":"jakeshieldsajj","metric":"followers","value":919373,"meta":{"user_id":"80233893","name":"Jake Shields","origin":"fxtwitter mirror"}}
+{"date":"2026-12-27","source":"x","entity":"ref_ben_shapiro","account":"benshapiro","metric":"followers","value":8827038,"meta":{"user_id":"17995040","name":"Ben Shapiro","origin":"fxtwitter mirror"}}
+{"date":"2026-12-27","source":"x","entity":"ref_cbs_news","account":"CBSNews","metric":"followers","value":9867847,"meta":{"user_id":"15012486","name":"CBS News","origin":"fxtwitter mirror"}}
+{"date":"2026-12-27","source":"x","entity":"ref_npr","account":"NPR","metric":"followers","value":7692114,"meta":{"user_id":"5392522","name":"NPR","origin":"fxtwitter mirror"}}
+{"date":"2026-12-27","source":"x","entity":"richard_spencer","account":"RichardBSpencer","metric":"followers","value":113651,"meta":{"user_id":"402181258","name":"Richard Spencer 🇺🇦","origin":"fxtwitter mirror"}}
+{"date":"2026-12-27","source":"x","entity":"stefan_molyneux","account":"StefanMolyneux","metric":"followers","value":431674,"meta":{"user_id":"313038011","name":"Freedomain - with Stefan Molyneux, MA","origin":"fxtwitter mirror"}}
+{"date":"2026-12-27","source":"x","entity":"tucker_carlson","account":"TuckerCarlson","metric":"followers","value":17900508,"meta":{"user_id":"22703645","name":"Tucker Carlson","origin":"fxtwitter mirror"}}
