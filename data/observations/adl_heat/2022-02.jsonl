@@ -7,8 +7,8 @@
 {"date":"2022-02-01","source":"adl_heat","entity":"_us","account":"antisemitic_incident_vandalism","metric":"incidents","value":151}
 {"date":"2022-02-01","source":"adl_heat","entity":"_us","account":"extremist_murder","metric":"incidents","value":1}
 {"date":"2022-02-01","source":"adl_heat","entity":"_us","account":"extremist_police_shootout","metric":"incidents","value":0}
-{"date":"2022-02-01","source":"adl_heat","entity":"_us","account":"extremist_violence","metric":"incidents","value":4}
+{"date":"2022-02-01","source":"adl_heat","entity":"_us","account":"extremist_violence","metric":"incidents","value":5}
 {"date":"2022-02-01","source":"adl_heat","entity":"_us","account":"extremist_violence_right_wing","metric":"incidents","value":3}
-{"date":"2022-02-01","source":"adl_heat","entity":"_us","account":"terrorist_plot_attack","metric":"incidents","value":3}
+{"date":"2022-02-01","source":"adl_heat","entity":"_us","account":"terrorist_plot_attack","metric":"incidents","value":4}
 {"date":"2022-02-01","source":"adl_heat","entity":"_us","account":"white_supremacist_event","metric":"incidents","value":18}
 {"date":"2022-02-01","source":"adl_heat","entity":"_us","account":"white_supremacist_propaganda","metric":"incidents","value":1116}
