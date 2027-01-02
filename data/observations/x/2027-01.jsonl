@@ -12,3 +12,9 @@
 {"date":"2027-01-01","source":"x","entity":"ref_npr","account":"NPR","metric":"followers","value":7691349,"meta":{"user_id":"5392522","name":"NPR","origin":"fxtwitter mirror"}}
 {"date":"2027-01-01","source":"x","entity":"ref_nyt","account":"nytimes","metric":"followers","value":53800987,"meta":{"user_id":"807095","name":"The New York Times","origin":"fxtwitter mirror"}}
 {"date":"2027-01-01","source":"x","entity":"stefan_molyneux","account":"StefanMolyneux","metric":"followers","value":431648,"meta":{"user_id":"313038011","name":"Freedomain - with Stefan Molyneux, MA","origin":"fxtwitter mirror"}}
+{"date":"2027-01-02","source":"x","entity":"andrew_tate","account":"Cobratate","metric":"followers","value":10574929,"meta":{"user_id":"333357345","name":"Andrew Tate","origin":"fxtwitter mirror"}}
+{"date":"2027-01-02","source":"x","entity":"candace_owens","account":"RealCandaceO","metric":"followers","value":7707267,"meta":{"user_id":"878247600096509952","name":"Candace Owens","origin":"fxtwitter mirror"}}
+{"date":"2027-01-02","source":"x","entity":"jack_posobiec","account":"JackPosobiec","metric":"followers","value":3241482,"meta":{"user_id":"592730371","name":"Jack Posobiec 🇺🇸","origin":"fxtwitter mirror"}}
+{"date":"2027-01-02","source":"x","entity":"michael_flynn","account":"GenFlynn","metric":"followers","value":2273605,"meta":{"user_id":"240454812","name":"General Mike Flynn","origin":"fxtwitter mirror"}}
+{"date":"2027-01-02","source":"x","entity":"ref_fox_news","account":"FoxNews","metric":"followers","value":29454085,"meta":{"user_id":"1367531","name":"Fox News","origin":"fxtwitter mirror"}}
+{"date":"2027-01-02","source":"x","entity":"stew_peters","account":"realstewpeters","metric":"followers","value":940636,"meta":{"user_id":"1288319695658135552","name":"Stew Peters","origin":"fxtwitter mirror"}}
